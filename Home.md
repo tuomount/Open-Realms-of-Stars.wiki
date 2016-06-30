@@ -12,4 +12,5 @@ multiple ways to win(Exterminate all other players, Scientific overpower,
 diplomacy etc.) Project code is going to be opensource under GPL2 license and 
 graphics under CC-BY-SA.
 
+[SpaceRaces](SpaceRaces)
 
