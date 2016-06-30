@@ -15,4 +15,5 @@ graphics under CC-BY-SA.
 #Content
 
 [SpaceRaces](SpaceRaces)
+[Planets](Planets)
 
