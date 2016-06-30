@@ -16,4 +16,5 @@ graphics under CC-BY-SA.
 
  * [SpaceRaces](SpaceRaces)
  * [Planets](Planets)
+ * [Combat](Combat)
 
