@@ -137,49 +137,49 @@ can be research only from current level.
 ### Ship Designs
 
 #### Ship Design 1
- 1. Scout Design (4 slots,small ship, 1 hull per slot)
- 2. Destroyer Mk1 Design (6 slots,medium ship, 1 hull per slot)
- 3. Colony Design (4 slots,medium ship, 1 hull per slot, Colony/Troop module, no weapons)
+ 1. Scout Mk1 (4 slots,small ship, 1 hull per slot)
+ 2. Destroyer Mk1(6 slots,medium ship, 1 hull per slot)
+ 3. Colony (4 slots,medium ship, 1 hull per slot, Colony/Troop module, no weapons)
  
 #### Ship Design 2
- 1. Probe Design  (4 slots,small ship, 1 hull per slot, No weapons allowed, FTL one faster)
- 2. Small Freighter Design (6 slots,medium ship, 1 hull per slot, Colony/Troop module or cargo, No weapons)
- 3. Small Starbase Mk1 Design (4 slots, starbase, 1 hull per slot)
+ 1. Probe (4 slots,small ship, 1 hull per slot, No weapons allowed, FTL one faster)
+ 2. Small Freighter (6 slots,medium ship, 1 hull per slot, Colony/Troop module or cargo, No weapons)
+ 3. Small Starbase Mk1 (4 slots, starbase, 1 hull per slot)
 
 #### Ship Design 3
- 1. Destroyer Mk2 Design  (6 slots,medium ship, 2 hull per slot)
- 2. Small Starbase Mk2 Design (4 slots, starbase, 2 hull per slot)
- 3. Corvette Design  (5 slots,small ship, 1 hull per slot)
+ 1. Destroyer Mk2 (6 slots,medium ship, 2 hull per slot)
+ 2. Small Starbase Mk2 (4 slots, starbase, 2 hull per slot)
+ 3. Corvette Mk1 (5 slots,small ship, 1 hull per slot)
 
 #### Ship Design 4
- 1. Medium Freighter Design (8 slots,large ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
- 2. Medium Starbase Design (6 slots, starbase, 2 hull per slot)
- 3. Scout Design Mk2 (4 slots,small ship, 2 hull per slot)
+ 1. Medium Freighter (8 slots,large ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
+ 2. Medium Starbase (6 slots, starbase, 2 hull per slot)
+ 3. Scout Mk2 (4 slots,small ship, 2 hull per slot)
 
 #### Ship Design 5
- 1. Cruiser Design (8 slots, Large ship, 2 hull per slot)
- 2. Battleship Design (10 slots, Huge ship, 3 hull per slot)
+ 1. Cruiser (8 slots, Large ship, 2 hull per slot)
+ 2. Battleship (10 slots, Huge ship, 3 hull per slot)
  
 #### Ship Design 6
- 1. Large Starbase Design (8 slots, starbase, 3 hull per slot)
- 2. Large Freighter Design (10 slots,huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
- 3. Corvette Mk2 Design  (5 slots,small ship, 2 hull per slot)
- 4. Privateer Mk1 Design (6 slots, medium ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
+ 1. Large Starbase (8 slots, starbase, 3 hull per slot)
+ 2. Large Freighter (10 slots,huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
+ 3. Corvette Mk2 (5 slots,small ship, 2 hull per slot)
+ 4. Privateer Mk1 (6 slots, medium ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
 
 #### Ship Design 7
- 1. BattleCruiser Design (9 slots, Large ship, 2 hull per slot)
- 2. Privateer Mk2 Design (8 slots, Large ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
+ 1. BattleCruiser (9 slots, Large ship, 2 hull per slot)
+ 2. Privateer Mk2 (8 slots, Large ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
 
 #### Ship Design 8
- 1. Massive Freighter Design (12 slots, Huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
- 2. Massive Starbase Design (10 slots, starbase, 4 hull per slot)
- 3. Privateer Mk3 Design (8 slots, large ship, 3 hull per slot, Colony/Troop module or cargo, privateer module)
+ 1. Massive Freighter (12 slots, Huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
+ 2. Massive Starbase (10 slots, starbase, 4 hull per slot)
+ 3. Privateer Mk3 (8 slots, large ship, 3 hull per slot, Colony/Troop module or cargo, privateer module)
  
 #### Ship Design 9
- 1. Capital Ship Mk1 Design (12 slots, Huge ship, 4 hull per slot)
+ 1. Capital Ship Mk1 (12 slots, Huge ship, 4 hull per slot)
 
 #### Ship Design 10
- 1. Capital Ship Mk2 Design (15 slots, Huge ship, 4 hull per slot)
+ 1. Capital Ship Mk2 (15 slots, Huge ship, 4 hull per slot)
  
 ### Planetary Improvements
 
