@@ -39,7 +39,7 @@ can be research only from current level.
  2. Railgun Mk 4
  3. Photon torpedo Mk 4
  4. ECM torpedo Mk1
- 5. HE Missile Mk1
+ 5. HE Missile Mk2
  6. Orbital bombs Mk1
 
 #### Combat 5
@@ -47,7 +47,7 @@ can be research only from current level.
  2. Railgun Mk 5
  3. Photon torpedo Mk 5
  4. ECM torpedo Mk2
- 5. HE Missile Mk2
+ 5. HE Missile Mk3
  6. Orbital bombs Mk2
 
 #### Combat 6
@@ -55,14 +55,14 @@ can be research only from current level.
  2. Mass Drive Mk 1
  3. Photon torpedo Mk 6
  4. ECM torpedo Mk3
- 5. HE Missile Mk3
+ 5. HE Missile Mk4
 
 #### Combat 7
  1. Phasors Mk 2
  2. Mass Drive Mk 2
  3. Photon torpedo Mk 7
  4. ECM torpedo Mk4
- 5. HE Missile Mk4
+ 5. HE Missile Mk5
  6. Shock trooper module
  
 #### Combat 8
@@ -70,7 +70,7 @@ can be research only from current level.
  2. Mass Drive Mk 3
  3. Photon torpedo Mk 8
  4. ECM torpedo Mk5
- 5. HE Missile Mk5
+ 5. HE Missile Mk6
  6. Orbital nuke
  
 #### Combat 9
@@ -78,7 +78,7 @@ can be research only from current level.
  2. Mass Drive Mk 4
  3. Photon torpedo Mk 9
  4. ECM torpedo Mk6
- 5. HE Missile Mk6
+ 5. HE Missile Mk7
  6. Orbital smart bombs
  
 #### Combat 10
@@ -86,7 +86,7 @@ can be research only from current level.
  2. Mass Drive Mk 5
  3. Photon torpedo Mk 10
  4. ECM torpedo Mk7
- 5. HE Missile Mk7
+ 5. HE Missile Mk8
  
 ### Defense
 
