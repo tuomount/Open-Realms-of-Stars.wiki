@@ -124,6 +124,7 @@ can be research only from current level.
 #### Defense 8
  1. Shield Mk8
  2. Armor Plating Mk8
+ 3. Planetary Defense Turret Mk3
 
 #### Defense 9
  1. Shield Mk9
