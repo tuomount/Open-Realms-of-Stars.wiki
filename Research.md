@@ -170,11 +170,14 @@ can be research only from current level.
 #### Ship Design 7
  1. BattleCruiser (9 slots, Large ship, 2 hull per slot)
  2. Privateer Mk2 (8 slots, Large ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
+ 3. Scout Mk3 (4 slots,small ship, 3 hull per slot)
+ 4. Destroyer Mk3 (6 slots,medium ship, 3 hull per slot)
 
 #### Ship Design 8
  1. Massive Freighter (12 slots, Huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
  2. Massive Starbase (10 slots, starbase, 4 hull per slot)
  3. Privateer Mk3 (8 slots, large ship, 3 hull per slot, Colony/Troop module or cargo, privateer module)
+ 4. Corvette Mk3 (5 slots,small ship, 3 hull per slot)
  
 #### Ship Design 9
  1. Capital Ship Mk1 (12 slots, Huge ship, 4 hull per slot)
