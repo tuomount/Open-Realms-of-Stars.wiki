@@ -159,31 +159,34 @@ can be research only from current level.
 
 #### Ship Design 5
  1. Cruiser (8 slots, Large ship, 2 hull per slot)
- 2. Battleship (10 slots, Huge ship, 3 hull per slot)
+ 2. Battleship Mk 1 (10 slots, Huge ship, 2 hull per slot)
+ 3. Privateer Mk1 (6 slots, medium ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
  
 #### Ship Design 6
  1. Large Starbase (8 slots, starbase, 3 hull per slot)
  2. Large Freighter (10 slots,huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
  3. Corvette Mk2 (5 slots,small ship, 2 hull per slot)
- 4. Privateer Mk1 (6 slots, medium ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
 
 #### Ship Design 7
- 1. BattleCruiser (9 slots, Large ship, 2 hull per slot)
+ 1. BattleCruiser Mk 1(9 slots, Large ship, 2 hull per slot)
  2. Privateer Mk2 (8 slots, Large ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
  3. Scout Mk3 (4 slots,small ship, 3 hull per slot)
- 4. Destroyer Mk3 (6 slots,medium ship, 3 hull per slot)
 
 #### Ship Design 8
  1. Massive Freighter (12 slots, Huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
  2. Massive Starbase (10 slots, starbase, 4 hull per slot)
- 3. Privateer Mk3 (8 slots, large ship, 3 hull per slot, Colony/Troop module or cargo, privateer module)
- 4. Corvette Mk3 (5 slots,small ship, 3 hull per slot)
+ 3. Corvette Mk3 (5 slots,small ship, 3 hull per slot)
+ 4. Destroyer Mk3 (6 slots,medium ship, 3 hull per slot)
  
 #### Ship Design 9
- 1. Capital Ship Mk1 (12 slots, Huge ship, 4 hull per slot)
+ 1. Battleship  Mk2 (10 slots, Huge ship, 3 hull per slot)
+ 2. Privateer Mk3 (8 slots, large ship, 3 hull per slot, Colony/Troop module or cargo, privateer module)
+ 3. BattleCruiser Mk2 (9 slots, Large ship, 3 hull per slot)
 
 #### Ship Design 10
- 1. Capital Ship Mk2 (15 slots, Huge ship, 4 hull per slot)
+ 1. Scout Mk4 (4 slots,small ship, 4 hull per slot)
+ 2. Destroyer Mk4 (6 slots,medium ship, 4 hull per slot)
+ 3. Capital Ship (10 slots, Huge ship, 4 hull per slot)
  
 ### Planetary Improvements
 
