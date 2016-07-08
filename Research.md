@@ -254,7 +254,7 @@ can be research only from current level.
 
 #### Propulsion 1
  1. Ion drive Mk2 (Route speed 4, speed 1, tactic speed 1)
- 2. Nuclear drive Mk1 (Route speed 2, speed 2, tactic speed 1, kills citizen)
+ 2. Nuclear drive Mk1 (Route speed 2, speed 2, tactic speed 1, energy source 1)
 
 #### Propulsion 2
  1. Ion drive Mk3 (Route speed 5, speed 1, tactic speed 1)
@@ -262,7 +262,7 @@ can be research only from current level.
 
 #### Propulsion 3
  1. Warp drive Mk1 (Route speed 6, speed 1, tactic speed 1)
- 2. Nuclear drive Mk2 (Route speed 2, speed 2, tactic speed 2, kills citizen)
+ 2. Nuclear drive Mk2 (Route speed 2, speed 2, tactic speed 2, energy source 1)
 
 #### Propulsion 4
  1. Warp drive Mk2 (Route speed 7, speed 1, tactic speed 1)
@@ -275,7 +275,7 @@ can be research only from current level.
 #### Propulsion 6
  1. Warp drive Mk4 (Route speed 9, speed 1, tactic speed 1)
  2. Hyper drive Mk4 (Route speed 6, speed 2, tactic speed 1)
- 3. Nuclear drive Mk3 (Route speed 3, speed 3, tactic speed 3, kills citizen)
+ 3. Nuclear drive Mk3 (Route speed 3, speed 3, tactic speed 3, energy source 2)
 
 #### Propulsion 7
  1. Warp drive Mk5 (Route speed 10, speed 1, tactic speed 1)
