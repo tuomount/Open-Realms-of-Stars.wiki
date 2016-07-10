@@ -1,6 +1,6 @@
 ## Research
 FIXME: This is plan how to make research in game, not actual implementation.
-TODO: Energy sources are missing, starbase improvements are missing.
+TODO: starbase improvements are missing.
 
 Here are the following technologies to research:
  * Combat
@@ -251,31 +251,38 @@ can be research only from current level.
 
 #### Propulsion 0
  1. Ion drive Mk1 (Route speed 3, speed 1, tactic speed 1)
+ 2. Fission source Mk1 (Energy 4)
 
 #### Propulsion 1
  1. Ion drive Mk2 (Route speed 4, speed 1, tactic speed 1)
  2. Nuclear drive Mk1 (Route speed 2, speed 2, tactic speed 1, energy source 1)
+ 3. Fission source Mk2 (Energy 5)
 
 #### Propulsion 2
  1. Ion drive Mk3 (Route speed 5, speed 1, tactic speed 1)
  2. Hyper drive Mk1 (Route speed 3, speed 2, tactic speed 1)
+ 3. Fusion source Mk1 (Energy 6)
 
 #### Propulsion 3
  1. Warp drive Mk1 (Route speed 6, speed 1, tactic speed 1)
  2. Nuclear drive Mk2 (Route speed 2, speed 2, tactic speed 2, energy source 1)
+ 3. Fusion source Mk2 (Energy 7)
 
 #### Propulsion 4
  1. Warp drive Mk2 (Route speed 7, speed 1, tactic speed 1)
  2. Hyper drive Mk2 (Route speed 4, speed 2, tactic speed 1)
+ 3. Tachion source Mk1 (Energy 9)
 
 #### Propulsion 5
  1. Warp drive Mk3 (Route speed 8, speed 1, tactic speed 1)
  2. Hyper drive Mk3 (Route speed 5, speed 2, tactic speed 1)
+ 3. Tachion source Mk2 (Energy 10)
 
 #### Propulsion 6
  1. Warp drive Mk4 (Route speed 9, speed 1, tactic speed 1)
  2. Hyper drive Mk4 (Route speed 6, speed 2, tactic speed 1)
  3. Nuclear drive Mk3 (Route speed 3, speed 3, tactic speed 3, energy source 2)
+ 4. Antimatter source Mk1 (Energy 12)
 
 #### Propulsion 7
  1. Warp drive Mk5 (Route speed 10, speed 1, tactic speed 1)
@@ -286,17 +293,21 @@ can be research only from current level.
  1. Warp drive Mk6 (Route speed 11, speed 1, tactic speed 1)
  2. Hyper drive Mk6 (Route speed 8, speed 2, tactic speed 1)
  3. Impulse engine Mk2 (Route speed 5, speed 3, tactic speed 2)
+ 4. Antimatter source Mk2 (Energy 13)
 
 #### Propulsion 9
  1. Warp drive Mk7 (Route speed 12, speed 1, tactic speed 1)
  2. Hyper drive Mk7 (Route speed 9, speed 2, tactic speed 1)
  3. Impulse engine Mk3 (Route speed 6, speed 3, tactic speed 2)
+ 4. Zero-point source Mk1 (Energy 15)
 
 #### Propulsion 10
  1. Warp drive Mk8 (Route speed 12, speed 2, tactic speed 1)
  2. Hyper drive Mk8 (Route speed 9, speed 3, tactic speed 1)
  3. Impulse engine Mk4 (Route speed 6, speed 3, tactic speed 3)
+ 4. Zero-point source Mk2 (Energy 16)
  
+
 ### Electronics
 
 #### Electronics 1
