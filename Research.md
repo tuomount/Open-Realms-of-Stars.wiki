@@ -249,14 +249,12 @@ can be research only from current level.
  
 ### Propulsion
 
-#### Propulsion 0
- 1. Ion drive Mk1 (Route speed 3, speed 1, tactic speed 1)
- 2. Fission source Mk1 (Energy 4)
-
 #### Propulsion 1
- 1. Ion drive Mk2 (Route speed 4, speed 1, tactic speed 1)
- 2. Nuclear drive Mk1 (Route speed 2, speed 2, tactic speed 1, energy source 1)
- 3. Fission source Mk2 (Energy 5)
+ 1. Ion drive Mk1 (Route speed 3, speed 1, tactic speed 1) (Starting tech)
+ 2. Fission source Mk1 (Energy 4) (Starting tech)
+ 3. Ion drive Mk2 (Route speed 4, speed 1, tactic speed 1)
+ 4. Nuclear drive Mk1 (Route speed 2, speed 2, tactic speed 1, energy source 1)
+ 5. Fission source Mk2 (Energy 5)
 
 #### Propulsion 2
  1. Ion drive Mk3 (Route speed 5, speed 1, tactic speed 1)
