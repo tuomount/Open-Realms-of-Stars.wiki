@@ -1,5 +1,8 @@
 # Planets
 
+![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1470282582553-6352.png)
+Current image about planet view
+
 FIXME: This text is plan for the game not the how it is going to be actually
 implemented.
 
