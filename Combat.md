@@ -24,6 +24,10 @@ defense methods.
 | HE missile    |          50%   |          100% |        yes  |  No         |  50%     |Long  |
 | ECM missile   |           0%   | no effect     |        no   |  No         |  50%     |Very long|
 
+Accuracy is also affected by target computers on attacker's ship. Also target ship's size
+matters how easy it is to hit it. Target ship could also have jammers which make hitting more
+difficult.
+
 Ships also need to have energy source. This allows them to use
 components. Ships also have propulsion system which allows them to move in
 combat. If damage is equal to shield or armor then one shield or armor
