@@ -26,7 +26,7 @@ defense methods.
 
 Accuracy is also affected by target computers on attacker's ship. Also target ship's size
 matters how easy it is to hit it. Target ship could also have jammers which make hitting more
-difficult.
+difficult. Immobilized targets are 15% more easier to hit.
 
 Ships also need to have energy source. This allows them to use
 components. Ships also have propulsion system which allows them to move in
