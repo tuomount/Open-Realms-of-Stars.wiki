@@ -6,20 +6,23 @@ done.
 ## Space combat
 
 There are two different defense methods: Shields and armor.
-There are three different attack methods: Beam weapons, mass drives/Railguns,
-Torpedos/Missiles.
+There are five different attack methods: Beam weapons, mass drives/Railguns,
+High Explosive missiles, Photon torpedos and ECM missiles
 
-Shields protect against beams, armor against mass drives/rail guns.
-Torpedos can be ECM(Destoys shields), photon(Shield protect), HighExplosive(Armor)
+Shields protect against beams and photon torpodes. 
+Armor against mass drives/rail guns and High Explosive missile.
+ECM missile damages only shields.
 
+Following table shows how effective different attacks are against
+defense methods.
 
-|Attack Type    | Shield | Armor | Hull | Need energy | Accuracy |
-|---------------|--------|-------|------|-------------|----------|
-| Beam Weapon   | 100%   |  50%  | 100% |  Yes        | 100%     |
-| Mass drive    |  50%   | 100%  | 100% |  Yes, a lot | 50%      |
-| ECM torpedo   | 100%   |  0%   |  0%  |  No         | 50%      |
-| Photon torpedo| 100%   |  50%  | 100% |  Yes        | 75%      |
-| HE missile    |  50%   | 100%  | 100% |  No         | 50%      |
+|Attack Type    | Shield protect | Armor protect | Hull damage | Need energy | Accuracy |Range |
+|---------------|----------------|---------------|-------------|-------------|----------|------|
+| Beam weapon   |         100%   |          50%  |        yes  |  Yes        | 100%     |Short | 
+| Photon torpedo|         100%   |          50%  |        yes  |  Yes        |  75%     |Medium|
+| Mass drive    |          50%   |          100% |        yes  |  Yes        |  75%     |Medium|
+| HE missile    |          50%   |          100% |        yes  |  No         |  50%     |Long  |
+| ECM missile   |           0%   | no effect     |        no   |  No         |  50%     |Very long|
 
 Ships also need to have energy source. This allows them to use
 components. Ships also have propulsion system which allows them to move in
