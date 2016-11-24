@@ -5,6 +5,8 @@ done.
 
 ## Space combat
 
+![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1474807291532-770.png)
+
 There are two different defense methods: Shields and armor.
 There are five different attack methods: Beam weapons, mass drives/Railguns,
 High Explosive missiles, Photon torpedos and ECM missiles
@@ -40,6 +42,8 @@ Amount of hull points per component depends on ship model. Smaller ships have
 less hull points than big ones. Smaller ships also can fit fewer components.
 
 ## Planetary invasion
+
+![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1474809549466-4350.png)
 
 Occupied planets can be invade either by bombing it from orbit. Which destroys
 planetary improvements or even increases radiation if nukes are used. Other
