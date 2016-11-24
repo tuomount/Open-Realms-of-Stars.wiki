@@ -1,5 +1,7 @@
 # Space races
 
+![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1476935904406-8633.png)
+
 FIXME: Need to check that these abilities match ones in game
 These race are written as a guidelines not how they are actually implemented.
 
