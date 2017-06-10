@@ -34,7 +34,7 @@ Special: No need to eat food, require metal to "grow" population
 
 Classic grey aliens with big eyes.
 
-Max Rad: 3
+Max Rad: 6
 Research: 150%
 Population growth: 50%
 Food require: 100%
@@ -47,7 +47,7 @@ Special: Higher starting technology
 These are big space creature have high rad resistance and tougher ship by hull
 points. These should look more massive than others.
 
-Max Rad: 6
+Max Rad: 3
 Research: 100%
 Population growth: 50%
 Food require: 125%
@@ -89,3 +89,15 @@ Population growth: 100%
 Food require: 100%
 Diplomacy: 0
 Mining speed: 200%
+
+### Radioactive race (No name yet)
+
+Race which does not have max rad but minimum rad.
+Tends to use nukes to get more rad for planet.
+
+Min Rad: 5
+Research: 100%
+Population growth: 100%
+Food require: 100%
+Diplomacy: -2
+Mining speed: 100%
