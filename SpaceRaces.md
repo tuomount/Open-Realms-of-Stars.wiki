@@ -6,67 +6,64 @@ FIXME: Need to check that these abilities match ones in game
 These race are written as a guidelines not how they are actually implemented.
 
 ### Humans
+Humans are great diplomats but they are about average in everything else.
+* Max radiation: 4
+* Production: 100%
+* Mining: 100%
+* Research: 100%
+* Growth: 100%
+* Food require: 100%
+* Culture: 100%
+* Diplomacy bonus: 2
+* Special: None
 
-These needs to be. Maybe even put more than one human group since
-there are most facial graphics for humans.
-Max Rad: 4
-Research: 100%
-Population growth: 100%
-Food require: 100%
-Diplomacy: +2
-Mining speed: 100%
+### Mechions
+Mechanical beings whom do not eat food. Each now population must be built.
+* Max radiation: 8
+* Production: 100%
+* Mining: 150%
+* Research: 50%
+* Growth: 0%
+* Food require: 0%
+* Culture: 50%
+* Diplomacy bonus: -2
+* Special: Population needs to be built
 
-### Machine race (Mechions)
+### Greyans
+Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers.
+* Max radiation: 6
+* Production: 100%
+* Mining: 100%
+* Research: 150%
+* Growth: 50%
+* Food require: 100%
+* Culture: 100%
+* Diplomacy bonus: 0
+* Special: None
 
-These guys should not need food and should sustain high radiation. Building
-more machine population requires metal. Maybe somewhat slower to research
-new technology.
+### Centaurs
+Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their enormous size their space ships are more rigid. Centaurs need more food to survive.
+* Max radiation: 3
+* Production: 100%
+* Mining: 100%
+* Research: 100%
+* Growth: 50%
+* Food require: 125%
+* Culture: 100%
+* Diplomacy bonus: -1
+* Special: Stronger ships
 
-Max Rad: 8
-Research: 50%
-Population growth: No growth, requires production
-Food require: None
-Diplomacy: -2
-Mining speed: 150%
-Special: No need to eat food, require metal to "grow" population
-
-### Classic greys (Greyans)
-
-Classic grey aliens with big eyes.
-
-Max Rad: 6
-Research: 150%
-Population growth: 50%
-Food require: 100%
-Diplomacy: 0
-Mining speed: 100%
-Special: Higher starting technology
-
-### Big space creature (Centaurs)
-
-These are big space creature have high rad resistance and tougher ship by hull
-points. These should look more massive than others.
-
-Max Rad: 3
-Research: 100%
-Population growth: 50%
-Food require: 125%
-Diplomacy: -1
-Mining speed: 100%
-Special: Ships have one extra hull for each component.
-
-### Military race (Sporks)
-
-These are aggressive race which tend to make war more easily than other.
-
-Max Rad: 5
-Research: 100%
-Population growth: 100%
-Food require: 100%
-Diplomacy: -3
-Mining speed: 100%
-Special: Better combat technology in start and extra ship. Better fighting 
-population.
+### Sporks
+Aggressive and warmongering species.
+* Max radiation: 5
+* Production: 100%
+* Mining: 100%
+* Research: 100%
+* Growth: 100%
+* Food require: 100%
+* Culture: 100%
+* Diplomacy bonus: -3
+* Special: None
 
 ### Fast growing race (No name yet)
 
