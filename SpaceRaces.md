@@ -63,7 +63,7 @@ Aggressive and warmongering species.
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: -3
-* Special: None
+* Special: Extra scout ship at start
 
 ### Fast growing race (No name yet)
 
