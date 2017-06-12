@@ -69,7 +69,7 @@ Aggressive and warmongering species.
 
 ### Mothoids
 Mothoids are sentient insects with hivemind. They are fast breeding race. Their song is hypnotic so cultural bonus is granted.Mothoids exo-skeleton is weak and therefore get negative bonus on mining and troop power.
-** Max radiation: 6
+* Max radiation: 6
 * Troop power: 9
 * Production: 100%
 * Mining: 50%
