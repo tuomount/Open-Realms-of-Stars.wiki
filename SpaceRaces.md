@@ -8,6 +8,7 @@ These race are written as a guidelines not how they are actually implemented.
 ### Humans
 Humans are great diplomats but they are about average in everything else.
 * Max radiation: 4
+* Troop power: 10
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -20,6 +21,7 @@ Humans are great diplomats but they are about average in everything else.
 ### Mechions
 Mechanical beings whom do not eat food. Each now population must be built.
 * Max radiation: 8
+* Troop power: 12
 * Production: 100%
 * Mining: 150%
 * Research: 50%
@@ -32,6 +34,7 @@ Mechanical beings whom do not eat food. Each now population must be built.
 ### Greyans
 Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers.
 * Max radiation: 6
+* Troop power: 8
 * Production: 100%
 * Mining: 100%
 * Research: 150%
@@ -39,11 +42,12 @@ Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: 0
-* Special: None
+* Special: Electronics and propulsion tech is hight at start
 
 ### Centaurs
 Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their enormous size their space ships are more rigid. Centaurs need more food to survive.
 * Max radiation: 3
+* Troop power: 14
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -56,6 +60,7 @@ Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their eno
 ### Sporks
 Aggressive and warmongering species.
 * Max radiation: 5
+* Troop power: 12
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -63,18 +68,20 @@ Aggressive and warmongering species.
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: -3
-* Special: Extra scout ship at start
+* Special: Extra scout ship and higher combat tech at start
 
-### Fast growing race (No name yet)
-
-Race that grows faster than others.
-
-Max Rad: 6
-Research: 100%
-Population growth: 200%
-Food require: 100%
-Diplomacy: 0
-Mining speed: 100%
+### Mothoids
+Mothoids are sentient insects with hivemind. They are fast breeding race.
+* Max radiation: 6
+* Troop power: 9
+* Production: 100%
+* Mining: 50%
+* Research: 100%
+* Growth: 150%
+* Food require: 100%
+* Culture: 150%
+* Diplomacy bonus: 0
+* Special: No defense tech but one Planetary improvement tech at start
 
 ### Mole race (No name yet)
 
