@@ -2,9 +2,6 @@
 
 ![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1476935904406-8633.png)
 
-FIXME: Need to check that these abilities match ones in game
-These race are written as a guidelines not how they are actually implemented.
-
 ### Humans
 Humans are great diplomats but they are about average in everything else.
 * Max radiation: 4
@@ -71,8 +68,8 @@ Aggressive and warmongering species.
 * Special: Extra scout ship and higher combat tech at start
 
 ### Mothoids
-Mothoids are sentient insects with hivemind. They are fast breeding race.
-* Max radiation: 6
+Mothoids are sentient insects with hivemind. They are fast breeding race. Their song is hypnotic so cultural bonus is granted.Mothoids exo-skeleton is weak and therefore get negative bonus on mining and troop power.
+** Max radiation: 6
 * Troop power: 9
 * Production: 100%
 * Mining: 50%
