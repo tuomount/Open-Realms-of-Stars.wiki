@@ -80,6 +80,19 @@ Mothoids are sentient insects with hivemind. They are fast breeding race. Their 
 * Diplomacy bonus: 0
 * Special: No defense tech but one Planetary improvement tech at start
 
+### Teuthidaes
+Teuthidaes are octopus like creatures. They are scientific and military focused race. Their ships have built-in cloaking devices.
+* Max radiation: 4
+* Troop power: 10
+* Production: 100%
+* Mining: 100%
+* Research: 150%
+* Growth: 100%
+* Food require: 125%
+* Culture: 100%
+* Diplomacy bonus: -2
+* Special: Each ship has built-in cloaking device
+
 ### Mole race (No name yet)
 
 Race that can digger faster by population
