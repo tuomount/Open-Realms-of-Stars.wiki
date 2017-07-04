@@ -1,6 +1,6 @@
 # Space races
 
-![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1476935904406-8633.png)
+![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1499192525488-8528.png)
 
 ### Humans
 Humans are great diplomats but they are about average in everything else.
