@@ -1,6 +1,4 @@
-## Research
-FIXME: This is plan how to make research in game, not actual implementation.
-TODO: starbase improvements are missing.
+# Research
 
 Here are the following technologies to research:
  * Combat
@@ -14,343 +12,1215 @@ Each of them has 10 levels. Each level can have multiple sub level. At least
 half(Rounded down) of each level must be studied before moving to next level. Sublevels
 can be research only from current level.
 
-### Combat
+## Combat technology
 
-#### Combat 1
- 1. Laser Mk 1
- 2. Railgun Mk 1
- 3. Photon torpedo Mk 1
+### Combat - 1
 
-#### Combat 2
- 1. Laser Mk 2
- 2. Railgun Mk 2
- 3. Photon torpedo Mk 2
- 4. Planetary invasion module
+1. Laser Mk1
+Cost: 6 Metal: 3
+Energy: 1
+Damage: 1 Range:1
+Hit: 100%, 50% penetrates armor
 
-#### Combat 3
- 1. Laser Mk 3
- 2. Railgun Mk 3
- 3. Photon torpedo Mk 3
- 4. ECM torpedo Mk1
- 5. HE Missile Mk1
+2. Railgun Mk1
+Cost: 4 Metal: 4
+Energy: 1
+Damage: 1 Range:2
+Hit: 50%, 50% penetrates shields
 
-#### Combat 4
- 1. Laser Mk 4
- 2. Railgun Mk 4
- 3. Photon torpedo Mk 4
- 4. ECM torpedo Mk1
- 5. HE Missile Mk2
- 6. Orbital bombs Mk1
+3. Photon torpedo Mk1
+Cost: 6 Metal: 4
+Energy: 1
+Damage: 1 Range:2
+Hit: 75%, 50% penetrates armor
 
-#### Combat 5
- 1. Laser Mk 5
- 2. Railgun Mk 5
- 3. Photon torpedo Mk 5
- 4. ECM torpedo Mk2
- 5. HE Missile Mk3
- 6. Orbital bombs Mk2
+### Combat - 2
 
-#### Combat 6
- 1. Phasors Mk 1
- 2. Mass Drive Mk 1
- 3. Photon torpedo Mk 6
- 4. ECM torpedo Mk3
- 5. HE Missile Mk4
+1. Laser Mk2
+Cost: 6 Metal: 3
+Energy: 1
+Damage: 2 Range:1
+Hit: 100%, 50% penetrates armor
 
-#### Combat 7
- 1. Phasors Mk 2
- 2. Mass Drive Mk 2
- 3. Photon torpedo Mk 7
- 4. ECM torpedo Mk4
- 5. HE Missile Mk5
- 6. Shock trooper module
- 
-#### Combat 8
- 1. Phasors Mk 3
- 2. Mass Drive Mk 3
- 3. Photon torpedo Mk 8
- 4. ECM torpedo Mk5
- 5. HE Missile Mk6
- 6. Orbital nuke
- 
-#### Combat 9
- 1. Antimatter beam Mk 1
- 2. Mass Drive Mk 4
- 3. Photon torpedo Mk 9
- 4. ECM torpedo Mk6
- 5. HE Missile Mk7
- 6. Orbital smart bombs
- 
-#### Combat 10
- 1. Antimatter beam Mk 2
- 2. Mass Drive Mk 5
- 3. Photon torpedo Mk 10
- 4. ECM torpedo Mk7
- 5. HE Missile Mk8
- 
-### Defense
+2. Railgun Mk2
+Cost: 4 Metal: 4
+Energy: 1
+Damage: 2 Range:2
+Hit: 50%, 50% penetrates shields
 
-#### Defense 1
- 1. Shield Mk1
- 2. Armor Plating Mk1
+3. Photon torpedo Mk2
+Cost: 6 Metal: 4
+Energy: 1
+Damage: 2 Range:2
+Hit: 75%, 50% penetrates armor
 
-#### Defense 2
- 1. Shield Mk2
- 2. Armor Plating Mk2
+4. Planetary invasion module
+Cost: 6 Metal: 8
+Energy: 1
+Troop combat: 50%
 
-#### Defense 3
- 1. Shield Mk3
- 2. Armor Plating Mk3
- 3. Planetary Defense Turret Mk1
+### Combat - 3
 
-#### Defense 4
- 1. Shield Mk4
- 2. Armor Plating Mk4
- 3. Shield generator Mk1
+1. Laser Mk3
+Cost: 6 Metal: 3
+Energy: 2
+Damage: 3 Range:1
+Hit: 100%, 50% penetrates armor
 
-#### Defense 5
- 1. Shield Mk5
- 2. Armor Plating Mk5
- 3. Planetary Defense Turret Mk2
+2. Railgun Mk3
+Cost: 4 Metal: 4
+Energy: 2
+Damage: 3 Range:2
+Hit: 50%, 50% penetrates shields
 
-#### Defense 6
- 1. Shield Mk6
- 2. Armor Plating Mk6
+3. Photon torpedo Mk3
+Cost: 6 Metal: 4
+Energy: 2
+Damage: 3 Range:2
+Hit: 75%, 50% penetrates armor
 
-#### Defense 7
- 1. Shield Mk7
- 2. Armor Plating Mk7
+4. ECM torpedo Mk1
+Cost: 8 Metal: 2
+Shield damage: 3 Range:4
+Hit: 50%, damages only shields
 
-#### Defense 8
- 1. Shield Mk8
- 2. Armor Plating Mk8
- 3. Planetary Defense Turret Mk3
+5. HE Missile Mk1
+Cost: 3 Metal: 6
+Damage: 3 Range:3
+Hit: 50%, 50% penetrates shields
 
-#### Defense 9
- 1. Shield Mk9
- 2. Armor Plating Mk9
- 3. Shield generator Mk2
+### Combat - 4
 
-#### Defense 10
- 1. Shield Mk10
- 2. Armor Plating Mk10
- 
-### Ship Designs
+1. Laser Mk4
+Cost: 7 Metal: 3
+Energy: 2
+Damage: 4 Range:1
+Hit: 100%, 50% penetrates armor
 
-#### Ship Design 1
- 1. Scout Mk1 (4 slots,small ship, 1 hull per slot)
- 2. Destroyer Mk1(6 slots,medium ship, 1 hull per slot)
- 3. Colony (4 slots,medium ship, 1 hull per slot, Colony/Troop module, no weapons)
- 
-#### Ship Design 2
- 1. Probe (4 slots,small ship, 1 hull per slot, No weapons allowed, FTL one faster)
- 2. Small Freighter (6 slots,medium ship, 1 hull per slot, Colony/Troop module or cargo, No weapons)
- 3. Small Starbase Mk1 (4 slots, starbase, 1 hull per slot)
+2. Railgun Mk4
+Cost: 4 Metal: 5
+Energy: 2
+Damage: 4 Range:2
+Hit: 50%, 50% penetrates shields
 
-#### Ship Design 3
- 1. Destroyer Mk2 (6 slots,medium ship, 2 hull per slot)
- 2. Small Starbase Mk2 (4 slots, starbase, 2 hull per slot)
- 3. Corvette Mk1 (5 slots,small ship, 1 hull per slot)
+3. Photon torpedo Mk4
+Cost: 7 Metal: 4
+Energy: 2
+Damage: 4 Range:2
+Hit: 75%, 50% penetrates armor
 
-#### Ship Design 4
- 1. Medium Freighter (8 slots,large ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
- 2. Medium Starbase (6 slots, starbase, 2 hull per slot)
- 3. Scout Mk2 (4 slots,small ship, 2 hull per slot)
+4. ECM torpedo Mk2
+Cost: 9 Metal: 2
+Shield damage: 4 Range:4
+Hit: 50%, damages only shields
 
-#### Ship Design 5
- 1. Cruiser (8 slots, Large ship, 2 hull per slot)
- 2. Battleship Mk 1 (10 slots, Huge ship, 2 hull per slot)
- 3. Privateer Mk1 (6 slots, medium ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
- 
-#### Ship Design 6
- 1. Large Starbase (8 slots, starbase, 3 hull per slot)
- 2. Large Freighter (10 slots,huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
- 3. Corvette Mk2 (5 slots,small ship, 2 hull per slot)
+5. HE Missile Mk2
+Cost: 3 Metal: 7
+Damage: 4 Range:3
+Hit: 50%, 50% penetrates shields
 
-#### Ship Design 7
- 1. BattleCruiser Mk 1(9 slots, Large ship, 2 hull per slot)
- 2. Privateer Mk2 (8 slots, Large ship, 2 hull per slot, Colony/Troop module or cargo, privateer module)
- 3. Scout Mk3 (4 slots,small ship, 3 hull per slot)
+6. Orbital bombs Mk1
+Cost: 6 Metal: 3
+Orbital bombs: 40% hit chance
 
-#### Ship Design 8
- 1. Massive Freighter (12 slots, Huge ship, 2 hull per slot, Colony/Troop module or cargo, No weapons)
- 2. Massive Starbase (10 slots, starbase, 4 hull per slot)
- 3. Corvette Mk3 (5 slots,small ship, 3 hull per slot)
- 4. Destroyer Mk3 (6 slots,medium ship, 3 hull per slot)
- 
-#### Ship Design 9
- 1. Battleship  Mk2 (10 slots, Huge ship, 3 hull per slot)
- 2. Privateer Mk3 (8 slots, large ship, 3 hull per slot, Colony/Troop module or cargo, privateer module)
- 3. BattleCruiser Mk2 (9 slots, Large ship, 3 hull per slot)
+### Combat - 5
 
-#### Ship Design 10
- 1. Scout Mk4 (4 slots,small ship, 4 hull per slot)
- 2. Destroyer Mk4 (6 slots,medium ship, 4 hull per slot)
- 3. Capital Ship (10 slots, Huge ship, 4 hull per slot)
- 
-### Planetary Improvements
+1. Laser Mk5
+Cost: 8 Metal: 3
+Energy: 2
+Damage: 5 Range:1
+Hit: 100%, 50% penetrates armor
 
-#### Planetary Improvement 0
- 1. Factory (+1 production)
- 2. Mine (+1 metal)
- 3. Farm (+1 food)
- 4. Space dock (Allow space ship building, 1 per planet,maintenace 1)
+2. Railgun Mk5
+Cost: 5 Metal: 5
+Energy: 2
+Damage: 5 Range:2
+Hit: 50%, 50% penetrates shields
 
-#### Planetary Improvement 1
- 1. Laboratory (+1 research)
- 2. Barracks (Double defending citizen military value, 1 per planet,maintenace 1)
- 3. Tax center (+1 credits, 1 per planet)
+3. Photon torpedo Mk5
+Cost: 8 Metal: 4
+Energy: 2
+Damage: 5 Range:2
+Hit: 75%, 50% penetrates armor
 
- 
-#### Planetary Improvement 2
- 1. Advanced Farm (+2 food, maintenance 0.25)
- 2. Advanced mine (+2 metal, maintenance 0.25)
- 3. Advanced factory (+2 production, maintenance 0.25)
- 
-#### Planetary Improvement 3
- 1. Advanced laboratory (+2 research, maintenance 0.25)
- 2. Market center (+1 credits, 1 per planet)
- 3. Culture center (+1 culture, 1 per planet,maintenace 0.25)
+4. ECM torpedo Mk3
+Cost: 9 Metal: 3
+Shield damage: 5 Range:4
+Hit: 50%, damages only shields
 
-#### Planetary Improvement 4
- 1. Trade center (+2 credits, 1 per planet)
- 2. Extreme sports center (+2 culture, 1 per planet, maintenace 1)
- 3. Recycle center(50% metal back when improvement is destroyed, maintenace 1)
+5. HE Missile Mk3
+Cost: 3 Metal: 8
+Damage: 5 Range:3
+Hit: 50%, 50% penetrates shields
 
-#### Planetary Improvement 5
- 1. Farming center (+3 food, maintenance 0.25, 1 per planet)
- 2. Mining center (+3 metal, maintenance 0.25, 1 per planet)
- 3. Manufacturing center (+3 production, maintenance 0.25, 1 per planet)
- 4. Radiation dampener (-1 radiation, maintenance 1, 1 per planet)
+6. Orbital bombs Mk2
+Cost: 8 Metal: 4
+Orbital bombs: 75% hit chance
 
-#### Planetary Improvement 6
- 1. Research center (+3 research, maintenance 0.25, 1 per planet)
- 2. Stock market (+3 credits, 1 per planet)
- 3. Galactic sports center (+3 culture, 1 per planet,maintenace 1)
+### Combat - 6
 
-#### Planetary Improvement 7
- 1. New technology center (+3 research, +1 culture, maintenance 0.5, 1 per planet)
- 2. VR movie center (+2 credits, +2 culture, 1 per planet)
- 3. Advanced recycle center(75% metal back when improvement is destroyed, maintenace 1)
+1. Phasors Mk1
+Cost: 8 Metal: 3
+Energy: 3
+Damage: 6 Range:2
+Hit: 100%, 50% penetrates armor
 
-#### Planetary Improvement 8
- 1. Galactic Bank (+4 credits, 1 per planet)
- 2. Radiation well (-1 radiation, maintenance 1, 1 per planet)
+2. Massdrive Mk1
+Cost: 5 Metal: 5
+Energy: 3
+Damage: 6 Range:3
+Hit: 50%, 50% penetrates shields
 
-#### Planetary Improvement 9
- 1. Hydropodic farming center (+4 food, maintenance 0.33, 1 per planet)
- 2. Nanobot mining center (+4 metal, maintenance 0.33, 1 per planet)
- 3. Nanobot manufacturing center (+4 production, maintenance 0.33, 1 per planet)
+3. Photon torpedo Mk6
+Cost: 8 Metal: 4
+Energy: 3
+Damage: 6 Range:3
+Hit: 75%, 50% penetrates armor
 
-#### Planetary Improvement 10
- 1. Neural research center (+4 research, maintenance 0.33, 1 per planet)
- 2. Super AI center (+4 research, +1 production,maintenance 1, 1 per planet)
- 3. Replicator center (+2 production, +2 credits, 1 per planet)
- 
-### Propulsion
+4. ECM torpedo Mk4
+Cost: 10 Metal: 3
+Shield damage: 6 Range:5
+Hit: 50%, damages only shields
 
-#### Propulsion 1
- 1. Ion drive Mk1 (Route speed 3, speed 1, tactic speed 1) (Starting tech)
- 2. Fission source Mk1 (Energy 4) (Starting tech)
- 3. Ion drive Mk2 (Route speed 4, speed 1, tactic speed 1)
- 4. Nuclear drive Mk1 (Route speed 2, speed 2, tactic speed 1, energy source 1)
- 5. Fission source Mk2 (Energy 5)
+5. HE Missile Mk4
+Cost: 4 Metal: 8
+Damage: 6 Range:4
+Hit: 50%, 50% penetrates shields
 
-#### Propulsion 2
- 1. Ion drive Mk3 (Route speed 5, speed 1, tactic speed 1)
- 2. Hyper drive Mk1 (Route speed 3, speed 2, tactic speed 1)
- 3. Fusion source Mk1 (Energy 6)
+### Combat - 7
 
-#### Propulsion 3
- 1. Warp drive Mk1 (Route speed 6, speed 1, tactic speed 1)
- 2. Nuclear drive Mk2 (Route speed 2, speed 2, tactic speed 2, energy source 1)
- 3. Fusion source Mk2 (Energy 7)
+1. Phasors Mk2
+Cost: 9 Metal: 3
+Energy: 3
+Damage: 7 Range:2
+Hit: 100%, 50% penetrates armor
 
-#### Propulsion 4
- 1. Warp drive Mk2 (Route speed 7, speed 1, tactic speed 1)
- 2. Hyper drive Mk2 (Route speed 4, speed 2, tactic speed 1)
- 3. Tachion source Mk1 (Energy 9)
+2. Massdrive Mk2
+Cost: 6 Metal: 6
+Energy: 3
+Damage: 7 Range:3
+Hit: 50%, 50% penetrates shields
 
-#### Propulsion 5
- 1. Warp drive Mk3 (Route speed 8, speed 1, tactic speed 1)
- 2. Hyper drive Mk3 (Route speed 5, speed 2, tactic speed 1)
- 3. Tachion source Mk2 (Energy 10)
+3. Photon torpedo Mk7
+Cost: 9 Metal: 4
+Energy: 3
+Damage: 7 Range:3
+Hit: 75%, 50% penetrates armor
 
-#### Propulsion 6
- 1. Warp drive Mk4 (Route speed 9, speed 1, tactic speed 1)
- 2. Hyper drive Mk4 (Route speed 6, speed 2, tactic speed 1)
- 3. Nuclear drive Mk3 (Route speed 3, speed 3, tactic speed 3, energy source 2)
- 4. Antimatter source Mk1 (Energy 12)
+4. ECM torpedo Mk5
+Cost: 11 Metal: 3
+Shield damage: 7 Range:5
+Hit: 50%, damages only shields
 
-#### Propulsion 7
- 1. Warp drive Mk5 (Route speed 10, speed 1, tactic speed 1)
- 2. Hyper drive Mk5 (Route speed 7, speed 2, tactic speed 1)
- 3. Impulse engine Mk1 (Route speed 4, speed 3, tactic speed 2)
+5. HE Missile Mk5
+Cost: 4 Metal: 9
+Damage: 7 Range:4
+Hit: 50%, 50% penetrates shields
 
-#### Propulsion 8
- 1. Warp drive Mk6 (Route speed 11, speed 1, tactic speed 1)
- 2. Hyper drive Mk6 (Route speed 8, speed 2, tactic speed 1)
- 3. Impulse engine Mk2 (Route speed 5, speed 3, tactic speed 2)
- 4. Antimatter source Mk2 (Energy 13)
+6. Shock trooper module
+Cost: 6 Metal: 8
+Energy: 1
+Troop combat: 90%
 
-#### Propulsion 9
- 1. Warp drive Mk7 (Route speed 12, speed 1, tactic speed 1)
- 2. Hyper drive Mk7 (Route speed 9, speed 2, tactic speed 1)
- 3. Impulse engine Mk3 (Route speed 6, speed 3, tactic speed 2)
- 4. Zero-point source Mk1 (Energy 15)
+### Combat - 8
 
-#### Propulsion 10
- 1. Warp drive Mk8 (Route speed 12, speed 2, tactic speed 1)
- 2. Hyper drive Mk8 (Route speed 9, speed 3, tactic speed 1)
- 3. Impulse engine Mk4 (Route speed 6, speed 3, tactic speed 3)
- 4. Zero-point source Mk2 (Energy 16)
- 
+1. Phasors Mk3
+Cost: 10 Metal: 3
+Energy: 3
+Damage: 8 Range:2
+Hit: 100%, 50% penetrates armor
 
-### Electronics
+2. Massdrive Mk3
+Cost: 7 Metal: 7
+Energy: 3
+Damage: 8 Range:3
+Hit: 50%, 50% penetrates shields
 
-#### Electronics 1
- 1. Scanner Mk1 (Range 2, Cloaking detection 20%)
- 2. Planetary scanner Mk1 (Range 3, Cloaking detection 40%)
- 1. Cloaking device Mk1 (Cloaking 20%)
+3. Photon torpedo Mk8
+Cost: 10 Metal: 4
+Energy: 3
+Damage: 8 Range:3
+Hit: 75%, 50% penetrates armor
 
-#### Electronics 2
- 1. Cloaking device Mk2 (Cloaking 40%)
- 2. Targeting computer Mk1 (+10 Accuracy, 1 per ship)
+4. ECM torpedo Mk6
+Cost: 12 Metal: 3
+Shield damage: 8 Range:5
+Hit: 50%, damages only shields
 
-#### Electronics 3
- 1. Scanner Mk2 (Range 3, Cloaking detection 40%)
- 2. Jammer Mk1 (-5 accuracy against torpedos, 1 per ship)
- 3. Planetary scanner Mk2 (Range 4, Cloaking detection 80%)
+5. HE Missile Mk6
+Cost: 4 Metal: 10
+Damage: 8 Range:4
+Hit: 50%, 50% penetrates shields
 
-#### Electronics 4
- 1. Cloaking device Mk3 (Cloaking 60%)
- 2. Targeting computer Mk2 (+20 Accuracy, 1 per ship)
- 3. LR Scanner Mk1 (Range 5, Cloaking detection 20%)
+6. Orbital nuke
+Cost: 10 Metal: 10
 
-#### Electronics 5
- 1. Scanner Mk3 (Range 4, Cloaking detection 60%)
- 2. Jammer Mk2 (-10 accuracy against torpedos, 1 per ship)
- 3. Planetary scanner Mk3 (Range 5, Cloaking detection 100%)
+### Combat - 9
 
-#### Electronics 6
- 1. Cloaking device Mk4 (Cloaking 80%)
- 2. Targeting computer Mk3 (+30 Accuracy, 1 per ship)
- 3. LR Scanner Mk2 (Range 6, Cloaking detection 40%)
+1. Antimatter beam Mk1
+Cost: 12 Metal: 6
+Energy: 4
+Damage: 9 Range:3
+Hit: 100%, 50% penetrates armor
 
-#### Electronics 7
- 1. Scanner Mk4 (Range 4, Cloaking detection 80%)
- 2. Jammer Mk3 (-15 accuracy against torpedos, 1 per ship)
- 
-#### Electronics 8
- 1. Cloaking device Mk5 (Cloaking 100%)
- 2. Planetary scanner Mk4 (Range 6, Cloaking detection 120%)
- 3. LR Scanner Mk3 (Range 7, Cloaking detection 60%)
+2. Massdrive Mk4
+Cost: 8 Metal: 8
+Energy: 4
+Damage: 9 Range:4
+Hit: 50%, 50% penetrates shields
 
-#### Electronics 9
- 1. Scanner Mk5 (Range 5, Cloaking detection 100%)
- 2. Targeting computer Mk4 (+40 Accuracy, 1 per ship)
+3. Photon torpedo Mk9
+Cost: 11 Metal: 4
+Energy: 4
+Damage: 9 Range:4
+Hit: 75%, 50% penetrates armor
 
-#### Electronics 10
- 1. Cloaking device Mk6 (Cloaking 120%)
- 2. Jammer Mk4 (-20 accuracy against torpedos, 1 per ship)
- 2. Planetary scanner Mk5 (Range 7, Cloaking detection 140%)
+4. ECM torpedo Mk7
+Cost: 12 Metal: 4
+Shield damage: 9 Range:6
+Hit: 50%, damages only shields
+
+5. HE Missile Mk7
+Cost: 4 Metal: 11
+Damage: 9 Range:5
+Hit: 50%, 50% penetrates shields
+
+6. Orbital smart bombs
+Cost: 12 Metal: 4
+Orbital bombs: 90% hit chance
+
+### Combat - 10
+
+1. Antimatter beam Mk1
+Cost: 12 Metal: 6
+Energy: 4
+Damage: 9 Range:3
+Hit: 100%, 50% penetrates armor
+
+2. Massdrive Mk5
+Cost: 9 Metal: 9
+Energy: 4
+Damage: 10 Range:4
+Hit: 50%, 50% penetrates shields
+
+3. Photon torpedo Mk10
+Cost: 12 Metal: 5
+Energy: 4
+Damage: 10 Range:4
+Hit: 75%, 50% penetrates armor
+
+4. ECM torpedo Mk8
+Cost: 13 Metal: 4
+Shield damage: 10 Range:6
+Hit: 50%, damages only shields
+
+5. HE Missile Mk8
+Cost: 5 Metal: 12
+Damage: 10 Range:5
+Hit: 50%, 50% penetrates shields
+
+## Defense technology
+
+### Defense - 1
+
+1. Shield Mk1
+Cost: 5 Metal: 1
+Energy: 1
+Shield value:1
+
+2. Armor plating Mk1
+Cost: 2 Metal: 4
+Armor value:1
+
+### Defense - 2
+
+1. Shield Mk2
+Cost: 7 Metal: 1
+Energy: 1
+Shield value:2
+
+2. Armor plating Mk2
+Cost: 3 Metal: 6
+Armor value:2
+
+3. Planetary defense turret Mk1
+Big and powerful defense turret
+Cost: Prod.:20 Metal:20
+Damage: 3
+### Defense - 3
+
+1. Shield Mk3
+Cost: 8 Metal: 1
+Energy: 2
+Shield value:3
+
+2. Armor plating Mk3
+Cost: 3 Metal: 7
+Armor value:3
+
+### Defense - 4
+
+1. Shield Mk4
+Cost: 8 Metal: 2
+Energy: 2
+Shield value:4
+
+2. Armor plating Mk4
+Cost: 4 Metal: 7
+Armor value:4
+
+3. Shield generator Mk1
+Cost: 6 Metal: 1
+Energy: 1
+Shield generator: 1
+
+### Defense - 5
+
+1. Shield Mk5
+Cost: 9 Metal: 2
+Energy: 2
+Shield value:5
+
+2. Armor plating Mk5
+Cost: 4 Metal: 8
+Armor value:5
+
+3. Planetary defense turret Mk2
+Huge defense turret
+Cost: Prod.:50 Metal:50
+Damage: 6
+### Defense - 6
+
+1. Shield Mk6
+Cost: 10 Metal: 2
+Energy: 3
+Shield value:6
+
+2. Armor plating Mk6
+Cost: 4 Metal: 9
+Armor value:6
+
+### Defense - 7
+
+1. Shield Mk7
+Cost: 11 Metal: 2
+Energy: 3
+Shield value:7
+
+2. Armor plating Mk7
+Cost: 4 Metal: 10
+Armor value:7
+
+### Defense - 8
+
+1. Shield Mk8
+Cost: 11 Metal: 3
+Energy: 3
+Shield value:8
+
+2. Armor plating Mk8
+Cost: 5 Metal: 11
+Armor value:8
+
+3. Planetary defense turret Mk3
+Biggest and meanest defense turret
+Cost: Prod.:70 Metal:70
+Damage: 9
+### Defense - 9
+
+1. Shield Mk9
+Cost: 10 Metal: 2
+Energy: 3
+Shield value:9
+
+2. Armor plating Mk9
+Cost: 5 Metal: 13
+Armor value:9
+
+3. Shield generator Mk2
+Cost: 8 Metal: 2
+Energy: 1
+Shield generator: 2
+
+### Defense - 10
+
+1. Shield Mk10
+Cost: 11 Metal: 3
+Energy: 3
+Shield value:10
+
+2. Armor plating Mk10
+Cost: 6 Metal: 15
+Armor value:10
+
+## Hull technology
+
+### Hulls - 1
+
+1. Scout Mk1
+Cost: 5 Metal: 5
+Slots:4 Hull:4
+Size:Small
+Normal, All weapons allowed. No cargo.
+
+2. Destroyer Mk1
+Cost: 6 Metal: 8
+Slots:6 Hull:6
+Size:Medium
+Normal, All weapons allowed. No cargo.
+
+3. Colonization module
+Cost: 2 Metal: 4
+Energy: 1
+
+3. Colony
+Cost: 4 Metal: 6
+Slots:4 Hull:4
+Size:Medium
+Freighter, no weapons allowed. Cargo
+ship
+
+### Hulls - 2
+
+1. Probe
+Cost: 2 Metal: 2
+Slots:4 Hull:4
+Size:Small
+Probe, no weapons allowed. FTL speed
+faster.
+
+2. Small freighter
+Cost: 4 Metal: 6
+Slots:6 Hull:6
+Size:Medium
+Freighter, no weapons allowed. Cargo
+ship
+
+3. Small starbase Mk1
+Cost: 6 Metal: 6
+Slots:4 Hull:4
+Size:Small
+Starbase, No engine, Starbase
+components
+
+### Hulls - 3
+
+1. Destroyer Mk2
+Cost: 6 Metal: 10
+Slots:6 Hull:12
+Size:Medium
+Normal, All weapons allowed. No cargo.
+
+2. Corvette Mk1
+Cost: 5 Metal: 6
+Slots:5 Hull:5
+Size:Small
+Normal, All weapons allowed. No cargo.
+
+3. Small starbase Mk2
+Cost: 6 Metal: 8
+Slots:4 Hull:8
+Size:Small
+Starbase, No engine, Starbase
+components
+
+### Hulls - 4
+
+1. Medium freighter
+Cost: 6 Metal: 12
+Slots:8 Hull:8
+Size:Large
+Freighter, no weapons allowed. Cargo
+ship
+
+2. Medium starbase
+Cost: 8 Metal: 10
+Slots:6 Hull:12
+Size:Medium
+Starbase, No engine, Starbase
+components
+
+3. Scout Mk2
+Cost: 4 Metal: 8
+Slots:4 Hull:8
+Size:Small
+Normal, All weapons allowed. No cargo.
+
+### Hulls - 5
+
+1. Cruiser
+Cost: 8 Metal: 14
+Slots:8 Hull:16
+Size:Large
+Normal, All weapons allowed. No cargo.
+
+2. Battleship Mk1
+Cost: 20 Metal: 20
+Slots:10 Hull:20
+Size:Huge
+Normal, All weapons allowed. No cargo.
+
+3. Privateer Module
+Cost: 6 Metal: 4
+Energy: 1
+
+3. Privateer Mk1
+Cost: 8 Metal: 8
+Slots:6 Hull:12
+Size:Medium
+Privateer, Weapons, cargo and
+privateering.
+
+### Hulls - 6
+
+1. Large freighter
+Cost: 12 Metal: 20
+Slots:10 Hull:20
+Size:Huge
+Freighter, no weapons allowed. Cargo
+ship
+
+2. Large starbase
+Cost: 15 Metal: 15
+Slots:8 Hull:24
+Size:Large
+Starbase, No engine, Starbase
+components
+
+3. Corvette Mk2
+Cost: 6 Metal: 8
+Slots:5 Hull:10
+Size:Small
+Normal, All weapons allowed. No cargo.
+
+### Hulls - 7
+
+1. Battle cruiser Mk1
+Cost: 12 Metal: 12
+Slots:9 Hull:18
+Size:Large
+Normal, All weapons allowed. No cargo.
+
+2. Privateer Module
+Cost: 6 Metal: 4
+Energy: 1
+
+2. Privateer Mk2
+Cost: 12 Metal: 14
+Slots:8 Hull:16
+Size:Large
+Privateer, Weapons, cargo and
+privateering.
+
+3. Scout Mk3
+Cost: 8 Metal: 10
+Slots:4 Hull:12
+Size:Small
+Normal, All weapons allowed. No cargo.
+
+### Hulls - 8
+
+1. Massive freighter
+Cost: 14 Metal: 25
+Slots:12 Hull:24
+Size:Huge
+Freighter, no weapons allowed. Cargo
+ship
+
+2. Massive starbase
+Cost: 25 Metal: 25
+Slots:10 Hull:40
+Size:Huge
+Starbase, No engine, Starbase
+components
+
+3. Destroyer Mk3
+Cost: 10 Metal: 10
+Slots:6 Hull:18
+Size:Medium
+Normal, All weapons allowed. No cargo.
+
+4. Corvette Mk3
+Cost: 9 Metal: 10
+Slots:5 Hull:15
+Size:Small
+Normal, All weapons allowed. No cargo.
+
+### Hulls - 9
+
+1. Battleship Mk2
+Cost: 20 Metal: 25
+Slots:10 Hull:30
+Size:Huge
+Normal, All weapons allowed. No cargo.
+
+2. Privateer Module
+Cost: 6 Metal: 4
+Energy: 1
+
+2. Privateer Mk3
+Cost: 15 Metal: 18
+Slots:8 Hull:24
+Size:Large
+Privateer, Weapons, cargo and
+privateering.
+
+3. Battle cruiser Mk2
+Cost: 18 Metal: 18
+Slots:9 Hull:27
+Size:Large
+Normal, All weapons allowed. No cargo.
+
+4. Scout Mk4
+Cost: 9 Metal: 10
+Slots:4 Hull:16
+Size:Small
+Normal, All weapons allowed. No cargo.
+
+### Hulls - 10
+
+1. Capital ship
+Cost: 30 Metal: 30
+Slots:10 Hull:40
+Size:Huge
+Normal, All weapons allowed. No cargo.
+
+2. Destroyer Mk4
+Cost: 12 Metal: 12
+Slots:6 Hull:24
+Size:Medium
+Normal, All weapons allowed. No cargo.
+
+3. Corvette Mk4
+Cost: 10 Metal: 10
+Slots:5 Hull:20
+Size:Small
+Normal, All weapons allowed. No cargo.
+
+## Planetary Improvement technology
+
+### Improvements - 1
+
+1. Basic lab
+Basic laboratory for science.
+Cost: Prod.:12 Metal:4
+Resea.: +1
+2. Barracks - one per planet
+Population fights better against
+invaders.
+Cost: Prod.:20 Metal:20 Mainte.: 0.5
+Battle: +50%
+3. Tax center - one per planet
+Makes population to pay taxes.
+Cost: Prod.:15 Metal:5
+Cred.: +1
+### Improvements - 2
+
+1. Advanced farm
+Advanced automation farm.
+Cost: Prod.:20 Metal:8 Mainte.: 0.25
+Food: +2
+2. Advanced mine
+Advanced mine with robotic miners.
+Cost: Prod.:20 Metal:12 Mainte.: 0.25
+Mine: +2
+3. Advanced factory
+Advanced production line with robotics.
+Cost: Prod.:30 Metal:10 Mainte.: 0.25
+Prod.: +2
+4. Starbase music hall
+Cost: 18 Metal: 4
+Energy: 2
+
+### Improvements - 3
+
+1. Advanced laboratory
+Fully equiped science laboratory.
+Cost: Prod.:24 Metal:8 Mainte.: 0.25
+Resea.: +2
+2. Market center - one per planet
+All sort of goods are sold.
+Cost: Prod.:12 Metal:6
+Cred.: +1
+3. Culture center - one per planet
+Music, Arts, poetry, movies and video
+games.
+Cost: Prod.:18 Metal:4 Mainte.: 0.25
+Cult.: +1
+4. Starbase market
+Cost: 12 Metal: 6
+Energy: 2
+
+### Improvements - 4
+
+1. Trade center - one per planet
+Massive trade center for selling goods.
+Cost: Prod.:24 Metal:12
+Cred.: +2
+2. Extreme sports center - one per planet
+Violent sports is a culture too.
+Cost: Prod.:30 Metal:22 Mainte.: 0.5
+Cult.: +2 Battle: +10%
+3. Recycle center - one per planet
+When destroying buildings or ships 50%
+metal is recycled.
+Cost: Prod.:15 Metal:5 Mainte.: 1.0
+Recycle: +50%
+4. Starbase lab
+Cost: 12 Metal: 4
+Energy: 2
+
+### Improvements - 5
+
+1. Farming center - one per planet
+Group of automated farms.
+Cost: Prod.:30 Metal:20 Mainte.: 0.25
+Food: +3
+2. Mining center - one per planet
+Group of automated mines.
+Cost: Prod.:30 Metal:24 Mainte.: 0.25
+Mine: +3
+3. Manufacturing center - one per planet
+Group of automated factories.
+Cost: Prod.:40 Metal:20 Mainte.: 0.25
+Prod.: +3
+4. Radiation dampener - one per planet
+Decrease planet radiation by one.
+Cost: Prod.:20 Metal:20 Mainte.: 1.0
+
+### Improvements - 6
+
+1. Research center - one per planet
+Group of research laboratories.
+Cost: Prod.:36 Metal:16 Mainte.: 0.25
+Resea.: +3
+2. Stock market - one per planet
+Planetary stock market
+Cost: Prod.:36 Metal:24
+Cred.: +3
+3. Galactic sports center - one per planet
+Galactic sports stadium where  brutal
+football is played.
+Cost: Prod.:40 Metal:30 Mainte.: 1.0
+Cult.: +3 Battle: +20%
+4. Starbase sports hall
+Cost: 30 Metal: 22
+Energy: 2
+
+### Improvements - 7
+
+1. New technology center - one per planet
+New technology is studied and used in
+culture.
+Cost: Prod.:20 Metal:20 Mainte.: 0.5
+Cult.: +1 Resea.: +3
+2. VR movie center - one per planet
+Galactic VR movie studio
+Cost: Prod.:30 Metal:30
+Cult.: +2 Cred.: +2
+3. Advanced recycle center - one per planet
+When destroying buildings or ships 75%
+metal is recycled.
+Cost: Prod.:25 Metal:10 Mainte.: 1.0
+Recycle: +75%
+4. Starbase nano lab
+Cost: 24 Metal: 8
+Energy: 2
+
+### Improvements - 8
+
+1. Galactic bank - one per planet
+Galactic bank is good business.
+Cost: Prod.:40 Metal:20
+Cred.: +4
+2. Radiation well - one per planet
+Decrease planet radiation by one.
+Cost: Prod.:20 Metal:20 Mainte.: 1.0
+
+3. Starbase bank
+Cost: 24 Metal: 12
+Energy: 2
+
+### Improvements - 9
+
+1. Hydropodic farming center - one per planet
+Hydropodic farms producing food.
+Cost: Prod.:40 Metal:30 Mainte.: 0.33
+Food: +4
+2. Nanobot mining center - one per planet
+Mining done by millions of nanobots
+Cost: Prod.:40 Metal:36 Mainte.: 0.33
+Mine: +4
+3. Nanobot manufacturing center - one per planet
+Production lines full of nanobots.
+Cost: Prod.:50 Metal:30 Mainte.: 0.33
+Prod.: +4
+### Improvements - 10
+
+1. Neural research center - one per planet
+Neural network in huge research center
+Cost: Prod.:48 Metal:24 Mainte.: 0.33
+Resea.: +4
+2. Super AI center - one per planet
+Super AI making science and improving
+production.
+Cost: Prod.:60 Metal:80 Mainte.: 1.0
+Prod.: +1 Resea.: +4
+3. Replicator center - one per planet
+Replicated goods can sold with good
+profit.
+Cost: Prod.:40 Metal:40
+Prod.: +2 Cred.: +2
+## Propulsion technology
+
+### Propulsion - 1
+
+1. Ion drive Mk1
+Cost: 5 Metal: 2
+Energy: 1
+Speed: 1 FTL:3 Combat Speed:1
+
+2. Fission source Mk1
+Cost: 3 Metal: 3
+Energy source: 4
+
+3. Ion drive Mk2
+Cost: 6 Metal: 2
+Energy: 1
+Speed: 1 FTL:4 Combat Speed:1
+
+4. Nuclear drive Mk1
+Cost: 4 Metal: 4
+Energy source: 1
+Speed: 2 FTL:2 Combat Speed:1
+
+5. Fission source Mk2
+Cost: 3 Metal: 4
+Energy source: 5
+
+### Propulsion - 2
+
+1. Ion drive Mk3
+Cost: 7 Metal: 2
+Energy: 2
+Speed: 1 FTL:5 Combat Speed:1
+
+2. Hyper drive Mk1
+Cost: 8 Metal: 3
+Energy: 2
+Speed: 2 FTL:3 Combat Speed:1
+
+3. Fusion source Mk1
+Cost: 6 Metal: 5
+Energy source: 6
+
+### Propulsion - 3
+
+1. Warp drive Mk1
+Cost: 7 Metal: 2
+Energy: 2
+Speed: 1 FTL:6 Combat Speed:1
+
+2. Nuclear drive Mk2
+Cost: 4 Metal: 4
+Energy source: 2
+Speed: 2 FTL:2 Combat Speed:2
+
+3. Fusion source Mk2
+Cost: 6 Metal: 5
+Energy source: 7
+
+### Propulsion - 4
+
+1. Warp drive Mk2
+Cost: 7 Metal: 2
+Energy: 2
+Speed: 1 FTL:7 Combat Speed:1
+
+2. Hyper drive Mk2
+Cost: 8 Metal: 3
+Energy: 2
+Speed: 2 FTL:4 Combat Speed:1
+
+3. Tachyon source Mk1
+Cost: 8 Metal: 6
+Energy source: 9
+
+### Propulsion - 5
+
+1. Warp drive Mk3
+Cost: 7 Metal: 3
+Energy: 2
+Speed: 1 FTL:8 Combat Speed:1
+
+2. Hyper drive Mk3
+Cost: 8 Metal: 4
+Energy: 2
+Speed: 2 FTL:5 Combat Speed:1
+
+3. Tachyon source Mk2
+Cost: 9 Metal: 6
+Energy source: 10
+
+### Propulsion - 6
+
+1. Warp drive Mk4
+Cost: 8 Metal: 3
+Energy: 2
+Speed: 1 FTL:9 Combat Speed:1
+
+2. Hyper drive Mk4
+Cost: 9 Metal: 4
+Energy: 2
+Speed: 2 FTL:6 Combat Speed:1
+
+3. Nuclear drive Mk3
+Cost: 5 Metal: 5
+Energy source: 3
+Speed: 3 FTL:3 Combat Speed:3
+
+4. Antimatter source Mk1
+Cost: 10 Metal: 8
+Energy source: 12
+
+### Propulsion - 7
+
+1. Warp drive Mk5
+Cost: 9 Metal: 4
+Energy: 2
+Speed: 1 FTL:10 Combat Speed:1
+
+2. Hyper drive Mk5
+Cost: 10 Metal: 5
+Energy: 2
+Speed: 2 FTL:7 Combat Speed:1
+
+3. Impulse engine Mk1
+Cost: 6 Metal: 6
+Energy: 1
+Speed: 3 FTL:4 Combat Speed:2
+
+### Propulsion - 8
+
+1. Warp drive Mk6
+Cost: 10 Metal: 4
+Energy: 3
+Speed: 1 FTL:11 Combat Speed:1
+
+2. Hyper drive Mk6
+Cost: 11 Metal: 5
+Energy: 2
+Speed: 2 FTL:8 Combat Speed:1
+
+3. Impulse engine Mk2
+Cost: 7 Metal: 7
+Energy: 2
+Speed: 3 FTL:5 Combat Speed:2
+
+4. Antimatter source Mk2
+Cost: 11 Metal: 8
+Energy source: 13
+
+5. Nuclear drive Mk4
+Cost: 7 Metal: 7
+Energy source: 4
+Speed: 3 FTL:4 Combat Speed:3
+
+### Propulsion - 9
+
+1. Warp drive Mk7
+Cost: 11 Metal: 4
+Energy: 3
+Speed: 1 FTL:12 Combat Speed:1
+
+2. Hyper drive Mk7
+Cost: 12 Metal: 5
+Energy: 2
+Speed: 2 FTL:9 Combat Speed:1
+
+3. Impulse engine Mk3
+Cost: 8 Metal: 8
+Energy: 2
+Speed: 3 FTL:6 Combat Speed:2
+
+4. Zero-point source Mk1
+Cost: 20 Metal: 2
+Energy source: 15
+
+### Propulsion - 10
+
+1. Warp drive Mk8
+Cost: 12 Metal: 5
+Energy: 3
+Speed: 1 FTL:13 Combat Speed:1
+
+2. Hyper drive Mk8
+Cost: 13 Metal: 6
+Energy: 3
+Speed: 2 FTL:10 Combat Speed:1
+
+3. Impulse engine Mk4
+Cost: 9 Metal: 8
+Energy: 2
+Speed: 3 FTL:7 Combat Speed:2
+
+4. Zero-point source Mk2
+Cost: 22 Metal: 2
+Energy source: 16
+
+## Electronics technology
+
+### Electronics - 1
+
+1. Scanner Mk1
+Cost: 2 Metal: 2
+Energy: 1
+Range: 2 Cloak detection:20 %
+
+2. Planetary scanner Mk1 - one per planet
+Planetary scanner Mk1
+Cost: Prod.:16 Metal:16
+Scan range: 3 Cloaking det.: 40%
+3. Cloaking device Mk1
+Cost: 2 Metal: 2
+Energy: 1
+Cloaking:20
+
+### Electronics - 2
+
+1. Cloaking device Mk2
+Cost: 3 Metal: 2
+Energy: 1
+Cloaking:40
+
+2. Targeting computer Mk1
+Cost: 2 Metal: 2
+Energy: 1
+Targeting computer: +10% to hit
+Initiative boost: +1
+
+### Electronics - 3
+
+1. Scanner Mk2
+Cost: 3 Metal: 2
+Energy: 1
+Range: 3 Cloak detection:40 %
+
+2. Planetary scanner Mk2 - one per planet
+Planetary scanner Mk2
+Cost: Prod.:24 Metal:24
+Scan range: 4 Cloaking det.: 80%
+3. Jammer Mk1
+Cost: 3 Metal: 1
+Energy: 1
+Jammer: -5%
+
+### Electronics - 4
+
+1. Cloaking device Mk3
+Cost: 4 Metal: 2
+Energy: 2
+Cloaking:60
+
+2. Targeting computer Mk2
+Cost: 3 Metal: 2
+Energy: 2
+Targeting computer: +20% to hit
+Initiative boost: +2
+
+3. LR Scanner Mk1
+Cost: 2 Metal: 2
+Energy: 1
+Range: 5 Cloak detection:20 %
+
+### Electronics - 5
+
+1. Scanner Mk3
+Cost: 4 Metal: 2
+Energy: 1
+Range: 4 Cloak detection:60 %
+
+2. Planetary scanner Mk3 - one per planet
+Planetary scanner Mk3
+Cost: Prod.:40 Metal:40
+Scan range: 5 Cloaking det.: 100%
+3. Jammer Mk2
+Cost: 4 Metal: 1
+Energy: 1
+Jammer: -10%
+
+### Electronics - 6
+
+1. Cloaking device Mk4
+Cost: 5 Metal: 2
+Energy: 2
+Cloaking:80
+
+2. Targeting computer Mk3
+Cost: 4 Metal: 2
+Energy: 2
+Targeting computer: +30% to hit
+Initiative boost: +3
+
+3. LR Scanner Mk2
+Cost: 3 Metal: 2
+Energy: 1
+Range: 6 Cloak detection:40 %
+
+### Electronics - 7
+
+1. Scanner Mk4
+Cost: 4 Metal: 2
+Energy: 1
+Range: 4 Cloak detection:80 %
+
+2. Jammer Mk3
+Cost: 4 Metal: 1
+Energy: 1
+Jammer: -15%
+
+### Electronics - 8
+
+1. Cloaking device Mk5
+Cost: 5 Metal: 2
+Energy: 2
+Cloaking:100
+
+2. Planetary scanner Mk4 - one per planet
+Planetary scanner Mk4
+Cost: Prod.:60 Metal:60
+Scan range: 6 Cloaking det.: 120%
+3. LR Scanner Mk3
+Cost: 3 Metal: 2
+Energy: 1
+Range: 7 Cloak detection:60 %
+
+### Electronics - 9
+
+1. Scanner Mk5
+Cost: 5 Metal: 2
+Energy: 1
+Range: 5 Cloak detection:100 %
+
+2. Targeting computer Mk4
+Cost: 6 Metal: 2
+Energy: 3
+Targeting computer: +40% to hit
+Initiative boost: +4
+
+### Electronics - 10
+
+1. Cloaking device Mk6
+Cost: 6 Metal: 2
+Energy: 2
+Cloaking:120
+
+2. Planetary scanner Mk5 - one per planet
+Planetary scanner Mk5
+Cost: Prod.:80 Metal:80
+Scan range: 7 Cloaking det.: 140%
+3. Jammer Mk4
+Cost: 5 Metal: 1
+Energy: 1
+Jammer: -20%
+
