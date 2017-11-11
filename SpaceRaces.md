@@ -95,7 +95,8 @@ Teuthidaes are octopus like creatures. They are scientific and military focused 
 
 ### Mole race (No name yet)
 
-Race that can digger faster by population
+Race that can produce food, production and mine faster than others. 
+But research and culture are on other hand slower.
 
 Max Rad: 6
 Research: 100%
@@ -115,3 +116,14 @@ Population growth: 100%
 Food require: 100%
 Diplomacy: -2
 Mining speed: 100%
+
+### Merchant race (No name yet)
+
+Race that gets better bonus for using trade ships and
+gains extra credit per credit building on planets.
+
+### Orbital race (No name yet)
+
+Race than can only live on planet with radiation 1, but
+it can built space stations next to planets it has colonized,
+even the ones which have bigger radiation than 1.
