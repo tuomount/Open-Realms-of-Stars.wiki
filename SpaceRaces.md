@@ -3,6 +3,9 @@
 ![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1499192525488-8528.png)
 
 ### Humans
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/human_race.png)
+
 Humans are great diplomats but they are about average in everything else.
 * Max radiation: 4
 * Troop power: 10
@@ -14,8 +17,10 @@ Humans are great diplomats but they are about average in everything else.
 * Culture: 100%
 * Diplomacy bonus: 2
 * Special: None
-
 ### Mechions
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mechion_race.png)
+
 Mechanical beings whom do not eat food. Each now population must be built.
 * Max radiation: 8
 * Troop power: 12
@@ -27,34 +32,10 @@ Mechanical beings whom do not eat food. Each now population must be built.
 * Culture: 50%
 * Diplomacy bonus: -2
 * Special: Population needs to be built
-
-### Greyans
-Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers.
-* Max radiation: 6
-* Troop power: 8
-* Production: 100%
-* Mining: 100%
-* Research: 150%
-* Growth: 50%
-* Food require: 100%
-* Culture: 100%
-* Diplomacy bonus: 0
-* Special: Electronics and propulsion tech is hight at start
-
-### Centaurs
-Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their enormous size their space ships are more rigid. Centaurs need more food to survive.
-* Max radiation: 3
-* Troop power: 14
-* Production: 100%
-* Mining: 100%
-* Research: 100%
-* Growth: 50%
-* Food require: 125%
-* Culture: 100%
-* Diplomacy bonus: -1
-* Special: Stronger ships
-
 ### Sporks
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/spork_race.png)
+
 Aggressive and warmongering species.
 * Max radiation: 5
 * Troop power: 12
@@ -66,9 +47,41 @@ Aggressive and warmongering species.
 * Culture: 100%
 * Diplomacy bonus: -3
 * Special: Extra scout ship and higher combat tech at start
+### Greyans
 
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/greyan_race.png)
+
+Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers.
+* Max radiation: 6
+* Troop power: 8
+* Production: 100%
+* Mining: 100%
+* Research: 150%
+* Growth: 50%
+* Food require: 100%
+* Culture: 100%
+* Diplomacy bonus: 0
+* Special: Electronics and propulsion tech is hight at start
+### Centaurs
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/centaur_race.png)
+
+Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their enormous size their space ships are more rigid. Centaurs need more food to survive.
+* Max radiation: 3
+* Troop power: 14
+* Production: 100%
+* Mining: 100%
+* Research: 100%
+* Growth: 50%
+* Food require: 125%
+* Culture: 100%
+* Diplomacy bonus: -1
+* Special: Stronger ships
 ### Mothoids
-Mothoids are sentient insects with hivemind. They are fast breeding race. Their song is hypnotic so cultural bonus is granted.Mothoids exo-skeleton is weak and therefore get negative bonus on mining and troop power.
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mothoid_race.png)
+
+Mothoids are sentient insects with hivemind. They are fast breeding race. Their song is hypnotic so cultural bonus is granted. Mothoids exo-skeleton is weak and therefore get negative bonus on mining and troop power.
 * Max radiation: 6
 * Troop power: 9
 * Production: 100%
@@ -79,8 +92,10 @@ Mothoids are sentient insects with hivemind. They are fast breeding race. Their 
 * Culture: 150%
 * Diplomacy bonus: 0
 * Special: No defense tech but one Planetary improvement tech at start
-
 ### Teuthidaes
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/teuthidae_race.png)
+
 Teuthidaes are octopus like creatures. They are scientific and military focused race. Their ships have built-in cloaking devices.
 * Max radiation: 4
 * Troop power: 10
@@ -92,6 +107,21 @@ Teuthidaes are octopus like creatures. They are scientific and military focused 
 * Culture: 100%
 * Diplomacy bonus: -2
 * Special: Each ship has built-in cloaking device
+### Scaurians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/scaurian_race.png)
+
+Scaurians are small but wide humanoid. They are merchantical race. They focus make better trades with other and gain more credits.
+* Max radiation: 5
+* Troop power: 12
+* Production: 100%
+* Mining: 50%
+* Research: 100%
+* Growth: 50%
+* Food require: 100%
+* Culture: 100%
+* Diplomacy bonus: 1
+* Special: Trade fleet 50% credits and better trade buildings.
 
 ### Mole race (No name yet)
 
@@ -116,11 +146,6 @@ Population growth: 100%
 Food require: 100%
 Diplomacy: -2
 Mining speed: 100%
-
-### Merchant race (No name yet)
-
-Race that gets better bonus for using trade ships and
-gains extra credit per credit building on planets.
 
 ### Orbital race (No name yet)
 
