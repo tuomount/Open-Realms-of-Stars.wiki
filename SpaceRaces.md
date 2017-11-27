@@ -121,7 +121,7 @@ Scaurians are small but wide humanoid. They are merchantical race. They focus ma
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: 1
-* Special: Trade fleet 50% credits and better trade buildings.
+* Special: Trade fleet gain 50% more credits and better trade buildings.
 
 ### Mole race (No name yet)
 
