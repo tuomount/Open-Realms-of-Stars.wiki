@@ -26,7 +26,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 4 Metal: 4
 Energy: 1
 Damage: 1 Range:2
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk1
 Cost: 6 Metal: 4
 Energy: 1
@@ -44,7 +44,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 4 Metal: 4
 Energy: 1
 Damage: 2 Range:2
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk2
 Cost: 6 Metal: 4
 Energy: 1
@@ -66,7 +66,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 4 Metal: 4
 Energy: 2
 Damage: 3 Range:2
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk3
 Cost: 6 Metal: 4
 Energy: 2
@@ -92,7 +92,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 4 Metal: 5
 Energy: 2
 Damage: 4 Range:2
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk4
 Cost: 7 Metal: 4
 Energy: 2
@@ -121,7 +121,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 5 Metal: 5
 Energy: 2
 Damage: 5 Range:2
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk5
 Cost: 8 Metal: 4
 Energy: 2
@@ -150,7 +150,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 5 Metal: 5
 Energy: 3
 Damage: 6 Range:3
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk6
 Cost: 8 Metal: 4
 Energy: 3
@@ -176,7 +176,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 6 Metal: 6
 Energy: 3
 Damage: 7 Range:3
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk7
 Cost: 9 Metal: 4
 Energy: 3
@@ -206,7 +206,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 7 Metal: 7
 Energy: 3
 Damage: 8 Range:3
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk8
 Cost: 10 Metal: 4
 Energy: 3
@@ -234,7 +234,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 8 Metal: 8
 Energy: 4
 Damage: 9 Range:4
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk9
 Cost: 11 Metal: 4
 Energy: 4
@@ -263,7 +263,7 @@ Hit: 100%, 50% penetrates armor
 Cost: 9 Metal: 9
 Energy: 4
 Damage: 10 Range:4
-Hit: 50%, 50% penetrates shields
+Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk10
 Cost: 12 Metal: 5
 Energy: 4
