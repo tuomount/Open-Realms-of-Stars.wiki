@@ -5,7 +5,7 @@ done.
 
 ## Space combat
 
-![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1474807291532-770.png)
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/docs/images/battle.png)
 
 There are two different defense methods: Shields and armor.
 There are five different attack methods: Beam weapons, mass drives/Railguns,
