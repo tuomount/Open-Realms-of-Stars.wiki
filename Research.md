@@ -20,17 +20,17 @@ can be research only from current level.
 1. Laser Mk1
 Cost: 6 Metal: 3
 Energy: 1
-Damage: 1 Range:1
+Damage: 1 Range: 1
 Hit: 100%, 50% penetrates armor
 2. Railgun Mk1
 Cost: 4 Metal: 4
 Energy: 1
-Damage: 1 Range:2
+Damage: 1 Range: 2
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk1
 Cost: 6 Metal: 4
 Energy: 1
-Damage: 1 Range:2
+Damage: 1 Range: 2
 Hit: 75%, 50% penetrates armor
 
 ### Combat - 2
@@ -38,17 +38,17 @@ Hit: 75%, 50% penetrates armor
 1. Laser Mk2
 Cost: 6 Metal: 3
 Energy: 1
-Damage: 2 Range:1
+Damage: 2 Range: 1
 Hit: 100%, 50% penetrates armor
 2. Railgun Mk2
 Cost: 4 Metal: 4
 Energy: 1
-Damage: 2 Range:2
+Damage: 2 Range: 2
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk2
 Cost: 6 Metal: 4
 Energy: 1
-Damage: 2 Range:2
+Damage: 2 Range: 2
 Hit: 75%, 50% penetrates armor
 4. Planetary invasion module
 Cost: 6 Metal: 8
@@ -60,25 +60,25 @@ Troop combat: 50%
 1. Laser Mk3
 Cost: 6 Metal: 3
 Energy: 2
-Damage: 3 Range:1
+Damage: 3 Range: 1
 Hit: 100%, 50% penetrates armor
 2. Railgun Mk3
 Cost: 4 Metal: 4
 Energy: 2
-Damage: 3 Range:2
+Damage: 3 Range: 2
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk3
 Cost: 6 Metal: 4
 Energy: 2
-Damage: 3 Range:2
+Damage: 3 Range: 2
 Hit: 75%, 50% penetrates armor
 4. ECM torpedo Mk1
 Cost: 8 Metal: 2
-Shield damage: 3 Range:4
+Shield damage: 3 Range: 4
 Hit: 50%, damages only shields
 5. HE Missile Mk1
 Cost: 3 Metal: 6
-Damage: 3 Range:3
+Damage: 3 Range: 3
 Hit: 50%, 50% penetrates shields
 
 ### Combat - 4
@@ -86,25 +86,25 @@ Hit: 50%, 50% penetrates shields
 1. Laser Mk4
 Cost: 7 Metal: 3
 Energy: 2
-Damage: 4 Range:1
+Damage: 4 Range: 1
 Hit: 100%, 50% penetrates armor
 2. Railgun Mk4
 Cost: 4 Metal: 5
 Energy: 2
-Damage: 4 Range:2
+Damage: 4 Range: 2
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk4
 Cost: 7 Metal: 4
 Energy: 2
-Damage: 4 Range:2
+Damage: 4 Range: 2
 Hit: 75%, 50% penetrates armor
 4. ECM torpedo Mk2
 Cost: 9 Metal: 2
-Shield damage: 4 Range:4
+Shield damage: 4 Range: 4
 Hit: 50%, damages only shields
 5. HE Missile Mk2
 Cost: 3 Metal: 7
-Damage: 4 Range:3
+Damage: 4 Range: 3
 Hit: 50%, 50% penetrates shields
 6. Orbital bombs Mk1
 Cost: 6 Metal: 3
@@ -115,25 +115,25 @@ Orbital bombs: 40% hit chance
 1. Laser Mk5
 Cost: 8 Metal: 3
 Energy: 2
-Damage: 5 Range:1
+Damage: 5 Range: 1
 Hit: 100%, 50% penetrates armor
 2. Railgun Mk5
 Cost: 5 Metal: 5
 Energy: 2
-Damage: 5 Range:2
+Damage: 5 Range: 2
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk5
 Cost: 8 Metal: 4
 Energy: 2
-Damage: 5 Range:2
+Damage: 5 Range: 2
 Hit: 75%, 50% penetrates armor
 4. ECM torpedo Mk3
 Cost: 9 Metal: 3
-Shield damage: 5 Range:4
+Shield damage: 5 Range: 4
 Hit: 50%, damages only shields
 5. HE Missile Mk3
 Cost: 3 Metal: 8
-Damage: 5 Range:3
+Damage: 5 Range: 3
 Hit: 50%, 50% penetrates shields
 6. Orbital bombs Mk2
 Cost: 8 Metal: 4
@@ -144,25 +144,25 @@ Orbital bombs: 75% hit chance
 1. Phasors Mk1
 Cost: 8 Metal: 3
 Energy: 3
-Damage: 6 Range:2
+Damage: 6 Range: 2
 Hit: 100%, 50% penetrates armor
 2. Massdrive Mk1
 Cost: 5 Metal: 5
 Energy: 3
-Damage: 6 Range:3
+Damage: 6 Range: 3
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk6
 Cost: 8 Metal: 4
 Energy: 3
-Damage: 6 Range:3
+Damage: 6 Range: 3
 Hit: 75%, 50% penetrates armor
 4. ECM torpedo Mk4
 Cost: 10 Metal: 3
-Shield damage: 6 Range:5
+Shield damage: 6 Range: 5
 Hit: 50%, damages only shields
 5. HE Missile Mk4
 Cost: 4 Metal: 8
-Damage: 6 Range:4
+Damage: 6 Range: 4
 Hit: 50%, 50% penetrates shields
 
 ### Combat - 7
@@ -170,25 +170,25 @@ Hit: 50%, 50% penetrates shields
 1. Phasors Mk2
 Cost: 9 Metal: 3
 Energy: 3
-Damage: 7 Range:2
+Damage: 7 Range: 2
 Hit: 100%, 50% penetrates armor
 2. Massdrive Mk2
 Cost: 6 Metal: 6
 Energy: 3
-Damage: 7 Range:3
+Damage: 7 Range: 3
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk7
 Cost: 9 Metal: 4
 Energy: 3
-Damage: 7 Range:3
+Damage: 7 Range: 3
 Hit: 75%, 50% penetrates armor
 4. ECM torpedo Mk5
 Cost: 11 Metal: 3
-Shield damage: 7 Range:5
+Shield damage: 7 Range: 5
 Hit: 50%, damages only shields
 5. HE Missile Mk5
 Cost: 4 Metal: 9
-Damage: 7 Range:4
+Damage: 7 Range: 4
 Hit: 50%, 50% penetrates shields
 6. Shock trooper module
 Cost: 6 Metal: 8
@@ -200,25 +200,25 @@ Troop combat: 90%
 1. Phasors Mk3
 Cost: 10 Metal: 3
 Energy: 3
-Damage: 8 Range:2
+Damage: 8 Range: 2
 Hit: 100%, 50% penetrates armor
 2. Massdrive Mk3
 Cost: 7 Metal: 7
 Energy: 3
-Damage: 8 Range:3
+Damage: 8 Range: 3
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk8
 Cost: 10 Metal: 4
 Energy: 3
-Damage: 8 Range:3
+Damage: 8 Range: 3
 Hit: 75%, 50% penetrates armor
 4. ECM torpedo Mk6
 Cost: 12 Metal: 3
-Shield damage: 8 Range:5
+Shield damage: 8 Range: 5
 Hit: 50%, damages only shields
 5. HE Missile Mk6
 Cost: 4 Metal: 10
-Damage: 8 Range:4
+Damage: 8 Range: 4
 Hit: 50%, 50% penetrates shields
 6. Orbital nuke
 Cost: 10 Metal: 10
@@ -228,25 +228,25 @@ Cost: 10 Metal: 10
 1. Antimatter beam Mk1
 Cost: 12 Metal: 6
 Energy: 4
-Damage: 9 Range:3
+Damage: 9 Range: 3
 Hit: 100%, 50% penetrates armor
 2. Massdrive Mk4
 Cost: 8 Metal: 8
 Energy: 4
-Damage: 9 Range:4
+Damage: 9 Range: 4
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk9
 Cost: 11 Metal: 4
 Energy: 4
-Damage: 9 Range:4
+Damage: 9 Range: 4
 Hit: 75%, 50% penetrates armor
 4. ECM torpedo Mk7
 Cost: 12 Metal: 4
-Shield damage: 9 Range:6
+Shield damage: 9 Range: 6
 Hit: 50%, damages only shields
 5. HE Missile Mk7
 Cost: 4 Metal: 11
-Damage: 9 Range:5
+Damage: 9 Range: 5
 Hit: 50%, 50% penetrates shields
 6. Orbital smart bombs
 Cost: 12 Metal: 4
@@ -257,25 +257,25 @@ Orbital bombs: 90% hit chance
 1. Antimatter beam Mk2
 Cost: 13 Metal: 7
 Energy: 4
-Damage: 10 Range:3
+Damage: 10 Range: 3
 Hit: 100%, 50% penetrates armor
 2. Massdrive Mk5
 Cost: 9 Metal: 9
 Energy: 4
-Damage: 10 Range:4
+Damage: 10 Range: 4
 Hit: 75%, 50% penetrates shields
 3. Photon torpedo Mk10
 Cost: 12 Metal: 5
 Energy: 4
-Damage: 10 Range:4
+Damage: 10 Range: 4
 Hit: 75%, 50% penetrates armor
 4. ECM torpedo Mk8
 Cost: 13 Metal: 4
-Shield damage: 10 Range:6
+Shield damage: 10 Range: 6
 Hit: 50%, damages only shields
 5. HE Missile Mk8
 Cost: 5 Metal: 12
-Damage: 10 Range:5
+Damage: 10 Range: 5
 Hit: 50%, 50% penetrates shields
 ## Defense technology
 
@@ -285,20 +285,20 @@ Hit: 50%, 50% penetrates shields
 1. Shield Mk1
 Cost: 5 Metal: 1
 Energy: 1
-Shield value:1
+Shield value: 1
 2. Armor plating Mk1
 Cost: 2 Metal: 4
-Armor value:1
+Armor value: 1
 
 ### Defense - 2
 
 1. Shield Mk2
 Cost: 7 Metal: 1
 Energy: 1
-Shield value:2
+Shield value: 2
 2. Armor plating Mk2
 Cost: 3 Metal: 6
-Armor value:2
+Armor value: 2
 3. Planetary defense turret Mk1
 Big and powerful defense turret
 Cost: Prod.:20 Metal:20
@@ -309,10 +309,10 @@ Damage: 3
 1. Shield Mk3
 Cost: 8 Metal: 1
 Energy: 2
-Shield value:3
+Shield value: 3
 2. Armor plating Mk3
 Cost: 3 Metal: 7
-Armor value:3
+Armor value: 3
 3. Jammer Mk1
 Cost: 3 Metal: 1
 Energy: 1
@@ -323,10 +323,10 @@ Jammer: -5%
 1. Shield Mk4
 Cost: 8 Metal: 2
 Energy: 2
-Shield value:4
+Shield value: 4
 2. Armor plating Mk4
 Cost: 4 Metal: 7
-Armor value:4
+Armor value: 4
 3. Shield generator Mk1
 Cost: 6 Metal: 1
 Energy: 1
@@ -337,10 +337,10 @@ Shield generator: 1
 1. Shield Mk5
 Cost: 9 Metal: 2
 Energy: 2
-Shield value:5
+Shield value: 5
 2. Armor plating Mk5
 Cost: 4 Metal: 8
-Armor value:5
+Armor value: 5
 3. Planetary defense turret Mk2
 Huge defense turret
 Cost: Prod.:50 Metal:50
@@ -355,20 +355,20 @@ Jammer: -10%
 1. Shield Mk6
 Cost: 10 Metal: 2
 Energy: 3
-Shield value:6
+Shield value: 6
 2. Armor plating Mk6
 Cost: 4 Metal: 9
-Armor value:6
+Armor value: 6
 
 ### Defense - 7
 
 1. Shield Mk7
 Cost: 11 Metal: 2
 Energy: 3
-Shield value:7
+Shield value: 7
 2. Armor plating Mk7
 Cost: 4 Metal: 10
-Armor value:7
+Armor value: 7
 3. Jammer Mk3
 Cost: 4 Metal: 1
 Energy: 1
@@ -379,10 +379,10 @@ Jammer: -15%
 1. Shield Mk8
 Cost: 11 Metal: 3
 Energy: 3
-Shield value:8
+Shield value: 8
 2. Armor plating Mk8
 Cost: 5 Metal: 11
-Armor value:8
+Armor value: 8
 3. Planetary defense turret Mk3
 Biggest and meanest defense turret
 Cost: Prod.:70 Metal:70
@@ -393,10 +393,10 @@ Damage: 9
 1. Shield Mk9
 Cost: 10 Metal: 2
 Energy: 3
-Shield value:9
+Shield value: 9
 2. Armor plating Mk9
 Cost: 5 Metal: 13
-Armor value:9
+Armor value: 9
 3. Shield generator Mk2
 Cost: 8 Metal: 2
 Energy: 1
@@ -407,10 +407,10 @@ Shield generator: 2
 1. Shield Mk10
 Cost: 11 Metal: 3
 Energy: 3
-Shield value:10
+Shield value: 10
 2. Armor plating Mk10
 Cost: 6 Metal: 15
-Armor value:10
+Armor value: 10
 3. Jammer Mk4
 Cost: 5 Metal: 1
 Energy: 1
@@ -499,6 +499,10 @@ Cost: 4 Metal: 8
 Slots:4 Hull:8
 Size:Small
 Normal, All weapons allowed. No cargo.
+4. Fighter bay Mk1
+Cost: 2 Metal: 5
+Energy: 1
+Bay size: 1
 
 ### Hulls - 5
 
@@ -521,6 +525,10 @@ Slots:6 Hull:12
 Size:Medium
 Privateer, Weapons, cargo and
 privateering.
+4. Fighter bay Mk2
+Cost: 2 Metal: 5
+Energy: 1
+Bay size: 2
 
 ### Hulls - 6
 
@@ -563,6 +571,10 @@ Cost: 8 Metal: 10
 Slots:4 Hull:12
 Size:Small
 Normal, All weapons allowed. No cargo.
+4. Fighter bay Mk3
+Cost: 2 Metal: 6
+Energy: 1
+Bay size: 3
 
 ### Hulls - 8
 
@@ -615,6 +627,10 @@ Cost: 9 Metal: 10
 Slots:4 Hull:16
 Size:Small
 Normal, All weapons allowed. No cargo.
+5. Fighter bay Mk4
+Cost: 3 Metal: 7
+Energy: 1
+Bay size: 4
 
 ### Hulls - 10
 
@@ -669,6 +685,7 @@ Prod.: +2
 4. Starbase music hall
 Cost: 18 Metal: 4
 Energy: 2
+Culture bonus: 1
 
 ### Improvements - 3
 
@@ -688,6 +705,7 @@ Cult.: +1
 4. Starbase market
 Cost: 12 Metal: 6
 Energy: 2
+Credit bonus: 1
 
 ### Improvements - 4
 
@@ -707,6 +725,7 @@ Recycle: +50%
 4. Starbase lab
 Cost: 12 Metal: 4
 Energy: 2
+Research bonus: 1
 
 ### Improvements - 5
 
@@ -745,6 +764,7 @@ Cult.: +3 Battle: +20%
 4. Starbase sports hall
 Cost: 30 Metal: 22
 Energy: 2
+Culture bonus: 2
 
 ### Improvements - 7
 
@@ -765,6 +785,7 @@ Recycle: +75%
 4. Starbase nano lab
 Cost: 24 Metal: 8
 Energy: 2
+Research bonus: 2
 
 ### Improvements - 8
 
@@ -779,6 +800,7 @@ Cost: Prod.:20 Metal:20 Mainte.: 1.0
 3. Starbase bank
 Cost: 24 Metal: 12
 Energy: 2
+Credit bonus: 2
 
 ### Improvements - 9
 
@@ -819,18 +841,18 @@ Prod.: +2 Cred.: +2
 1. Ion drive Mk1
 Cost: 5 Metal: 2
 Energy: 1
-Speed: 1 FTL:3 Combat Speed:1
+Speed: 1 FTL: 3 Combat Speed: 1
 2. Fission source Mk1
 Cost: 3 Metal: 3
 Energy source: 4
 3. Ion drive Mk2
 Cost: 6 Metal: 2
 Energy: 1
-Speed: 1 FTL:4 Combat Speed:1
+Speed: 1 FTL: 4 Combat Speed: 1
 4. Nuclear drive Mk1
 Cost: 4 Metal: 4
 Energy source: 1
-Speed: 2 FTL:2 Combat Speed:1
+Speed: 2 FTL: 2 Combat Speed: 1
 5. Fission source Mk2
 Cost: 3 Metal: 4
 Energy source: 5
@@ -840,11 +862,11 @@ Energy source: 5
 1. Ion drive Mk3
 Cost: 7 Metal: 2
 Energy: 2
-Speed: 1 FTL:5 Combat Speed:1
+Speed: 1 FTL: 5 Combat Speed: 1
 2. Hyper drive Mk1
 Cost: 8 Metal: 3
 Energy: 2
-Speed: 2 FTL:3 Combat Speed:1
+Speed: 2 FTL: 3 Combat Speed: 1
 3. Fusion source Mk1
 Cost: 6 Metal: 5
 Energy source: 6
@@ -854,11 +876,11 @@ Energy source: 6
 1. Warp drive Mk1
 Cost: 7 Metal: 2
 Energy: 2
-Speed: 1 FTL:6 Combat Speed:1
+Speed: 1 FTL: 6 Combat Speed: 1
 2. Nuclear drive Mk2
 Cost: 4 Metal: 4
 Energy source: 2
-Speed: 2 FTL:2 Combat Speed:2
+Speed: 2 FTL: 2 Combat Speed: 2
 3. Fusion source Mk2
 Cost: 6 Metal: 5
 Energy source: 7
@@ -868,25 +890,30 @@ Energy source: 7
 1. Warp drive Mk2
 Cost: 7 Metal: 2
 Energy: 2
-Speed: 1 FTL:7 Combat Speed:1
+Speed: 1 FTL: 7 Combat Speed: 1
 2. Hyper drive Mk2
 Cost: 8 Metal: 3
 Energy: 2
-Speed: 2 FTL:4 Combat Speed:1
+Speed: 2 FTL: 4 Combat Speed: 1
 3. Tachyon source Mk1
 Cost: 8 Metal: 6
 Energy source: 9
+4. Combat thrusters
+Cost: 1 Metal: 2
+Energy: 1
+Initiative boost: +1
+Combat Speed boost: +1
 
 ### Propulsion - 5
 
 1. Warp drive Mk3
 Cost: 7 Metal: 3
 Energy: 2
-Speed: 1 FTL:8 Combat Speed:1
+Speed: 1 FTL: 8 Combat Speed: 1
 2. Hyper drive Mk3
 Cost: 8 Metal: 4
 Energy: 2
-Speed: 2 FTL:5 Combat Speed:1
+Speed: 2 FTL: 5 Combat Speed: 1
 3. Tachyon source Mk2
 Cost: 9 Metal: 6
 Energy source: 10
@@ -896,15 +923,15 @@ Energy source: 10
 1. Warp drive Mk4
 Cost: 8 Metal: 3
 Energy: 2
-Speed: 1 FTL:9 Combat Speed:1
+Speed: 1 FTL: 9 Combat Speed: 1
 2. Hyper drive Mk4
 Cost: 9 Metal: 4
 Energy: 2
-Speed: 2 FTL:6 Combat Speed:1
+Speed: 2 FTL: 6 Combat Speed: 1
 3. Nuclear drive Mk3
 Cost: 5 Metal: 5
 Energy source: 3
-Speed: 3 FTL:3 Combat Speed:3
+Speed: 3 FTL: 3 Combat Speed: 3
 4. Antimatter source Mk1
 Cost: 10 Metal: 8
 Energy source: 12
@@ -914,52 +941,52 @@ Energy source: 12
 1. Warp drive Mk5
 Cost: 9 Metal: 4
 Energy: 2
-Speed: 1 FTL:10 Combat Speed:1
+Speed: 1 FTL: 10 Combat Speed: 1
 2. Hyper drive Mk5
 Cost: 10 Metal: 5
 Energy: 2
-Speed: 2 FTL:7 Combat Speed:1
+Speed: 2 FTL: 7 Combat Speed: 1
 3. Impulse engine Mk1
 Cost: 6 Metal: 6
 Energy: 1
-Speed: 3 FTL:4 Combat Speed:2
+Speed: 3 FTL: 4 Combat Speed: 2
 
 ### Propulsion - 8
 
 1. Warp drive Mk6
 Cost: 10 Metal: 4
 Energy: 3
-Speed: 1 FTL:11 Combat Speed:1
+Speed: 1 FTL: 11 Combat Speed: 1
 2. Hyper drive Mk6
 Cost: 11 Metal: 5
 Energy: 2
-Speed: 2 FTL:8 Combat Speed:1
+Speed: 2 FTL: 8 Combat Speed: 1
 3. Impulse engine Mk2
 Cost: 7 Metal: 7
 Energy: 2
-Speed: 3 FTL:5 Combat Speed:2
+Speed: 3 FTL: 5 Combat Speed: 2
 4. Antimatter source Mk2
 Cost: 11 Metal: 8
 Energy source: 13
 5. Nuclear drive Mk4
 Cost: 7 Metal: 7
 Energy source: 4
-Speed: 3 FTL:4 Combat Speed:3
+Speed: 3 FTL: 4 Combat Speed: 3
 
 ### Propulsion - 9
 
 1. Warp drive Mk7
 Cost: 11 Metal: 4
 Energy: 3
-Speed: 1 FTL:12 Combat Speed:1
+Speed: 1 FTL: 12 Combat Speed: 1
 2. Hyper drive Mk7
 Cost: 12 Metal: 5
 Energy: 2
-Speed: 2 FTL:9 Combat Speed:1
+Speed: 2 FTL: 9 Combat Speed: 1
 3. Impulse engine Mk3
 Cost: 8 Metal: 8
 Energy: 2
-Speed: 3 FTL:6 Combat Speed:2
+Speed: 3 FTL: 6 Combat Speed: 2
 4. Zero-point source Mk1
 Cost: 20 Metal: 2
 Energy source: 15
@@ -969,15 +996,15 @@ Energy source: 15
 1. Warp drive Mk8
 Cost: 12 Metal: 5
 Energy: 3
-Speed: 1 FTL:13 Combat Speed:1
+Speed: 1 FTL: 13 Combat Speed: 1
 2. Hyper drive Mk8
 Cost: 13 Metal: 6
 Energy: 3
-Speed: 2 FTL:10 Combat Speed:1
+Speed: 2 FTL: 10 Combat Speed: 1
 3. Impulse engine Mk4
 Cost: 9 Metal: 8
 Energy: 2
-Speed: 3 FTL:7 Combat Speed:2
+Speed: 3 FTL: 7 Combat Speed: 2
 4. Zero-point source Mk2
 Cost: 22 Metal: 2
 Energy source: 16
@@ -989,7 +1016,7 @@ Energy source: 16
 1. Scanner Mk1
 Cost: 2 Metal: 2
 Energy: 1
-Range: 2 Cloak detection:20 %
+Range: 2 Cloak detection: 20 %
 2. Planetary scanner Mk1 - one per planet
 Planetary scanner Mk1
 Cost: Prod.:16 Metal:16
@@ -1020,7 +1047,7 @@ Espionage: +1
 1. Scanner Mk2
 Cost: 3 Metal: 2
 Energy: 1
-Range: 3 Cloak detection:40 %
+Range: 3 Cloak detection: 40 %
 2. Planetary scanner Mk2 - one per planet
 Planetary scanner Mk2
 Cost: Prod.:24 Metal:24
@@ -1044,14 +1071,14 @@ Initiative boost: +2
 3. LR Scanner Mk1
 Cost: 2 Metal: 2
 Energy: 1
-Range: 5 Cloak detection:20 %
+Range: 5 Cloak detection: 20 %
 
 ### Electronics - 5
 
 1. Scanner Mk3
 Cost: 4 Metal: 2
 Energy: 1
-Range: 4 Cloak detection:60 %
+Range: 4 Cloak detection: 60 %
 2. Planetary scanner Mk3 - one per planet
 Planetary scanner Mk3
 Cost: Prod.:40 Metal:40
@@ -1075,14 +1102,14 @@ Initiative boost: +3
 3. LR Scanner Mk2
 Cost: 3 Metal: 2
 Energy: 1
-Range: 6 Cloak detection:40 %
+Range: 6 Cloak detection: 40 %
 
 ### Electronics - 7
 
 1. Scanner Mk4
 Cost: 4 Metal: 2
 Energy: 1
-Range: 4 Cloak detection:80 %
+Range: 4 Cloak detection: 80 %
 2. Espionage module Mk4
 Cost: 4 Metal: 1
 Energy: 1
@@ -1101,14 +1128,14 @@ Scan range: 6 Cloaking det.: 120%
 3. LR Scanner Mk3
 Cost: 3 Metal: 2
 Energy: 1
-Range: 7 Cloak detection:60 %
+Range: 7 Cloak detection: 60 %
 
 ### Electronics - 9
 
 1. Scanner Mk5
 Cost: 5 Metal: 2
 Energy: 1
-Range: 5 Cloak detection:100 %
+Range: 5 Cloak detection: 100 %
 2. Targeting computer Mk4
 Cost: 6 Metal: 2
 Energy: 3
