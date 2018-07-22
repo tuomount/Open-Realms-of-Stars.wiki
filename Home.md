@@ -15,6 +15,7 @@ graphics under CC-BY-SA.
 # Content
 
  * [SpaceRaces](SpaceRaces)
+ * [Governments](Governments)
  * [Planets](Planets)
  * [Combat](Combat)
  * [Research](Research)
