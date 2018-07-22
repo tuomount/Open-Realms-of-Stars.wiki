@@ -79,7 +79,7 @@ without no governments. Below is list of each government and their bonuses.
 * War happiness
 * Population rush
 
-### Horde
+### Horde (Mechion only)
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
