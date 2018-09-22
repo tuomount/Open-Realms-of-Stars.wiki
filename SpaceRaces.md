@@ -17,13 +17,14 @@ Humans are great diplomats but they are about average in everything else.
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: 2
+* War resistance: 60
 * Rush: Credit
 * Special: None
 ### Mechions
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mechion_race.png)
 
-Mechanical beings whom do not eat food. Each now population must be built.
+Mechanical beings whom do not eat food. Each population must be built.
 * Max radiation: 8
 * Troop power: 12
 * Production: 100%
@@ -34,6 +35,7 @@ Mechanical beings whom do not eat food. Each now population must be built.
 * Food require: 0%
 * Culture: 50%
 * Diplomacy bonus: -2
+* War resistance: 50
 * Rush: Population
 * Special: Population needs to be built
 ### Sporks
@@ -51,6 +53,7 @@ Aggressive and warmongering species.
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: -3
+* War resistance: 50
 * Rush: Credit and population
 * Special: Extra scout ship and higher combat tech at start
 ### Greyans
@@ -68,6 +71,7 @@ Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: 0
+* War resistance: 40
 * Rush: Credit
 * Special: Electronics and propulsion techs are higher at start
 ### Centaurs
@@ -85,13 +89,14 @@ Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their eno
 * Food require: 125%
 * Culture: 100%
 * Diplomacy bonus: -1
+* War resistance: 70
 * Rush: Credit
 * Special: Stronger ships
 ### Mothoids
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mothoid_race.png)
 
-Mothoids are sentient insects with hivemind. They are fast breeding race. Their song is hypnotic so cultural bonus is granted. Mothoids exo-skeleton is weak and therefore get negative bonus on mining and troop power.
+Mothoids are sentient insects with capability to hivemind. They are fast breeding race. Their song is hypnotic so cultural bonus is granted. Mothoids exo-skeleton is weak and therefore get negative bonus on mining and troop power.
 * Max radiation: 6
 * Troop power: 9
 * Production: 100%
@@ -102,6 +107,7 @@ Mothoids are sentient insects with hivemind. They are fast breeding race. Their 
 * Food require: 100%
 * Culture: 150%
 * Diplomacy bonus: 0
+* War resistance: 30
 * Rush: Population
 * Special: No defense tech but one Planetary improvement tech at start
 ### Teuthidaes
@@ -119,6 +125,7 @@ Teuthidaes are octopus like creatures. They are scientific and military focused 
 * Food require: 125%
 * Culture: 100%
 * Diplomacy bonus: -2
+* War resistance: 60
 * Rush: Credit
 * Special: Each ship has built-in cloaking device
 ### Scaurians
@@ -136,6 +143,7 @@ Scaurians are small but wide humanoid. They are merchantical race. They focus ma
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: 1
+* War resistance: 40
 * Rush: Credit
 * Special: Trade fleet gain 50% more credits and better trade buildings.
 ### Homarians
@@ -153,21 +161,27 @@ Homarians are very strong creatures. They have humanoid from but they have very 
 * Food require: 100%
 * Culture: 50%
 * Diplomacy bonus: 1
+* War resistance: 50
 * Rush: Population
 * Special: Starts with 5 population
+### Chiraloids
 
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/chiraloid_race.png)
 
-### Radioactive race (No name yet)
-
-Race which does not have max rad but minimum rad.
-Tends to use nukes to get more rad for planet.
-
-Min Rad: 5
-Research: 100%
-Population growth: 100%
-Food require: 100%
-Diplomacy: -2
-Mining speed: 100%
+Chiraloids are creatures with four arms and two legs. They have hard exoskeleton. They also have special gland which uses radioactivity to create nutrient. This is called radiosynthesis.
+* Max radiation: 10
+* Troop power: 9
+* Production: 100%
+* Mining: 100%
+* Research: 50%
+* Food production: 100%
+* Growth: 50%
+* Food require: 100%
+* Culture: 100%
+* Diplomacy bonus: -4
+* War resistance: 50
+* Rush: None
+* Special: Radiosynthesis (+1 food per radiotion per population)
 
 ### Orbital race (No name yet)
 
