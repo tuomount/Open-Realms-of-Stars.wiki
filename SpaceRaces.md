@@ -86,7 +86,7 @@ Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their eno
 * Research: 100%
 * Food production: 100%
 * Growth: 50%
-* Food require: 125%
+* Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: -1
 * War resistance: 70
@@ -122,7 +122,7 @@ Teuthidaes are octopus like creatures. They are scientific and military focused 
 * Research: 150%
 * Food production: 100%
 * Growth: 100%
-* Food require: 125%
+* Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: -2
 * War resistance: 60
@@ -171,7 +171,7 @@ Homarians are very strong creatures. They have humanoid from but they have very 
 Chiraloids are creatures with four arms and two legs. They have hard exoskeleton. They also have special gland which uses radioactivity to create nutrient. This is called radiosynthesis.
 * Max radiation: 10
 * Troop power: 9
-* Production: 100%
+* Production: 50%
 * Mining: 100%
 * Research: 50%
 * Food production: 100%
