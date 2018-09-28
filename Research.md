@@ -80,6 +80,9 @@ Hit: 50%, damages only shields
 Cost: 3 Metal: 6
 Damage: 3 Range: 3
 Hit: 50%, 50% penetrates shields
+6. Orbital bombs Mk1
+Cost: 6 Metal: 3
+Orbital bombs: 40% hit chance
 
 ### Combat - 4
 
@@ -106,9 +109,8 @@ Hit: 50%, damages only shields
 Cost: 3 Metal: 7
 Damage: 4 Range: 3
 Hit: 50%, 50% penetrates shields
-6. Orbital bombs Mk1
-Cost: 6 Metal: 3
-Orbital bombs: 40% hit chance
+6. Orbital nuke
+Cost: 8 Metal: 8
 
 ### Combat - 5
 
@@ -164,6 +166,8 @@ Hit: 50%, damages only shields
 Cost: 4 Metal: 8
 Damage: 6 Range: 4
 Hit: 50%, 50% penetrates shields
+6. Orbital fusion bomb
+Cost: 9 Metal: 9
 
 ### Combat - 7
 
@@ -194,6 +198,8 @@ Hit: 50%, 50% penetrates shields
 Cost: 6 Metal: 8
 Energy: 1
 Troop combat: 90%
+7. Orbital antimatter bomb
+Cost: 11 Metal: 11
 
 ### Combat - 8
 
@@ -220,8 +226,9 @@ Hit: 50%, damages only shields
 Cost: 4 Metal: 10
 Damage: 8 Range: 4
 Hit: 50%, 50% penetrates shields
-6. Orbital nuke
-Cost: 10 Metal: 10
+6. Orbital smart bombs
+Cost: 12 Metal: 4
+Orbital bombs: 90% hit chance
 
 ### Combat - 9
 
@@ -248,9 +255,8 @@ Hit: 50%, damages only shields
 Cost: 4 Metal: 11
 Damage: 9 Range: 5
 Hit: 50%, 50% penetrates shields
-6. Orbital smart bombs
-Cost: 12 Metal: 4
-Orbital bombs: 90% hit chance
+6. Orbital neutron bomb
+Cost: 13 Metal: 13
 
 ### Combat - 10
 
@@ -302,7 +308,7 @@ Armor value: 2
 3. Planetary defense turret Mk1
 Big and powerful defense turret
 Cost: Prod.:20 Metal:20
-Damage: 3
+Happiness: +1 Damage: 3
 
 ### Defense - 3
 
@@ -344,7 +350,7 @@ Armor value: 5
 3. Planetary defense turret Mk2
 Huge defense turret
 Cost: Prod.:50 Metal:50
-Damage: 6
+Happiness: +1 Damage: 6
 4. Jammer Mk2
 Cost: 4 Metal: 1
 Energy: 1
@@ -386,7 +392,7 @@ Armor value: 8
 3. Planetary defense turret Mk3
 Biggest and meanest defense turret
 Cost: Prod.:70 Metal:70
-Damage: 9
+Happiness: +1 Damage: 9
 
 ### Defense - 9
 
@@ -661,8 +667,8 @@ Resea.: +1
 2. Barracks - one per planet
 Population fights better against
 invaders.
-Cost: Prod.:20 Metal:20 Mainte.: 0.5
-Battle: +50%
+Cost: Prod.:20 Metal:20 Mainte.: 0.33
+Happiness: +1 Battle: +50%
 3. Tax center - one per planet
 Makes population to pay taxes.
 Cost: Prod.:15 Metal:5
@@ -716,7 +722,7 @@ Cred.: +2
 2. Extreme sports center - one per planet
 Violent sports is a culture too.
 Cost: Prod.:30 Metal:22 Mainte.: 0.5
-Cult.: +2 Battle: +10%
+Cult.: +2 Happiness: +1 Battle: +10%
 3. Recycle center - one per planet
 When destroying buildings or ships 50%
 metal is recycled.
@@ -744,7 +750,7 @@ Prod.: +3
 4. Radiation dampener - one per planet
 Decrease planet radiation by one.
 Cost: Prod.:20 Metal:20 Mainte.: 1.0
-
+Happiness: +1
 
 ### Improvements - 6
 
@@ -760,7 +766,7 @@ Cred.: +3
 Galactic sports stadium where  brutal
 football is played.
 Cost: Prod.:40 Metal:30 Mainte.: 1.0
-Cult.: +3 Battle: +20%
+Cult.: +3 Happiness: +2 Battle: +20%
 4. Starbase sports hall
 Cost: 30 Metal: 22
 Energy: 2
@@ -776,7 +782,7 @@ Cult.: +1 Resea.: +3
 2. VR movie center - one per planet
 Galactic VR movie studio
 Cost: Prod.:30 Metal:30
-Cult.: +2 Cred.: +2
+Cult.: +2 Cred.: +2 Happiness: +1
 3. Advanced recycle center - one per planet
 When destroying buildings or ships 75%
 metal is recycled.
@@ -796,7 +802,7 @@ Cred.: +4
 2. Radiation well - one per planet
 Decrease planet radiation by one.
 Cost: Prod.:20 Metal:20 Mainte.: 1.0
-
+Happiness: +1
 3. Starbase bank
 Cost: 24 Metal: 12
 Energy: 2
