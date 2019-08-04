@@ -111,6 +111,9 @@ Damage: 4 Range: 3
 Hit: 50%, 50% penetrates shields
 6. Orbital nuke
 Cost: 8 Metal: 8
+Orbital Nuke
+Kill ratio: 20%
+Buildings destroyed: 20%
 
 ### Combat - 5
 
@@ -168,6 +171,9 @@ Damage: 6 Range: 4
 Hit: 50%, 50% penetrates shields
 6. Orbital fusion bomb
 Cost: 9 Metal: 9
+Orbital Nuke
+Kill ratio: 50%
+Buildings destroyed: 50%
 
 ### Combat - 7
 
@@ -200,6 +206,9 @@ Energy: 1
 Troop combat: 90%
 7. Orbital antimatter bomb
 Cost: 11 Metal: 11
+Orbital Nuke
+Kill ratio: 100%
+Buildings destroyed: 80%
 
 ### Combat - 8
 
@@ -257,6 +266,9 @@ Damage: 9 Range: 5
 Hit: 50%, 50% penetrates shields
 6. Orbital neutron bomb
 Cost: 13 Metal: 13
+Orbital Nuke
+Kill ratio: 100%
+Buildings destroyed: 50%
 
 ### Combat - 10
 
@@ -407,6 +419,10 @@ Armor value: 9
 Cost: 8 Metal: 2
 Energy: 1
 Shield generator: 2
+4. Orbital shield - one per planet
+Orbital shield that blocks bombs.
+Cost: Prod.:150 Metal:50
+Happiness: +1
 
 ### Defense - 10
 
@@ -555,6 +571,12 @@ Cost: 6 Metal: 8
 Slots:5 Hull:10
 Size:Small
 Normal, All weapons allowed. No cargo.
+4. Artificial planet
+Cost: 200 Metal: 300
+Slots:10 Hull:40
+Size:Huge
+Starbase, No engine, Starbase
+components
 
 ### Hulls - 7
 
@@ -722,7 +744,7 @@ Cred.: +2
 2. Extreme sports center - one per planet
 Violent sports is a culture too.
 Cost: Prod.:30 Metal:22 Mainte.: 0.5
-Cult.: +2 Happiness: +1 Battle: +10%
+Cult.: +2 Happiness: +1 Battle: +15%
 3. Recycle center - one per planet
 When destroying buildings or ships 50%
 metal is recycled.
@@ -751,6 +773,11 @@ Prod.: +3
 Decrease planet radiation by one.
 Cost: Prod.:20 Metal:20 Mainte.: 1.0
 Happiness: +1
+5. Galactic sports center - one per planet
+Galactic Olympics stadium where  best
+atheletes compete each others.
+Cost: Prod.:40 Metal:30 Mainte.: 1.0
+Cult.: +3 Happiness: +2 Battle: +25%
 
 ### Improvements - 6
 
@@ -762,11 +789,13 @@ Resea.: +3
 Planetary stock market
 Cost: Prod.:36 Metal:24
 Cred.: +3
-3. Galactic sports center - one per planet
-Galactic sports stadium where  brutal
-football is played.
-Cost: Prod.:40 Metal:30 Mainte.: 1.0
-Cult.: +3 Happiness: +2 Battle: +20%
+3. United Galaxy Tower - one per planet
+United Galaxy Tower to gain influence
+of Galaxy. Depending on galaxy size
+certain amount is required to start
+diplomatic voting.
+Cost: Prod.:60 Metal:40 Mainte.: 1.0
+Cult.: +1 Happiness: +2
 4. Starbase sports hall
 Cost: 30 Metal: 22
 Energy: 2
@@ -807,6 +836,11 @@ Happiness: +1
 Cost: 24 Metal: 12
 Energy: 2
 Credit bonus: 2
+4. Orbital defense grid - one per planet
+Laser defense system that shoot enemy
+ships on the orbit.
+Cost: Prod.:150 Metal:150
+Happiness: +2 Damage: 1
 
 ### Improvements - 9
 
@@ -956,6 +990,10 @@ Speed: 2 FTL: 7 Combat Speed: 1
 Cost: 6 Metal: 6
 Energy: 1
 Speed: 3 FTL: 4 Combat Speed: 2
+4. Material replicator - one per planet
+Massive material replicator
+Cost: Prod.:150 Metal:100
+Material: +2
 
 ### Propulsion - 8
 
@@ -1120,6 +1158,11 @@ Range: 4 Cloak detection: 80 %
 Cost: 4 Metal: 1
 Energy: 1
 Espionage: +4
+3. Deep space scanner - one per planet
+Deep space scanner to reveal all the
+planets.
+Cost: Prod.:150 Metal:150
+Resea.: +2
 
 ### Electronics - 8
 
