@@ -3,20 +3,20 @@
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/docs/images/planet.png)
 Current image about planet view
 
-FIXME: This text is plan for the game not the how it is going to be actually
-implemented.
-
-Planets have different types: Silicon world, Water world, Ice world, Iron world and Carbon world.
+Planets have different types: Silicon world, Water world, Ice world, Iron world, Carbon world and 
+desert world. There is also artificial planet but those are not found naturally from galaxy. Artificial
+planets needs to be built in game. Artificial planets do not have random events.
 Planet type affects mostly how planet look likes, but it has minor effect on random event.
 When colonizing new planet there is chance for random event. These events depend on planet types.
 
-|Planet type|Lush|Paradise|MRS*|Lab|Factory|Temple|
-|-----------|----|--------|---|---|-------|------|
-|Silicon    | 0% | 0%     |25%|25%|25%    |25%   |
-|Carbon     | 0% | 0%     |25%|25%|25%    |25%   |
-|Ice        | 0% | 0%     |25%|25%|25%    |25%   |
-|Iron       | 0% | 0%     |33%|33%|33%    |0%    |
-|Water      |16% |16%     |16%|18%|16%    |18%   |
+|Planet type|Lush|Paradise|MRS*|Lab|Factory|Temple|Palace|Monolith|Lava|Arid|
+|-----------|----|--------|----|---|-------|------|------|--------|----|----|
+|Silicon    | 0% | 0%     |25% |25%|15%    |15%   |15%   |5%      | 0% | 0% |
+|Carbon     | 25%| 0%     |25% |11%|11%    |11%   |11%   |6%      | 0% | 0% |
+|Ice        | 0% | 0%     |20% |20%|20%    |20%   |15%   |5%      | 0% | 0% |
+|Iron       | 0% | 0%     |20% |15%|15%    | 0%   | 0%   |20%     |20% |10% |
+|Water      |16% |17%     | 0% |17%|16%    |13%   |16%   |5%      | 0% | 0% |
+|Desert     | 0% | 0%     |20% |20%| 0%    |20%   |15%   |5%      | 0% |20% |
 
 * MRS is Metal Rich Surface +1 for mining
 * Lush mean Lush vegatation and planet produces 1 extra food
@@ -24,6 +24,10 @@ When colonizing new planet there is chance for random event. These events depend
 * Lab is ancient lab building on planet
 * Factory is ancient factory building on planet
 * Temple is ancient temple building on planet producing one culture.
+* Palace is ancient palace building on planet producing one culture and happiness.
+* Monolith is black monolith cause unhappiness to population but produces two culture.
+* Lava means molten lava and planet produces extra production and metal but causes one unhappiness.
+* Arid means that planet produces one food less.
 
 
 
