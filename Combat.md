@@ -1,8 +1,5 @@
 # Combat
 
-FIXME: This text is written as a plan not how it actual implementation will be
-done.
-
 ## Space combat
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/docs/images/battle.png)
@@ -28,7 +25,9 @@ defense methods.
 
 Accuracy is also affected by target computers on attacker's ship. Also target ship's size
 matters how easy it is to hit it. Target ship could also have jammers which make hitting more
-difficult. Immobilized targets are 15% more easier to hit.
+difficult. Immobilized targets are 15% more easier to hit. If ship has working cloaking device this will
+also give -5% chance for hitting that ship. Note that Teuthidae's built-in cloaking device is not
+counted for this. If ship has working combat thrusters this will also give -5% chance for hitting it.
 
 Ships also need to have energy source. This allows them to use
 components. Ships also have propulsion system which allows them to move in
