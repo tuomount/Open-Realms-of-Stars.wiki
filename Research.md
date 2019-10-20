@@ -335,6 +335,10 @@ Armor value: 3
 Cost: 3 Metal: 1
 Energy: 1
 Jammer: -5%
+4. Command outpost
+Cost: 20 Metal: 10
+Energy: 2
+Fleet capacity bonus: 1
 
 ### Defense - 4
 
@@ -377,6 +381,11 @@ Shield value: 6
 2. Armor plating Mk6
 Cost: 4 Metal: 9
 Armor value: 6
+3. Space academy - one per planet
+Increases training of military
+personels for  space ships.
+Cost: Prod.:30 Metal:20 Mainte.: 0.25
+Happiness: +1 Fleet capacity: +2 Battle: +25%
 
 ### Defense - 7
 
@@ -391,6 +400,10 @@ Armor value: 7
 Cost: 4 Metal: 1
 Energy: 1
 Jammer: -15%
+4. Command center
+Cost: 30 Metal: 15
+Energy: 2
+Fleet capacity bonus: 2
 
 ### Defense - 8
 
@@ -445,12 +458,12 @@ Jammer: -20%
 1. Scout Mk1
 Cost: 5 Metal: 5
 Slots:4 Hull:4
-Size:Small
+Size:SmallFleet capacity: 0.1
 Normal, All weapons allowed. No cargo.
 2. Destroyer Mk1
 Cost: 6 Metal: 8
 Slots:6 Hull:6
-Size:Medium
+Size:MediumFleet capacity: 0.2
 Normal, All weapons allowed. No cargo.
 3. Colonization module
 Cost: 2 Metal: 4
@@ -458,7 +471,7 @@ Energy: 1
 3. Colony
 Cost: 4 Metal: 6
 Slots:4 Hull:4
-Size:Medium
+Size:MediumFleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 
@@ -467,19 +480,19 @@ ship
 1. Probe
 Cost: 2 Metal: 2
 Slots:4 Hull:4
-Size:Small
+Size:SmallFleet capacity: 0.0
 Probe, no weapons allowed. FTL speed
 faster.
 2. Small freighter
 Cost: 4 Metal: 6
 Slots:6 Hull:6
-Size:Medium
+Size:MediumFleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 3. Small starbase Mk1
 Cost: 6 Metal: 6
 Slots:4 Hull:4
-Size:Small
+Size:SmallFleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 
@@ -488,17 +501,17 @@ components
 1. Destroyer Mk2
 Cost: 6 Metal: 10
 Slots:6 Hull:12
-Size:Medium
+Size:MediumFleet capacity: 0.2
 Normal, All weapons allowed. No cargo.
 2. Corvette Mk1
 Cost: 5 Metal: 6
 Slots:5 Hull:5
-Size:Small
+Size:SmallFleet capacity: 0.15
 Normal, All weapons allowed. No cargo.
 3. Small starbase Mk2
 Cost: 6 Metal: 8
 Slots:4 Hull:8
-Size:Small
+Size:SmallFleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 
@@ -507,19 +520,19 @@ components
 1. Medium freighter
 Cost: 6 Metal: 12
 Slots:8 Hull:8
-Size:Large
+Size:LargeFleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 2. Medium starbase
 Cost: 8 Metal: 10
 Slots:6 Hull:12
-Size:Medium
+Size:MediumFleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 3. Scout Mk2
 Cost: 4 Metal: 8
 Slots:4 Hull:8
-Size:Small
+Size:SmallFleet capacity: 0.1
 Normal, All weapons allowed. No cargo.
 4. Fighter bay Mk1
 Cost: 2 Metal: 5
@@ -531,12 +544,12 @@ Bay size: 1
 1. Cruiser
 Cost: 8 Metal: 14
 Slots:8 Hull:16
-Size:Large
+Size:LargeFleet capacity: 0.4
 Normal, All weapons allowed. No cargo.
 2. Battleship Mk1
 Cost: 20 Metal: 20
 Slots:10 Hull:20
-Size:Huge
+Size:HugeFleet capacity: 0.6
 Normal, All weapons allowed. No cargo.
 3. Privateer Module
 Cost: 6 Metal: 4
@@ -544,7 +557,7 @@ Energy: 1
 3. Privateer Mk1
 Cost: 8 Metal: 8
 Slots:6 Hull:12
-Size:Medium
+Size:MediumFleet capacity: 0.15
 Privateer, Weapons, cargo and
 privateering.
 4. Fighter bay Mk2
@@ -557,24 +570,24 @@ Bay size: 2
 1. Large freighter
 Cost: 12 Metal: 20
 Slots:10 Hull:20
-Size:Huge
+Size:HugeFleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 2. Large starbase
 Cost: 15 Metal: 15
 Slots:8 Hull:24
-Size:Large
+Size:LargeFleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 3. Corvette Mk2
 Cost: 6 Metal: 8
 Slots:5 Hull:10
-Size:Small
+Size:SmallFleet capacity: 0.15
 Normal, All weapons allowed. No cargo.
 4. Artificial planet
 Cost: 200 Metal: 300
 Slots:10 Hull:40
-Size:Huge
+Size:HugeFleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 
@@ -583,7 +596,7 @@ components
 1. Battle cruiser Mk1
 Cost: 12 Metal: 12
 Slots:9 Hull:18
-Size:Large
+Size:LargeFleet capacity: 0.5
 Normal, All weapons allowed. No cargo.
 2. Privateer Module
 Cost: 6 Metal: 4
@@ -591,13 +604,13 @@ Energy: 1
 2. Privateer Mk2
 Cost: 12 Metal: 14
 Slots:8 Hull:16
-Size:Large
+Size:LargeFleet capacity: 0.3
 Privateer, Weapons, cargo and
 privateering.
 3. Scout Mk3
 Cost: 8 Metal: 10
 Slots:4 Hull:12
-Size:Small
+Size:SmallFleet capacity: 0.1
 Normal, All weapons allowed. No cargo.
 4. Fighter bay Mk3
 Cost: 2 Metal: 6
@@ -609,24 +622,24 @@ Bay size: 3
 1. Massive freighter
 Cost: 14 Metal: 25
 Slots:12 Hull:24
-Size:Huge
+Size:HugeFleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 2. Massive starbase
 Cost: 25 Metal: 25
 Slots:10 Hull:40
-Size:Huge
+Size:HugeFleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 3. Destroyer Mk3
 Cost: 10 Metal: 10
 Slots:6 Hull:18
-Size:Medium
+Size:MediumFleet capacity: 0.2
 Normal, All weapons allowed. No cargo.
 4. Corvette Mk3
 Cost: 9 Metal: 10
 Slots:5 Hull:15
-Size:Small
+Size:SmallFleet capacity: 0.15
 Normal, All weapons allowed. No cargo.
 
 ### Hulls - 9
@@ -634,7 +647,7 @@ Normal, All weapons allowed. No cargo.
 1. Battleship Mk2
 Cost: 20 Metal: 25
 Slots:10 Hull:30
-Size:Huge
+Size:HugeFleet capacity: 0.6
 Normal, All weapons allowed. No cargo.
 2. Privateer Module
 Cost: 6 Metal: 4
@@ -642,18 +655,18 @@ Energy: 1
 2. Privateer Mk3
 Cost: 15 Metal: 18
 Slots:8 Hull:24
-Size:Large
+Size:LargeFleet capacity: 0.5
 Privateer, Weapons, cargo and
 privateering.
 3. Battle cruiser Mk2
 Cost: 18 Metal: 18
 Slots:9 Hull:27
-Size:Large
+Size:LargeFleet capacity: 0.8
 Normal, All weapons allowed. No cargo.
 4. Scout Mk4
 Cost: 9 Metal: 10
 Slots:4 Hull:16
-Size:Small
+Size:SmallFleet capacity: 0.1
 Normal, All weapons allowed. No cargo.
 5. Fighter bay Mk4
 Cost: 3 Metal: 7
@@ -665,17 +678,17 @@ Bay size: 4
 1. Capital ship
 Cost: 30 Metal: 30
 Slots:10 Hull:40
-Size:Huge
+Size:HugeFleet capacity: 1.0
 Normal, All weapons allowed. No cargo.
 2. Destroyer Mk4
 Cost: 12 Metal: 12
 Slots:6 Hull:24
-Size:Medium
+Size:MediumFleet capacity: 0.3
 Normal, All weapons allowed. No cargo.
 3. Corvette Mk4
 Cost: 10 Metal: 10
 Slots:5 Hull:20
-Size:Small
+Size:SmallFleet capacity: 0.5
 Normal, All weapons allowed. No cargo.
 ## Planetary Improvement technology
 
@@ -690,7 +703,7 @@ Resea.: +1
 Population fights better against
 invaders.
 Cost: Prod.:20 Metal:20 Mainte.: 0.33
-Happiness: +1 Battle: +50%
+Happiness: +1 Fleet capacity: +1 Battle: +50%
 3. Tax center - one per planet
 Makes population to pay taxes.
 Cost: Prod.:15 Metal:5
@@ -1116,6 +1129,11 @@ Initiative boost: +2
 Cost: 2 Metal: 2
 Energy: 1
 Range: 5 Cloak detection: 20 %
+4. Broadcasting antenna - one per planet
+Broadcasting antenna for broadcasting
+culture.
+Cost: Prod.:40 Metal:30
+Cult.: +1 Broadcasting
 
 ### Electronics - 5
 
@@ -1160,9 +1178,10 @@ Energy: 1
 Espionage: +4
 3. Deep space scanner - one per planet
 Deep space scanner to reveal all the
-planets.
+planets. This scanner can be used also
+massive broadcastings.
 Cost: Prod.:150 Metal:150
-Resea.: +2
+Resea.: +2 Broadcasting
 
 ### Electronics - 8
 
@@ -1190,6 +1209,11 @@ Cost: 6 Metal: 2
 Energy: 3
 Targeting computer: +40% to hit
 Initiative boost: +4
+3. Broadcasting network - one per planet
+Broadcasting network for creating
+culture and happiness.
+Cost: Prod.:60 Metal:40 Mainte.: 0.25
+Cult.: +3 Happiness: +1 Broadcasting
 
 ### Electronics - 10
 
