@@ -14,9 +14,11 @@ graphics under CC-BY-SA.
 
 # Content
 
- * [SpaceRaces](SpaceRaces)
- * [Governments](Governments)
- * [Planets](Planets)
- * [Combat](Combat)
- * [Research](Research)
+
+ * [SpaceRaces](../SpaceRaces)
+ * [Governments](../Governments)
+ * [Planets](../Planets)
+ * [Combat](../Combat)
+ * [Research](../Research)
+ * [Random events](../Random-Events)
 
