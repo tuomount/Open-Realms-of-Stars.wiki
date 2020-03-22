@@ -383,7 +383,8 @@ Cost: 4 Metal: 9
 Armor value: 6
 3. Space academy - one per planet
 Increases training of military
-personels for  space ships.
+personels for  space ships. Recruited
+leaders start at level 2.
 Cost: Prod.:30 Metal:20 Mainte.: 0.25
 Happiness: +1 Fleet capacity: +2 Battle: +25%
 
@@ -701,7 +702,8 @@ Cost: Prod.:12 Metal:4
 Resea.: +1
 2. Barracks - one per planet
 Population fights better against
-invaders.
+invaders. Recruited leaders start with
+50 experience.
 Cost: Prod.:20 Metal:20 Mainte.: 0.33
 Happiness: +1 Fleet capacity: +1 Battle: +50%
 3. Tax center - one per planet
@@ -1229,4 +1231,5 @@ Scan range: 7 Cloaking det.: 140%
 Cost: 6 Metal: 1
 Energy: 2
 Espionage: +6
+
 
