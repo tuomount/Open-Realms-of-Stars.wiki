@@ -8,6 +8,9 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Democracy
 * Base fleet capacity: 2
+* Leader capacity: 10
+* Leader cost: 10
+* Reign length: 20 turns
 * Generic happiness: 1
 * Diplomatic bonus: 1
 * Trade bonus: 1
@@ -17,6 +20,9 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Alliance
 * Base fleet capacity: 2
+* Leader capacity: 10
+* Leader cost: 10
+* Reign length: 20 turns
 * Generic happiness: 1
 * Diplomatic bonus: 1
 * Trade bonus: 1
@@ -26,6 +32,9 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Federation
 * Base fleet capacity: 3
+* Leader capacity: 10
+* Leader cost: 10
+* Reign length: 20 turns
 * Generic happiness: 1
 * Diplomatic bonus: 1
 * Trade bonus: 1
@@ -33,6 +42,9 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Republic
 * Base fleet capacity: 3
+* Leader capacity: 10
+* Leader cost: 10
+* Reign length: 20 turns
 * Generic happiness: 1
 * Diplomatic bonus: 1
 * Trade bonus: 1
@@ -40,36 +52,58 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Guild
 * Base fleet capacity: 3
+* Leader capacity: 12
+* Leader cost: 12
+* Reign length: 40 turns
 * Trade bonus: 2
 * Credit bonus: 1
 * Credit rush
 
 ### Enterprise
 * Base fleet capacity: 3
+* Leader capacity: 12
+* Leader cost: 12
+* Reign length: 40 turns
 * Trade bonus: 2
 * Credit bonus: 1
 * Credit rush
 
 ### Hegemony
 * Base fleet capacity: 4
+* Leader capacity: 8
+* Leader cost: 8
+* Reign length: life time
 * Generic happiness: -1
 * War resistance: 1
 * Research bonus: 1
 
 ### Nest
 * Base fleet capacity: 3
+* Leader capacity: 6
+* Leader cost: 5
+* Reign length: life time
 * No effects on happines nor war fatigue
 
 ### Hive-mind
 * Base fleet capacity: 3
+* Leader capacity: 6
+* Leader cost: 5
+* Reign length: life time
 * No effects on happines nor war fatigue
 
 ### AI
 * Base fleet capacity: 3
+* Leader capacity: 6
+* Leader cost: 5
+* Reign length: 100 turns
 * No effects on happines nor war fatigue
 
 ### Empire
 * Base fleet capacity: 4
+* Leader capacity: 7
+* Leader cost: 10
+* Reign length: life time
+* Rulers have heirs
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
@@ -77,6 +111,10 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Kingdom
 * Base fleet capacity: 4
+* Leader capacity: 7
+* Leader cost: 10
+* Reign length: life time
+* Rulers have heirs
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
@@ -84,6 +122,9 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Hierarchy
 * Base fleet capacity: 4
+* Leader capacity: 8
+* Leader cost: 8
+* Reign length: life time
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
@@ -91,6 +132,10 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Horde
 * Base fleet capacity: 4
+* Leader capacity: 9
+* Leader cost: 10
+* Reign length: life time
+* Rulers have heirs
 * Generic happiness: -1
 * War resistance: 1
 * Food bonus: 1
@@ -99,6 +144,9 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Horde
 * Base fleet capacity: 4
+* Leader capacity: 10
+* Leader cost: 10
+* Reign length: life time
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
@@ -107,9 +155,14 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 
 ### Clan
 * Base fleet capacity: 4
+* Leader capacity: 9
+* Leader cost: 10
+* Reign length: life time
+* Rulers have heirs
 * Generic happiness: -1
 * War resistance: 1
 * Food bonus: 1
 * War happiness
 * Population rush
+
 
