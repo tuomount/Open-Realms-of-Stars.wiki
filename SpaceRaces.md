@@ -9,6 +9,7 @@
 Humans are great diplomats but they are about average in everything else.
 * Max radiation: 4
 * Troop power: 10
+* Leader lifespan: 80
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -27,6 +28,7 @@ Humans are great diplomats but they are about average in everything else.
 Mechanical beings whom do not eat food. Each population must be built.
 * Max radiation: 8
 * Troop power: 12
+* Leader lifespan: 2000
 * Production: 100%
 * Mining: 150%
 * Research: 50%
@@ -45,6 +47,7 @@ Mechanical beings whom do not eat food. Each population must be built.
 Aggressive and warmongering species.
 * Max radiation: 5
 * Troop power: 12
+* Leader lifespan: 75
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -63,6 +66,7 @@ Aggressive and warmongering species.
 Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers.
 * Max radiation: 6
 * Troop power: 8
+* Leader lifespan: 110
 * Production: 100%
 * Mining: 100%
 * Research: 150%
@@ -78,9 +82,10 @@ Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/centaur_race.png)
 
-Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their enormous size their space ships are more rigid. Centaurs need more food to survive.
+Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their enormous size their space ships are more rigid. 
 * Max radiation: 3
 * Troop power: 14
+* Leader lifespan: 120
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -99,6 +104,7 @@ Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their eno
 Mothoids are sentient insects with capability to hivemind. They are fast breeding race. Their song is hypnotic so cultural bonus is granted. Mothoids exo-skeleton is weak and therefore get negative bonus on mining and troop power.
 * Max radiation: 6
 * Troop power: 9
+* Leader lifespan: 70
 * Production: 100%
 * Mining: 50%
 * Research: 100%
@@ -117,6 +123,7 @@ Mothoids are sentient insects with capability to hivemind. They are fast breedin
 Teuthidaes are octopus like creatures. They are scientific and military focused race. Their ships have built-in cloaking devices.
 * Max radiation: 4
 * Troop power: 10
+* Leader lifespan: 80
 * Production: 100%
 * Mining: 100%
 * Research: 150%
@@ -135,6 +142,7 @@ Teuthidaes are octopus like creatures. They are scientific and military focused 
 Scaurians are small but wide humanoid. They are merchantical race. They focus make better trades with other and gain more credits.
 * Max radiation: 5
 * Troop power: 12
+* Leader lifespan: 90
 * Production: 100%
 * Mining: 50%
 * Research: 100%
@@ -150,9 +158,10 @@ Scaurians are small but wide humanoid. They are merchantical race. They focus ma
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/homarian_race.png)
 
-Homarians are very strong creatures. They have humanoid from but they have very thick and hard exoskeleton. Due their strength they are good in physical tasks.
+Homarians are very strong creatures. They have humanoid form but they have very thick and hard exoskeleton. Due their strength they are good in physical tasks.
 * Max radiation: 3
 * Troop power: 11
+* Leader lifespan: 70
 * Production: 150%
 * Mining: 150%
 * Research: 50%
@@ -171,6 +180,7 @@ Homarians are very strong creatures. They have humanoid from but they have very 
 Chiraloids are creatures with four arms and two legs. They have hard exoskeleton. They also have special gland which uses radioactivity to create nutrient. This is called radiosynthesis.
 * Max radiation: 10
 * Troop power: 9
+* Leader lifespan: 100
 * Production: 50%
 * Mining: 100%
 * Research: 50%
