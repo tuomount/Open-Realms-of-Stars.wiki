@@ -17,8 +17,10 @@ graphics under CC-BY-SA.
 
  * [SpaceRaces](SpaceRaces)
  * [Governments](Governments)
+ * [Leaders](Leaders)
  * [Planets](Planets)
  * [Combat](Combat)
  * [Research](Research)
  * [Random events](Random-Events)
+
 
