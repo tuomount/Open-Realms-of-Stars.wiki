@@ -43,6 +43,18 @@ Corruption scandal in government. Half of the realm's credits are gone.
 
 One of the planet's building explodes and kills one population.
 
+## Ruler stress
+
+Ruler of the realm gets stressed and gains one mental perk.
+
+## Accident
+
+Ruler encounters an accident and dies.
+
+## Terrorist attack
+
+Terrorist attack happens on one of the planets. Population is killed and building can be destroyed. Same cases even governor might get killed.
+
 # Good Random Events
 
 ## Mysterious signal
@@ -72,3 +84,11 @@ Deserted alien ship found floating from the space. Ship was fully functioning an
 ## Missed meteoroid
 
 Meteoroid missed planet, but team of scientist were able to get some metal from it.
+
+## Leader level
+
+Leader gets extra level.
+
+## Cultural hit
+
+Cultural hit is created at planet. This event will boost planet's cultural value.
