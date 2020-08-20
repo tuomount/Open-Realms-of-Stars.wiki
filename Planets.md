@@ -36,7 +36,5 @@ research and culture. Credits can be used to rush production, pay GBNC to fake m
 pay maintenance cost or use in diplomacy. Production is something that is needed to make things. Metals are mined from the planet via mines and it can run out from the planet. Metal is required to make ships and planetary improvements. So building something on planet requires both production and metal. Food is something that most races require to survive. Sur plus food means that planet population grows. Research points are used to research new technology. Culture points are used to acquire sectors nearby the planet. More culture points planet has more sectors it will gain.
 
 Planets also have attributes like Radiation, size and amount of metals in ground.
-Most races have maximum limit amount of radiation they can sustain. Radiation
-can be overcome building. Radiation level(1-10) can somewhat dropped
-with planetary improvements. Planet size defines how many planetary improvements
+Most races have maximum limit amount of radiation they can sustain. Radiation level on planet can be lowered with certain buildings. Radiation level is between 1 and 10. Planet size defines how many planetary improvements
 can be fit to planet. Planet size is also the maximum number of population on planet. It can vary from 7 to 16. 
