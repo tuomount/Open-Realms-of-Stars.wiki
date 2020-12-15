@@ -73,6 +73,7 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader capacity: 8
 * Leader cost: 8
 * Reign length: life time
+* Possibility to internal power struggle
 * Generic happiness: -1
 * War resistance: 1
 * Research bonus: 1
@@ -82,21 +83,23 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader capacity: 6
 * Leader cost: 5
 * Reign length: life time
-* No effects on happines nor war fatigue
+* Possibility to internal power struggle
+* No effects on happiness nor war fatigue
 
 ### Hive-mind
 * Base fleet capacity: 3
 * Leader capacity: 6
 * Leader cost: 5
 * Reign length: life time
-* No effects on happines nor war fatigue
+* Possibility to internal power struggle
+* No effects on happiness nor war fatigue
 
 ### AI
 * Base fleet capacity: 3
 * Leader capacity: 6
 * Leader cost: 5
 * Reign length: 100 turns
-* No effects on happines nor war fatigue
+* No effects on happiness nor war fatigue
 
 ### Empire
 * Base fleet capacity: 4
@@ -104,6 +107,7 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader cost: 10
 * Reign length: life time
 * Rulers have heirs
+* Possibility to internal power struggle
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
@@ -115,6 +119,7 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader cost: 10
 * Reign length: life time
 * Rulers have heirs
+* Possibility to internal power struggle
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
@@ -125,6 +130,7 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader capacity: 8
 * Leader cost: 8
 * Reign length: life time
+* Possibility to internal power struggle
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
@@ -136,6 +142,7 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader cost: 10
 * Reign length: life time
 * Rulers have heirs
+* Possibility to internal power struggle
 * Generic happiness: -1
 * War resistance: 1
 * Food bonus: 1
@@ -147,6 +154,7 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader capacity: 10
 * Leader cost: 10
 * Reign length: life time
+* Possibility to internal power struggle
 * Generic happiness: -1
 * War resistance: 1
 * Production bonus: 1
@@ -159,10 +167,10 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader cost: 10
 * Reign length: life time
 * Rulers have heirs
+* Possibility to internal power struggle
 * Generic happiness: -1
 * War resistance: 1
 * Food bonus: 1
 * War happiness
 * Population rush
-
 
