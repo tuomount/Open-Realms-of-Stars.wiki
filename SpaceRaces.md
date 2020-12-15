@@ -6,7 +6,8 @@
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/human_race.png)
 
-Humans are great diplomats but they are about average in everything else.
+Humans are great diplomats but
+they are about average in everything else.
 * Max radiation: 4
 * Troop power: 10
 * Leader lifespan: 80
@@ -25,7 +26,8 @@ Humans are great diplomats but they are about average in everything else.
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mechion_race.png)
 
-Mechanical beings whom do not eat food. Each population must be built.
+Mechanical beings whom do not eat food.
+Each population must be built.
 * Max radiation: 8
 * Troop power: 12
 * Leader lifespan: 2000
@@ -39,7 +41,7 @@ Mechanical beings whom do not eat food. Each population must be built.
 * Diplomacy bonus: -2
 * War resistance: 50
 * Rush: Population
-* Special: Population needs to be built
+* Special: Population needs to be built and no heirs
 ### Sporks
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/spork_race.png)
@@ -63,7 +65,8 @@ Aggressive and warmongering species.
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/greyan_race.png)
 
-Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers.
+Humanoid creatures with grey skin and big eyes.
+Greyan are excellent researchers.
 * Max radiation: 6
 * Troop power: 8
 * Leader lifespan: 110
@@ -82,7 +85,9 @@ Humanoid creatures with grey skin and big eyes. Greyan are excellent researchers
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/centaur_race.png)
 
-Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their enormous size their space ships are more rigid. 
+Quadrupedal humanoid creatures which are big,
+about 5 meters tall. Due their enormous size their space
+ships are more rigid. 
 * Max radiation: 3
 * Troop power: 14
 * Leader lifespan: 120
@@ -101,7 +106,10 @@ Quadrupedal humanoid creatures which are big, about 5 meters tall. Due their eno
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mothoid_race.png)
 
-Mothoids are sentient insects with capability to hivemind. They are fast breeding race. Their song is hypnotic so cultural bonus is granted. Mothoids exo-skeleton is weak and therefore get negative bonus on mining and troop power.
+Mothoids are sentient insects with capability to hivemind.
+They are fast breeding race. Their song is hypnotic so
+cultural bonus is granted. Mothoids exo-skeleton is weak
+and therefore get negative bonus on mining and troop power.
 * Max radiation: 6
 * Troop power: 9
 * Leader lifespan: 70
@@ -120,7 +128,9 @@ Mothoids are sentient insects with capability to hivemind. They are fast breedin
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/teuthidae_race.png)
 
-Teuthidaes are octopus like creatures. They are scientific and military focused race. Their ships have built-in cloaking devices.
+Teuthidaes are octopus like creatures. They are scientific
+and military focused race. Their ships have built-in
+cloaking devices.
 * Max radiation: 4
 * Troop power: 10
 * Leader lifespan: 80
@@ -139,7 +149,9 @@ Teuthidaes are octopus like creatures. They are scientific and military focused 
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/scaurian_race.png)
 
-Scaurians are small but wide humanoid. They are merchantical race. They focus make better trades with other and gain more credits.
+Scaurians are small but wide humanoid. They are merchantical
+race. They focus make better trades with other and gain more
+credits.
 * Max radiation: 5
 * Troop power: 12
 * Leader lifespan: 90
@@ -158,7 +170,9 @@ Scaurians are small but wide humanoid. They are merchantical race. They focus ma
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/homarian_race.png)
 
-Homarians are very strong creatures. They have humanoid form but they have very thick and hard exoskeleton. Due their strength they are good in physical tasks.
+Homarians are very strong creatures. They have humanoid
+form but they have very thick and hard exoskeleton.
+Due their strength they are good in physical tasks.
 * Max radiation: 3
 * Troop power: 11
 * Leader lifespan: 70
@@ -177,7 +191,10 @@ Homarians are very strong creatures. They have humanoid form but they have very 
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/chiraloid_race.png)
 
-Chiraloids are creatures with four arms and two legs. They have hard exoskeleton. They also have special gland which uses radioactivity to create nutrient. This is called radiosynthesis.
+Chiraloids are creatures with four arms and two legs.
+They have hard exoskeleton. They also have special gland
+which uses radioactivity to create nutrient. This is called
+radiosynthesis.
 * Max radiation: 10
 * Troop power: 9
 * Leader lifespan: 100
@@ -191,7 +208,7 @@ Chiraloids are creatures with four arms and two legs. They have hard exoskeleton
 * Diplomacy bonus: -4
 * War resistance: 50
 * Rush: None
-* Special: Radiosynthesis (+1 food per radiotion per population)
+* Special: Radiosynthesis (+1 food per radiation per population)
 
 ### Orbital race (No name yet)
 
