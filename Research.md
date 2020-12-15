@@ -10,7 +10,7 @@ Here are the following technologies to research:
 
 Each of them has 10 levels. Each level can have multiple sub level. At least
 half(Rounded down) of each level must be studied before moving to next level. Sublevels
-can be research only from current level.
+can be research only from current level. There can be also rare technology which are acquired via special means. Usually by exploring the space anomalies. Once rare tech is founded it is possible to gain next level also by doing regular research.
 
 ## Combat technology
 
@@ -295,6 +295,72 @@ Hit: 50%, damages only shields
 Cost: 5 Metal: 12
 Damage: 10 Range: 5
 Hit: 50%, 50% penetrates shields
+## Combat rare technology
+
+
+### Combat - 2
+
+1. Plasma cannon Mk1
+Cost: 6 Metal: 4
+Energy: 1
+Damage: 2 Range: 2
+Hit: 75%, cannot be fully deflected
+
+### Combat - 3
+
+1. Tractor beam
+Cost: 8 Metal: 4
+Energy: 1
+Pulls smaller ships to closer
+2. Ion cannon Mk1
+Cost: 5 Metal: 3
+Energy: 1
+Shield damage: 3 Damage: 1 Range: 2
+Hit: 75%, Armor stops
+3. Plasma cannon Mk2
+Cost: 6 Metal: 4
+Energy: 2
+Damage: 3 Range: 2
+Hit: 75%, cannot be fully deflected
+
+### Combat - 5
+
+1. Ion cannon Mk2
+Cost: 5 Metal: 3
+Energy: 1
+Shield damage: 5 Damage: 1 Range: 2
+Hit: 75%, Armor stops
+2. Plasma cannon Mk3
+Cost: 6 Metal: 4
+Energy: 2
+Damage: 5 Range: 2
+Hit: 75%, cannot be fully deflected
+
+### Combat - 7
+
+1. Ion cannon Mk3
+Cost: 6 Metal: 4
+Energy: 2
+Shield damage: 7 Damage: 1 Range: 3
+Hit: 75%, Armor stops
+2. Plasma cannon Mk4
+Cost: 7 Metal: 5
+Energy: 3
+Damage: 7 Range: 2
+Hit: 75%, cannot be fully deflected
+
+### Combat - 9
+
+1. Ion cannon Mk4
+Cost: 6 Metal: 4
+Energy: 2
+Shield damage: 9 Damage: 1 Range: 3
+Hit: 75%, Armor stops
+2. Plasma cannon Mk5
+Cost: 8 Metal: 5
+Energy: 3
+Damage: 9 Range: 2
+Hit: 75%, cannot be fully deflected
 ## Defense technology
 
 
@@ -451,6 +517,59 @@ Armor value: 10
 Cost: 5 Metal: 1
 Energy: 1
 Jammer: -20%
+## Defense rare technology
+
+
+### Defense - 3
+
+1. Solar armor Mk1
+Cost: 6 Metal: 6
+Energy source: 1
+Armor value: 2
+2. Organic armor Mk1
+Cost: 6 Metal: 6
+Energy: 3
+Armor value: 2 Armor regeneration
+
+### Defense - 4
+
+1. Distortion shield Mk1
+Cost: 7 Metal: 2
+Energy: 3
+Shield value: 3 Jammer: -5%
+
+### Defense - 6
+
+1. Solar armor Mk2
+Cost: 7 Metal: 7
+Energy source: 2
+Armor value: 4
+2. Distortion shield Mk2
+Cost: 8 Metal: 3
+Energy: 3
+Shield value: 4 Jammer: -10%
+3. Organic armor Mk2
+Cost: 8 Metal: 8
+Energy: 2
+Armor value: 4 Armor regeneration
+
+### Defense - 8
+
+1. Distortion shield Mk3
+Cost: 9 Metal: 4
+Energy: 4
+Shield value: 5 Jammer: -15%
+2. Organic armor Mk3
+Cost: 10 Metal: 10
+Energy: 1
+Armor value: 6 Armor regeneration
+
+### Defense - 9
+
+1. Solar armor Mk3
+Cost: 8 Metal: 9
+Energy source: 3
+Armor value: 6
 ## Hull technology
 
 
@@ -459,12 +578,12 @@ Jammer: -20%
 1. Scout Mk1
 Cost: 5 Metal: 5
 Slots:4 Hull:4
-Size:SmallFleet capacity: 0.1
+Size:Small Fleet capacity: 0.1
 Normal, All weapons allowed. No cargo.
 2. Destroyer Mk1
 Cost: 6 Metal: 8
 Slots:6 Hull:6
-Size:MediumFleet capacity: 0.2
+Size:Medium Fleet capacity: 0.2
 Normal, All weapons allowed. No cargo.
 3. Colonization module
 Cost: 2 Metal: 4
@@ -472,7 +591,7 @@ Energy: 1
 3. Colony
 Cost: 4 Metal: 6
 Slots:4 Hull:4
-Size:MediumFleet capacity: 0.0
+Size:Medium Fleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 
@@ -481,19 +600,19 @@ ship
 1. Probe
 Cost: 2 Metal: 2
 Slots:4 Hull:4
-Size:SmallFleet capacity: 0.0
+Size:Small Fleet capacity: 0.0
 Probe, no weapons allowed. FTL speed
 faster.
 2. Small freighter
 Cost: 4 Metal: 6
 Slots:6 Hull:6
-Size:MediumFleet capacity: 0.0
+Size:Medium Fleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 3. Small starbase Mk1
 Cost: 6 Metal: 6
 Slots:4 Hull:4
-Size:SmallFleet capacity: 0.0
+Size:Small Fleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 
@@ -502,17 +621,17 @@ components
 1. Destroyer Mk2
 Cost: 6 Metal: 10
 Slots:6 Hull:12
-Size:MediumFleet capacity: 0.2
+Size:Medium Fleet capacity: 0.2
 Normal, All weapons allowed. No cargo.
 2. Corvette Mk1
 Cost: 5 Metal: 6
 Slots:5 Hull:5
-Size:SmallFleet capacity: 0.15
+Size:Small Fleet capacity: 0.15
 Normal, All weapons allowed. No cargo.
 3. Small starbase Mk2
 Cost: 6 Metal: 8
 Slots:4 Hull:8
-Size:SmallFleet capacity: 0.0
+Size:Small Fleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 
@@ -521,19 +640,19 @@ components
 1. Medium freighter
 Cost: 6 Metal: 12
 Slots:8 Hull:8
-Size:LargeFleet capacity: 0.0
+Size:Large Fleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 2. Medium starbase
 Cost: 8 Metal: 10
 Slots:6 Hull:12
-Size:MediumFleet capacity: 0.0
+Size:Medium Fleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 3. Scout Mk2
 Cost: 4 Metal: 8
 Slots:4 Hull:8
-Size:SmallFleet capacity: 0.1
+Size:Small Fleet capacity: 0.1
 Normal, All weapons allowed. No cargo.
 4. Fighter bay Mk1
 Cost: 2 Metal: 5
@@ -545,12 +664,12 @@ Bay size: 1
 1. Cruiser
 Cost: 8 Metal: 14
 Slots:8 Hull:16
-Size:LargeFleet capacity: 0.4
+Size:Large Fleet capacity: 0.4
 Normal, All weapons allowed. No cargo.
 2. Battleship Mk1
 Cost: 20 Metal: 20
 Slots:10 Hull:20
-Size:HugeFleet capacity: 0.6
+Size:Huge Fleet capacity: 0.6
 Normal, All weapons allowed. No cargo.
 3. Privateer Module
 Cost: 6 Metal: 4
@@ -558,7 +677,7 @@ Energy: 1
 3. Privateer Mk1
 Cost: 8 Metal: 8
 Slots:6 Hull:12
-Size:MediumFleet capacity: 0.15
+Size:Medium Fleet capacity: 0.15
 Privateer, Weapons, cargo and
 privateering.
 4. Fighter bay Mk2
@@ -571,24 +690,24 @@ Bay size: 2
 1. Large freighter
 Cost: 12 Metal: 20
 Slots:10 Hull:20
-Size:HugeFleet capacity: 0.0
+Size:Huge Fleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 2. Large starbase
 Cost: 15 Metal: 15
 Slots:8 Hull:24
-Size:LargeFleet capacity: 0.0
+Size:Large Fleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 3. Corvette Mk2
 Cost: 6 Metal: 8
 Slots:5 Hull:10
-Size:SmallFleet capacity: 0.15
+Size:Small Fleet capacity: 0.15
 Normal, All weapons allowed. No cargo.
 4. Artificial planet
 Cost: 200 Metal: 300
 Slots:10 Hull:40
-Size:HugeFleet capacity: 0.0
+Size:Huge Fleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 
@@ -597,7 +716,7 @@ components
 1. Battle cruiser Mk1
 Cost: 12 Metal: 12
 Slots:9 Hull:18
-Size:LargeFleet capacity: 0.5
+Size:Large Fleet capacity: 0.5
 Normal, All weapons allowed. No cargo.
 2. Privateer Module
 Cost: 6 Metal: 4
@@ -605,13 +724,13 @@ Energy: 1
 2. Privateer Mk2
 Cost: 12 Metal: 14
 Slots:8 Hull:16
-Size:LargeFleet capacity: 0.3
+Size:Large Fleet capacity: 0.3
 Privateer, Weapons, cargo and
 privateering.
 3. Scout Mk3
 Cost: 8 Metal: 10
 Slots:4 Hull:12
-Size:SmallFleet capacity: 0.1
+Size:Small Fleet capacity: 0.1
 Normal, All weapons allowed. No cargo.
 4. Fighter bay Mk3
 Cost: 2 Metal: 6
@@ -623,24 +742,24 @@ Bay size: 3
 1. Massive freighter
 Cost: 14 Metal: 25
 Slots:12 Hull:24
-Size:HugeFleet capacity: 0.0
+Size:Huge Fleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 2. Massive starbase
 Cost: 25 Metal: 25
 Slots:10 Hull:40
-Size:HugeFleet capacity: 0.0
+Size:Huge Fleet capacity: 0.0
 Starbase, No engine, Starbase
 components
 3. Destroyer Mk3
 Cost: 10 Metal: 10
 Slots:6 Hull:18
-Size:MediumFleet capacity: 0.2
+Size:Medium Fleet capacity: 0.2
 Normal, All weapons allowed. No cargo.
 4. Corvette Mk3
 Cost: 9 Metal: 10
 Slots:5 Hull:15
-Size:SmallFleet capacity: 0.15
+Size:Small Fleet capacity: 0.15
 Normal, All weapons allowed. No cargo.
 
 ### Hulls - 9
@@ -648,7 +767,7 @@ Normal, All weapons allowed. No cargo.
 1. Battleship Mk2
 Cost: 20 Metal: 25
 Slots:10 Hull:30
-Size:HugeFleet capacity: 0.6
+Size:Huge Fleet capacity: 0.6
 Normal, All weapons allowed. No cargo.
 2. Privateer Module
 Cost: 6 Metal: 4
@@ -656,18 +775,18 @@ Energy: 1
 2. Privateer Mk3
 Cost: 15 Metal: 18
 Slots:8 Hull:24
-Size:LargeFleet capacity: 0.5
+Size:Large Fleet capacity: 0.5
 Privateer, Weapons, cargo and
 privateering.
 3. Battle cruiser Mk2
 Cost: 18 Metal: 18
 Slots:9 Hull:27
-Size:LargeFleet capacity: 0.8
+Size:Large Fleet capacity: 0.8
 Normal, All weapons allowed. No cargo.
 4. Scout Mk4
 Cost: 9 Metal: 10
 Slots:4 Hull:16
-Size:SmallFleet capacity: 0.1
+Size:Small Fleet capacity: 0.1
 Normal, All weapons allowed. No cargo.
 5. Fighter bay Mk4
 Cost: 3 Metal: 7
@@ -679,17 +798,17 @@ Bay size: 4
 1. Capital ship
 Cost: 30 Metal: 30
 Slots:10 Hull:40
-Size:HugeFleet capacity: 1.0
+Size:Huge Fleet capacity: 1.0
 Normal, All weapons allowed. No cargo.
 2. Destroyer Mk4
 Cost: 12 Metal: 12
 Slots:6 Hull:24
-Size:MediumFleet capacity: 0.3
+Size:Medium Fleet capacity: 0.3
 Normal, All weapons allowed. No cargo.
 3. Corvette Mk4
 Cost: 10 Metal: 10
 Slots:5 Hull:20
-Size:SmallFleet capacity: 0.5
+Size:Small Fleet capacity: 0.5
 Normal, All weapons allowed. No cargo.
 ## Planetary Improvement technology
 
@@ -888,6 +1007,12 @@ Replicated goods can sold with good
 profit.
 Cost: Prod.:40 Metal:40
 Prod.: +2 Cred.: +2
+## Planetary Improvement rare technology
+
+
+### Improvements - 4
+
+1.  Allows deadly virus espionage mission.
 ## Propulsion technology
 
 
@@ -1231,5 +1356,4 @@ Scan range: 7 Cloaking det.: 140%
 Cost: 6 Metal: 1
 Energy: 2
 Espionage: +6
-
 
