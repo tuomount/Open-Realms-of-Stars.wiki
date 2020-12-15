@@ -15,13 +15,16 @@ ECM missile damages only shields.
 Following table shows how effective different attacks are against
 defense methods.
 
-|Attack Type    | Shield protect | Armor protect | Hull damage | Need energy | Accuracy |Range |
-|---------------|----------------|---------------|-------------|-------------|----------|------|
-| Beam weapon   |         100%   |          50%  |        yes  |  Yes        | 100%     |Short | 
-| Photon torpedo|         100%   |          50%  |        yes  |  Yes        |  75%     |Medium|
-| Mass drive    |          50%   |          100% |        yes  |  Yes        |  75%     |Medium|
-| HE missile    |          50%   |          100% |        yes  |  No         |  50%     |Long  |
-| ECM missile   |           0%   | no effect     |        no   |  No         |  50%     |Very long|
+|Attack Type    | Shield protect | Armor protect | Hull damage | Need energy | Accuracy |Range |Other |
+|---------------|----------------|---------------|-------------|-------------|----------|------|------|
+| Beam weapon   |         100%   |          50%  |        yes  |  Yes        | 100%     |Short |      |
+| Photon torpedo|         100%   |          50%  |        yes  |  Yes        |  75%     |Medium|      |
+| Mass drive    |          50%   |          100% |        yes  |  Yes        |  75%     |Medium|      |
+| HE missile    |          50%   |          100% |        yes  |  No         |  50%     |Long  |      |
+| ECM missile   |           0%   | no effect     |        no   |  No         |  50%     |Very long| Causes shield damage |
+| Plasma cannon |         100%   |          100% |        yes  |  Yes        |  75%     |Medium| Cannot be deflected |
+| Ion cannon    |         100%   | Deflects      |   1 damage  |  Yes        |  75%     |Medium| Causes shield damage |
+| Tractor beam  |    No effect   | no effect     |        no   |  Yes        | 100%     |Short | Pulls smaller ship to closer |
 
 Accuracy is also affected by target computers on attacker's ship. Also target ship's size
 matters how easy it is to hit it. Target ship could also have jammers which make hitting more
