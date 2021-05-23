@@ -726,7 +726,6 @@ Cost: 20 Metal: 10
 Energy: 2
 Fleet capacity bonus: 1
 
-
 Star base component gives bonus when
 star base is being deployed.
 
@@ -847,7 +846,6 @@ Makes ship to harder to hit.
 Cost: 30 Metal: 15
 Energy: 2
 Fleet capacity bonus: 2
-
 
 Star base component gives bonus when
 star base is being deployed.
@@ -1397,7 +1395,6 @@ Cost: 18 Metal: 4
 Energy: 2
 Culture bonus: 1
 
-
 Star base component gives bonus when
 star base is being deployed.
 
@@ -1426,7 +1423,6 @@ Cost: 12 Metal: 6
 Energy: 2
 Credit bonus: 1
 
-
 Star base component gives bonus when
 star base is being deployed.
 
@@ -1454,7 +1450,6 @@ Recycle: +50%
 Cost: 12 Metal: 4
 Energy: 2
 Research bonus: 1
-
 
 Star base component gives bonus when
 star base is being deployed.
@@ -1515,7 +1510,6 @@ Cost: 30 Metal: 22
 Energy: 2
 Culture bonus: 2
 
-
 Star base component gives bonus when
 star base is being deployed.
 
@@ -1545,7 +1539,6 @@ Cost: 24 Metal: 8
 Energy: 2
 Research bonus: 2
 
-
 Star base component gives bonus when
 star base is being deployed.
 
@@ -1567,7 +1560,6 @@ Happiness: +1
 Cost: 24 Metal: 12
 Energy: 2
 Credit bonus: 2
-
 
 Star base component gives bonus when
 star base is being deployed.
