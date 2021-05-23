@@ -15,7 +15,7 @@ they are about average in everything else.
 * Mining: 100%
 * Research: 100%
 * Food production: 100%
-* Growth: 100%
+* Growth: 10 turns
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: 2
@@ -35,7 +35,7 @@ Each population must be built.
 * Mining: 150%
 * Research: 50%
 * Food production: 0%
-* Growth: 0%
+* Growth: never
 * Food require: 0%
 * Culture: 50%
 * Diplomacy bonus: -2
@@ -54,7 +54,7 @@ Aggressive and warmongering species.
 * Mining: 100%
 * Research: 100%
 * Food production: 100%
-* Growth: 100%
+* Growth: 10 turns
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: -3
@@ -74,7 +74,7 @@ Greyan are excellent researchers.
 * Mining: 100%
 * Research: 150%
 * Food production: 100%
-* Growth: 50%
+* Growth: 20 turns
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: 0
@@ -95,8 +95,9 @@ ships are more rigid.
 * Mining: 100%
 * Research: 100%
 * Food production: 100%
-* Growth: 50%
+* Growth: 20 turns
 * Food require: 100%
+* Population limit: +2
 * Culture: 100%
 * Diplomacy bonus: -1
 * War resistance: 70
@@ -117,7 +118,7 @@ and therefore get negative bonus on mining and troop power.
 * Mining: 50%
 * Research: 100%
 * Food production: 100%
-* Growth: 150%
+* Growth: 6 turns
 * Food require: 100%
 * Culture: 150%
 * Diplomacy bonus: 0
@@ -138,7 +139,7 @@ cloaking devices.
 * Mining: 100%
 * Research: 150%
 * Food production: 100%
-* Growth: 100%
+* Growth: 10 turns
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: -2
@@ -153,13 +154,13 @@ Scaurians are small but wide humanoid. They are merchantical
 race. They focus make better trades with other and gain more
 credits.
 * Max radiation: 5
-* Troop power: 12
+* Troop power: 10
 * Leader lifespan: 90
 * Production: 100%
 * Mining: 50%
 * Research: 100%
 * Food production: 100%
-* Growth: 50%
+* Growth: 20 turns
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: 1
@@ -180,7 +181,7 @@ Due their strength they are good in physical tasks.
 * Mining: 150%
 * Research: 50%
 * Food production: 200%
-* Growth: 100%
+* Growth: 10 turns
 * Food require: 100%
 * Culture: 50%
 * Diplomacy bonus: 1
@@ -202,16 +203,50 @@ radiosynthesis.
 * Mining: 100%
 * Research: 50%
 * Food production: 100%
-* Growth: 50%
+* Growth: 20 turns
 * Food require: 100%
 * Culture: 100%
 * Diplomacy bonus: -4
 * War resistance: 50
 * Rush: None
 * Special: Radiosynthesis (+1 food per radiation per population)
+### Reborgians
 
-### Orbital race (No name yet)
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/reborgian_race.png)
 
-Race than can only live on planet with radiation 1, but
-it can built space stations next to planets it has colonized,
-even the ones which have bigger radiation than 1.
+Reborgians are organism combined with bionic and robotic parts. So they are cyborgs. They can synthesize any living space race to their own race, so they are fearful conquerors. They need only very little food surviving, but their reproduction is very slow.
+* Max radiation: 5
+* Troop power: 13
+* Leader lifespan: 150
+* Production: 100%
+* Mining: 100%
+* Research: 100%
+* Food production: 100%
+* Growth: always 20 turns
+* Food require: 50%
+* Culture: 50%
+* Diplomacy bonus: -8
+* War resistance: 60
+* Rush: Population
+* Special: Gain dead enemies as own population. Steal technology by conquering planets. No heirs available.
+### Lithorians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/lithorian_race.png)
+
+Lithorians are creatures that eat metal instead of food. They have slow grow rate and they have -2 population limit. They have excellent ability to mine metal.
+* Max radiation: 7
+* Troop power: 12
+* Leader lifespan: 110
+* Production: 100%
+* Mining: 200%
+* Research: 100%
+* Food production: 0%
+* Growth: 20 turns limited
+* Food require: 0%
+* Population limit: -2
+* Culture: 100%
+* Diplomacy bonus: -2
+* War resistance: 70
+* Rush: None
+* Special: Population eats metal instead of food.
+
