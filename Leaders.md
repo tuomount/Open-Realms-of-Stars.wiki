@@ -24,7 +24,7 @@ Perks make each leader unique. There can be good and bad perks. Each level up le
  5. Industrial - +1 Production production when leader is governor
  6. Scientist - +1 Research production when leader is governor or ruler
  7. Artistic - +1 Culture production when leader is governor
- 8. Merchant - +1 Credit prodcution when leader is governor or ruler
+ 8. Merchant - +1 Credit production when leader is governor or ruler
  9. Discipline - +25% troop power when leader is governor or fleet commander
 10. Good leader - +1 Happiness when leader is governor or ruler
 11. Explorer - +1 Speed when leader is fleet commander
@@ -34,12 +34,12 @@ Perks make each leader unique. There can be good and bad perks. Each level up le
 15. Counter agent - +5 Cloaking detection
 16. Combat master - +5 accuracy
 17. Spy master - +1 Espionage value when leader is fleet commander
-18. Secret agent - +5 Cloacking value when leader is fleet commander
+18. Secret agent - +5 Cloaking value when leader is fleet commander
 19. Trader - +1 extra credit from trading when leader is fleet commander
 20. Stupid - -1 Research when leader is governor or ruler
 21. Micro manager - -1 Production production when leader is governor
 22. Corrupted - -1 Credit when leader is on duty
-23. Addicted - Leader dies signifigantly younger than others.
+23. Addicted - Leader dies significantly younger than others.
 24. Pacifist - -1 Fleet capacity when leader is ruler and cannot be assigned as Fleet commander for military ships
 25. Weak leader - -1 war resistance when leader is ruler
 26. Slow learner - Experience requirement is doubled for next level
@@ -47,13 +47,14 @@ Perks make each leader unique. There can be good and bad perks. Each level up le
 28. Academic - Experience requirement is halved for next level
 29. Power hungry - Leader tries to get as ruler by any means.
 30. Wealthy - Leader has massive amount of riches. This helps leader to get away from tough situations.
-31. Chatterbox - Ruler accidentaly tells about espionage information on own realm's fleets.
+31. Chatterbox - Ruler accidentally tells about espionage information on own realm's fleets.
 32. Healthy - Leader lives significantly longer than others.
-33. Aggressive - Leader is aggressive. +1 Initiave when commander, -1 Diplomacy
-34. Peaceful - Leader is peaceful. -1 Initiave when commander, +1 Diplomacy when leader.
+33. Aggressive - Leader is aggressive. +1 Initiative when commander, -1 Diplomacy
+34. Peaceful - Leader is peaceful. -1 Initiative when commander, +1 Diplomacy when leader.
 35. Logical - Leader is logical. No side effects.
 36. Mad - Leader is mad. -2 Diplomacy bonus when leader is ruler.
 37. Diplomatic - +1 Diplomacy bonus when leader is ruler.
 38. Skillful - +1 Diplomacy bonus, +5 accuracy, +1 credit when governor
 39. Incompetent - -1 Diplomacy bonus, -5 accuracy, -1 credit when governor
+40. Convict - Leader has been in jail
 
