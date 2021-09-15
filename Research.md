@@ -757,6 +757,7 @@ Shield generator: 1
 Regenerates shields once per turn.
 
 
+4.  Improves planet suitability.
 
 ### Defense - 5
 
@@ -815,6 +816,7 @@ leaders start at level 2.
 Cost: Prod.:30 Metal:20 Mainte.: 0.25
 Happiness: +1 Fleet capacity: +2 Battle: +25%
 
+4.  Improves planet suitability.
 
 ### Defense - 7
 
@@ -904,7 +906,7 @@ Regenerates shields once per turn.
 
 4. Orbital shield - one per planet
 Orbital shield that blocks bombs.
-Cost: Prod.:150 Metal:50
+Cost: Prod.:100 Metal:180
 Happiness: +1
 
 
@@ -1082,8 +1084,13 @@ ship
 Cost: 6 Metal: 6
 Slots:6 Hull:6
 Size:Small Fleet capacity: 0.0
-Starbase, No engine, Starbase
-components
+Starbase, Starbase components
+
+4. Small orbital
+Cost: 4 Metal: 4
+Slots:4 Hull:4
+Size:Small Fleet capacity: 0.0
+Orbital, No engine, starbase components
 
 
 ### Hulls - 3
@@ -1104,9 +1111,9 @@ Normal, All weapons allowed. No cargo.
 Cost: 6 Metal: 8
 Slots:6 Hull:12
 Size:Small Fleet capacity: 0.0
-Starbase, No engine, Starbase
-components
+Starbase, Starbase components
 
+4.  Improves planet suitability.
 
 ### Hulls - 4
 
@@ -1121,8 +1128,7 @@ ship
 Cost: 8 Metal: 10
 Slots:8 Hull:16
 Size:Medium Fleet capacity: 0.0
-Starbase, No engine, Starbase
-components
+Starbase, Starbase components
 
 3. Scout Mk2
 Cost: 4 Metal: 8
@@ -1140,6 +1146,12 @@ ships into ship. This allows smaller ship to
 have better combat speed from nuclear drives
 and carrier ship can have faster FTL drive.
 
+
+5. Medium orbital
+Cost: 4 Metal: 6
+Slots:6 Hull:12
+Size:Medium Fleet capacity: 0.0
+Orbital, No engine, starbase components
 
 
 ### Hulls - 5
@@ -1196,8 +1208,7 @@ ship
 Cost: 15 Metal: 15
 Slots:10 Hull:30
 Size:Large Fleet capacity: 0.0
-Starbase, No engine, Starbase
-components
+Starbase, Starbase components
 
 3. Corvette Mk2
 Cost: 6 Metal: 8
@@ -1209,8 +1220,7 @@ Normal, All weapons allowed. No cargo.
 Cost: 200 Metal: 300
 Slots:10 Hull:40
 Size:Huge Fleet capacity: 0.0
-Starbase, No engine, Starbase
-components
+Starbase, Starbase components
 
 
 ### Hulls - 7
@@ -1267,8 +1277,7 @@ ship
 Cost: 25 Metal: 25
 Slots:12 Hull:48
 Size:Huge Fleet capacity: 0.0
-Starbase, No engine, Starbase
-components
+Starbase, Starbase components
 
 3. Destroyer Mk3
 Cost: 10 Metal: 10
@@ -1455,6 +1464,7 @@ Star base component gives bonus when
 star base is being deployed.
 
 
+5.  Improves planet suitability.
 
 ### Improvements - 5
 
@@ -1543,6 +1553,7 @@ Star base component gives bonus when
 star base is being deployed.
 
 
+5.  Improves planet suitability.
 
 ### Improvements - 8
 
@@ -1737,6 +1748,7 @@ Cost: 9 Metal: 6
 Energy source: 10
 
 
+4.  Improves planet suitability.
 
 ### Propulsion - 6
 
@@ -1786,7 +1798,7 @@ Speed: 3 FTL: 4 Combat Speed: 2
 
 4. Material replicator - one per planet
 Massive material replicator
-Cost: Prod.:150 Metal:100
+Cost: Prod.:200 Metal:40
 Material: +2
 
 
