@@ -48,5 +48,5 @@ less hull points than big ones. Smaller ships also can fit fewer components.
 ![](https://tuomount.kapsi.fi/Open-Realm-of-Stars/Screenshot-1474809549466-4350.png)
 
 Occupied planets can be invade either by bombing it from orbit or dropping attack troops. Bombing destroys
-planetary improvements or even increases radiation if nukes are used. Ground invasion is attack type where troops fight against population. There planetary improvements are not destroyed but new population after occupy might be smaller. Of course more typical way of conquering the planet is first bomb it and at the very end just use ground invasion.
+planetary improvements or even increases radiation if nukes are used. Ground invasion is attack type where troops fight against population. There planetary improvements are not destroyed but new population after occupy might be smaller. Of course more typical way of conquering the planet is first bomb it and at the very end just use ground invasion. There is also limit how much attack action ship can do per conquer. This depends on ships tactical speed. Each unit of tactical speed allows 4 actions during conquer. Regular ship weapons can be used also during attack. These have very small chance to destroy buildings(HE Missile are more likely than other weapons) but these can cause suppression against defending forces.
 
