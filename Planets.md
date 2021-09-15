@@ -37,4 +37,6 @@ pay maintenance cost or use in diplomacy. Production is something that is needed
 
 Planets also have attributes like Radiation, size and amount of metals in ground.
 Most races have maximum limit amount of radiation they can sustain. Radiation level on planet can be lowered with certain buildings. Radiation level is between 1 and 10. Planet size defines how many planetary improvements
-can be fit to planet. Planet size is also the maximum number of population on planet. It can vary from 7 to 16. 
+can be fit to planet. It can vary from 7 to 16. Planet size is also the maximum number of population on planet if planet suitable is 100. Planet suitable depends on space race colonizing the planet. It can vary between 25%-150%. For each planet type there is technology which will increase planet suitability by 25%. 
+
+Planets can also build one single orbital construction which does not take place planet size. Orbitals can contain same modules as star bases. Orbitals are also taking part when planet is being attacked by enemy fleet.
