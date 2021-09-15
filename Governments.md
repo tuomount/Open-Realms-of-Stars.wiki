@@ -234,10 +234,10 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Research bonus: 2
 * Credit rush
 
-### Pirates (Only available for Space Pirates)
+### Pirates (Only available for space pirates)
 * Base fleet capacity: 3
 * Leader capacity: 6
 * Leader cost: 5
 * Reign length: 100 turns
-* No effects on happiness nor war fatigue
+* No effects on happines nor war fatigue
 
