@@ -21,6 +21,7 @@ they are about average in everything else.
 * Diplomacy bonus: 2
 * War resistance: 60
 * Rush: Credit
+* Start planet value: 100
 * Special: None
 ### Mechions
 
@@ -41,6 +42,7 @@ Each population must be built.
 * Diplomacy bonus: -2
 * War resistance: 50
 * Rush: Population
+* Start planet value: 100
 * Special: Population needs to be built and no heirs
 ### Sporks
 
@@ -60,6 +62,7 @@ Aggressive and warmongering species.
 * Diplomacy bonus: -3
 * War resistance: 50
 * Rush: Credit and population
+* Start planet value: 100
 * Special: Extra scout ship and higher combat tech at start
 ### Greyans
 
@@ -80,6 +83,7 @@ Greyan are excellent researchers.
 * Diplomacy bonus: 0
 * War resistance: 40
 * Rush: Credit
+* Start planet value: 125
 * Special: Electronics and propulsion techs are higher at start
 ### Centaurs
 
@@ -102,6 +106,7 @@ ships are more rigid.
 * Diplomacy bonus: -1
 * War resistance: 70
 * Rush: Credit
+* Start planet value: 125
 * Special: Stronger ships
 ### Mothoids
 
@@ -124,6 +129,7 @@ and therefore get negative bonus on mining and troop power.
 * Diplomacy bonus: 0
 * War resistance: 30
 * Rush: Population
+* Start planet value: 100
 * Special: No defense tech but one Planetary improvement tech at start
 ### Teuthidaes
 
@@ -145,6 +151,7 @@ cloaking devices.
 * Diplomacy bonus: -2
 * War resistance: 60
 * Rush: Credit
+* Start planet value: 125
 * Special: Each ship has built-in cloaking device
 ### Scaurians
 
@@ -166,6 +173,7 @@ credits.
 * Diplomacy bonus: 1
 * War resistance: 40
 * Rush: Credit
+* Start planet value: 100
 * Special: Trade fleet gain 50% more credits and better trade buildings.
 ### Homarians
 
@@ -187,6 +195,7 @@ Due their strength they are good in physical tasks.
 * Diplomacy bonus: 1
 * War resistance: 50
 * Rush: Population
+* Start planet value: 125
 * Special: Starts with 5 population
 ### Chiraloids
 
@@ -209,6 +218,7 @@ radiosynthesis.
 * Diplomacy bonus: -4
 * War resistance: 50
 * Rush: None
+* Start planet value: 100
 * Special: Radiosynthesis (+1 food per radiation per population)
 ### Reborgians
 
@@ -228,6 +238,7 @@ Reborgians are organism combined with bionic and robotic parts. So they are cybo
 * Diplomacy bonus: -8
 * War resistance: 60
 * Rush: Population
+* Start planet value: 100
 * Special: Gain dead enemies as own population. Steal technology by conquering planets. No heirs available.
 ### Lithorians
 
@@ -248,5 +259,5 @@ Lithorians are creatures that eat metal instead of food. They have slow grow rat
 * Diplomacy bonus: -2
 * War resistance: 70
 * Rush: None
+* Start planet value: 125
 * Special: Population eats metal instead of food.
-
