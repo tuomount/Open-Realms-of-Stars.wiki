@@ -11,6 +11,7 @@ they are about average in everything else.
 * Max radiation: 4
 * Troop power: 10
 * Leader lifespan: 80
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -32,6 +33,7 @@ Each population must be built.
 * Max radiation: 8
 * Troop power: 12
 * Leader lifespan: 2000
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 150%
 * Research: 50%
@@ -52,6 +54,7 @@ Aggressive and warmongering species.
 * Max radiation: 5
 * Troop power: 12
 * Leader lifespan: 75
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -73,6 +76,7 @@ Greyan are excellent researchers.
 * Max radiation: 6
 * Troop power: 8
 * Leader lifespan: 110
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 100%
 * Research: 150%
@@ -95,6 +99,7 @@ ships are more rigid.
 * Max radiation: 3
 * Troop power: 14
 * Leader lifespan: 120
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -119,6 +124,7 @@ and therefore get negative bonus on mining and troop power.
 * Max radiation: 6
 * Troop power: 9
 * Leader lifespan: 70
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 50%
 * Research: 100%
@@ -141,6 +147,7 @@ cloaking devices.
 * Max radiation: 4
 * Troop power: 10
 * Leader lifespan: 80
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 100%
 * Research: 150%
@@ -163,6 +170,7 @@ credits.
 * Max radiation: 5
 * Troop power: 10
 * Leader lifespan: 90
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 50%
 * Research: 100%
@@ -185,6 +193,7 @@ Due their strength they are good in physical tasks.
 * Max radiation: 3
 * Troop power: 11
 * Leader lifespan: 70
+* Minimum leader population: 5
 * Production: 150%
 * Mining: 150%
 * Research: 50%
@@ -208,6 +217,7 @@ radiosynthesis.
 * Max radiation: 10
 * Troop power: 9
 * Leader lifespan: 100
+* Minimum leader population: 5
 * Production: 50%
 * Mining: 100%
 * Research: 50%
@@ -228,6 +238,7 @@ Reborgians are organism combined with bionic and robotic parts. So they are cybo
 * Max radiation: 5
 * Troop power: 13
 * Leader lifespan: 150
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 100%
 * Research: 100%
@@ -248,6 +259,7 @@ Lithorians are creatures that eat metal instead of food. They have slow grow rat
 * Max radiation: 7
 * Troop power: 12
 * Leader lifespan: 110
+* Minimum leader population: 5
 * Production: 100%
 * Mining: 200%
 * Research: 100%
@@ -261,3 +273,45 @@ Lithorians are creatures that eat metal instead of food. They have slow grow rat
 * Rush: None
 * Start planet value: 125
 * Special: Population eats metal instead of food.
+### Alteirians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/alteirian_race.png)
+
+Alteirian are creatures that live in zero gravity. Because of this they need special suites to move planet surface. Most of their time they live on planet's orbit. Their orbitals are more improved than other space race.
+* Max radiation: 7
+* Troop power: 6
+* Leader lifespan: 90
+* Minimum leader population: 4
+* Production: 50%
+* Mining: 50%
+* Research: 200%
+* Food production: 100%
+* Growth: 10 turns
+* Food require: 100%
+* Culture: 150%
+* Diplomacy bonus: -1
+* War resistance: 50
+* Rush: Credit
+* Start planet value: 100
+* Special: Lives only on orbitals. Orbitals are cheaper and colonized planets have space port.
+### Smaugirians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/smaugirian_race.png)
+
+Smaugirians are humanoids that are known for smuggling goods. Their cargo ships can contain single weapon or privateering modules.
+* Max radiation: 5
+* Troop power: 11
+* Leader lifespan: 80
+* Minimum leader population: 5
+* Production: 100%
+* Mining: 100%
+* Research: 100%
+* Food production: 100%
+* Growth: 10 turns
+* Food require: 100%
+* Culture: 100%
+* Diplomacy bonus: -2
+* War resistance: 70
+* Rush: Credit
+* Start planet value: 100
+* Special: Weapon allowed in cargo ships.
