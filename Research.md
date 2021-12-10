@@ -690,9 +690,15 @@ Armor protects ship's hull from impacts.
 
 
 3. Planetary defense turret Mk1
-Big and powerful defense turret
+Big and powerful defense turret.
 Cost: Prod.:20 Metal:20
 Happiness: +1 Damage: 3
+
+4. Orbital elevator Mk1 - one per planet
+Orbital elevator that increases
+production and give happiness.
+Cost: Prod.:20 Metal:20
+Prod.: +1 Happiness: +1
 
 
 ### Defense - 3
@@ -778,7 +784,7 @@ Armor protects ship's hull from impacts.
 
 
 3. Planetary defense turret Mk2
-Huge defense turret
+Huge defense turret.
 Cost: Prod.:50 Metal:50
 Happiness: +1 Damage: 6
 
@@ -789,6 +795,13 @@ Jammer: -10%
 
 Makes ship to harder to hit.
 
+
+5. Orbital elevator Mk2 - one per planet
+Orbital elevator that increases
+production and give happiness. Plus
+makes a bit credit for builder.
+Cost: Prod.:30 Metal:30
+Prod.: +1 Cred.: +1 Happiness: +1
 
 
 ### Defense - 6
@@ -873,9 +886,16 @@ Armor protects ship's hull from impacts.
 
 
 3. Planetary defense turret Mk3
-Biggest and meanest defense turret
+Biggest and meanest defense turret.
 Cost: Prod.:70 Metal:70
 Happiness: +1 Damage: 9
+
+4. Orbital elevator Mk3 - one per planet
+Orbital elevator that increases
+production and give happiness. Now with
+bigger elevator.
+Cost: Prod.:40 Metal:40
+Prod.: +2 Cred.: +1 Happiness: +1
 
 
 ### Defense - 9
@@ -1063,6 +1083,12 @@ Size:Medium Fleet capacity: 0.0
 Freighter, no weapons allowed. Cargo
 ship
 
+4. Minor orbital
+Cost: 3 Metal: 3
+Slots:3 Hull:3
+Size:Small Fleet capacity: 0.0
+Orbital, No engine, starbase components
+
 
 ### Hulls - 2
 
@@ -1194,6 +1220,12 @@ have better combat speed from nuclear drives
 and carrier ship can have faster FTL drive.
 
 
+5. Large orbital
+Cost: 8 Metal: 12
+Slots:10 Hull:30
+Size:Large Fleet capacity: 0.0
+Orbital, No engine, starbase components
+
 
 ### Hulls - 6
 
@@ -1221,6 +1253,12 @@ Cost: 200 Metal: 300
 Slots:10 Hull:40
 Size:Huge Fleet capacity: 0.0
 Starbase, Starbase components
+
+5. Massive orbital
+Cost: 16 Metal: 24
+Slots:12 Hull:48
+Size:Huge Fleet capacity: 0.0
+Orbital, No engine, starbase components
 
 
 ### Hulls - 7
@@ -1408,6 +1446,18 @@ Star base component gives bonus when
 star base is being deployed.
 
 
+5. Cyber lab - one per planet
+Cyber laboratory for research. Gives
+morale boost for population.
+Cost: Prod.:15 Metal:10
+Resea.: +1 Happiness: +1
+
+6. Advanced furnace - one per planet
+Advanced furnace produces metal and
+production.
+Cost: Prod.:20 Metal:20
+Mine: +1 Prod.: +1
+
 
 ### Improvements - 3
 
@@ -1417,7 +1467,8 @@ Cost: Prod.:24 Metal:8 Mainte.: 0.25
 Resea.: +2
 
 2. Market center - one per planet
-All sort of goods are sold.
+Market center has all sort of goods to
+sell.
 Cost: Prod.:12 Metal:6
 Cred.: +1
 
@@ -1445,7 +1496,9 @@ Cost: Prod.:24 Metal:12
 Cred.: +2
 
 2. Extreme sports center - one per planet
-Violent sports is a culture too.
+Violent sports is a culture too. Violet
+sports fans get very angry if they are
+going miss next match due invasion.
 Cost: Prod.:30 Metal:22 Mainte.: 0.5
 Cult.: +2 Happiness: +1 Battle: +15%
 
@@ -1490,9 +1543,23 @@ Happiness: +1
 
 5. Galactic sports center - one per planet
 Galactic Olympics stadium where  best
-atheletes compete each others.
+atheletes compete each others. Building
+Galactic Olympics stadium has possible
+diplomacy bonuses towards other realms.
 Cost: Prod.:40 Metal:30 Mainte.: 1.0
 Cult.: +3 Happiness: +2 Battle: +25%
+
+6. Collective research center - one per planet
+Collective research center for robotic
+minds.
+Cost: Prod.:25 Metal:10 Mainte.: 0.25
+Resea.: +2 Happiness: +1
+
+7. Massive blast furnace - one per planet
+Massive blast furnace produces metal
+and production.
+Cost: Prod.:20 Metal:30
+Mine: +2 Prod.: +1
 
 
 ### Improvements - 6
@@ -1503,7 +1570,8 @@ Cost: Prod.:36 Metal:16 Mainte.: 0.25
 Resea.: +3
 
 2. Stock market - one per planet
-Planetary stock market
+Planetary stock market, where stonks
+rising to the orbit.
 Cost: Prod.:36 Metal:24
 Cred.: +3
 
@@ -1534,7 +1602,8 @@ Cost: Prod.:20 Metal:20 Mainte.: 0.5
 Cult.: +1 Resea.: +3
 
 2. VR movie center - one per planet
-Galactic VR movie studio
+Galactic VR movie studio, where big
+galatic block buster are being made.
 Cost: Prod.:30 Metal:30
 Cult.: +2 Cred.: +2 Happiness: +1
 
@@ -1558,7 +1627,8 @@ star base is being deployed.
 ### Improvements - 8
 
 1. Galactic bank - one per planet
-Galactic bank is good business.
+Galactic bank is good business. Does
+stonks go all the way to out space?
 Cost: Prod.:40 Metal:20
 Cred.: +4
 
@@ -1600,6 +1670,17 @@ Production lines full of nanobots.
 Cost: Prod.:50 Metal:30 Mainte.: 0.33
 Prod.: +4
 
+4. Research matrix - one per planet
+Research matrix for robotic minds.
+Cost: Prod.:40 Metal:15 Mainte.: 0.3
+Resea.: +3 Happiness: +2
+
+5. Planetary furnace - one per planet
+Mega project that uses planet's core
+for heat source for furnance
+Cost: Prod.:200 Metal:100
+Mine: +4 Prod.: +2
+
 
 ### Improvements - 10
 
@@ -1626,6 +1707,12 @@ Prod.: +2 Cred.: +2
 ### Improvements - 4
 
 1.  Allows deadly virus espionage mission.
+2. Orbital lift - one per planet
+Orbital lift that increases production
+and credits income.
+Cost: Prod.:30 Metal:30
+Prod.: +1 Cred.: +1
+
 ## Propulsion technology
 
 
@@ -1797,7 +1884,7 @@ Speed: 3 FTL: 4 Combat Speed: 2
 
 
 4. Material replicator - one per planet
-Massive material replicator
+Massive material replicator.
 Cost: Prod.:200 Metal:40
 Material: +2
 
@@ -1901,7 +1988,8 @@ will drop by distance.
 
 
 2. Planetary scanner Mk1 - one per planet
-Planetary scanner Mk1
+Planetary scanner to scan fleets around
+the planet.
 Cost: Prod.:16 Metal:16
 Scan range: 3 Cloaking det.: 40%
 
@@ -1966,7 +2054,9 @@ will drop by distance.
 
 
 2. Planetary scanner Mk2 - one per planet
-Planetary scanner Mk2
+Planetary scanner to scan fleets around
+the planet. This is the improved
+version.
 Cost: Prod.:24 Metal:24
 Scan range: 4 Cloaking det.: 80%
 
@@ -2036,7 +2126,8 @@ will drop by distance.
 
 
 2. Planetary scanner Mk3 - one per planet
-Planetary scanner Mk3
+Planetary scanner to scan fleets around
+the planet. Now with increased range.
 Cost: Prod.:40 Metal:40
 Scan range: 5 Cloaking det.: 100%
 
@@ -2132,7 +2223,8 @@ ship cannot be targeted for one turn.
 
 
 2. Planetary scanner Mk4 - one per planet
-Planetary scanner Mk4
+Planetary scanner to scan fleets around
+the planet. Even longer range.
 Cost: Prod.:60 Metal:60
 Scan range: 6 Cloaking det.: 120%
 
@@ -2191,7 +2283,9 @@ ship cannot be targeted for one turn.
 
 
 2. Planetary scanner Mk5 - one per planet
-Planetary scanner Mk5
+Planetary scanner to scan fleet around
+the planet. Best planetary scanner
+available.
 Cost: Prod.:80 Metal:80
 Scan range: 7 Cloaking det.: 140%
 
