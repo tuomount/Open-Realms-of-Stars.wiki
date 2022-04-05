@@ -23,7 +23,7 @@ Energy: 1
 Damage: 1 Range: 1
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -33,7 +33,7 @@ Energy: 1
 Damage: 1 Range: 2
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk1
@@ -42,7 +42,15 @@ Energy: 1
 Damage: 1 Range: 2
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
+
+
+4. Chaingun Mk1
+Cost: 3 Metal: 3
+Damage: 1 Range: 1
+Hit: 60%, 50% penetrates shields
+
+Short range weapon.
 
 
 
@@ -54,7 +62,7 @@ Energy: 1
 Damage: 2 Range: 1
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -64,7 +72,7 @@ Energy: 1
 Damage: 2 Range: 2
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk2
@@ -73,7 +81,7 @@ Energy: 1
 Damage: 2 Range: 2
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. Planetary invasion module
@@ -85,6 +93,14 @@ Component for ground combat attacks.
 Remember take population act as attacking force.
 
 
+5. Chaingun Mk2
+Cost: 4 Metal: 4
+Damage: 2 Range: 1
+Hit: 60%, 50% penetrates shields
+
+Short range weapon.
+
+
 
 ### Combat - 3
 
@@ -94,7 +110,7 @@ Energy: 2
 Damage: 3 Range: 1
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -104,7 +120,7 @@ Energy: 2
 Damage: 3 Range: 2
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk3
@@ -113,7 +129,7 @@ Energy: 2
 Damage: 3 Range: 2
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. ECM torpedo Mk1
@@ -129,7 +145,7 @@ Cost: 3 Metal: 6
 Damage: 3 Range: 3
 Hit: 50%, 50% penetrates shields
 
-Long range weapon with 50% accuracy.
+Long range weapon with poor accuracy.
 
 
 6. Orbital bombs Mk1
@@ -137,6 +153,14 @@ Cost: 6 Metal: 3
 Orbital bombs: 40% hit chance
 
 Conventional bombs which do not cause diplomatic issues.
+
+
+7. Chaingun Mk3
+Cost: 4 Metal: 4
+Damage: 3 Range: 1
+Hit: 60%, 50% penetrates shields
+
+Short range weapon.
 
 
 
@@ -148,7 +172,7 @@ Energy: 2
 Damage: 4 Range: 1
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -158,7 +182,7 @@ Energy: 2
 Damage: 4 Range: 2
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk4
@@ -167,7 +191,7 @@ Energy: 2
 Damage: 4 Range: 2
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. ECM torpedo Mk2
@@ -183,7 +207,7 @@ Cost: 3 Metal: 7
 Damage: 4 Range: 3
 Hit: 50%, 50% penetrates shields
 
-Long range weapon with 50% accuracy.
+Long range weapon with poor accuracy.
 
 
 6. Orbital nuke
@@ -196,6 +220,14 @@ Nuclear weapon which can cause diplomatic issues
 and increase planet's radiation.
 
 
+7. Chaingun Mk4
+Cost: 4 Metal: 4
+Damage: 4 Range: 1
+Hit: 60%, 50% penetrates shields
+
+Short range weapon.
+
+
 
 ### Combat - 5
 
@@ -205,7 +237,7 @@ Energy: 2
 Damage: 5 Range: 1
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -215,7 +247,7 @@ Energy: 2
 Damage: 5 Range: 2
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk5
@@ -224,7 +256,7 @@ Energy: 2
 Damage: 5 Range: 2
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. ECM torpedo Mk3
@@ -240,7 +272,7 @@ Cost: 3 Metal: 8
 Damage: 5 Range: 3
 Hit: 50%, 50% penetrates shields
 
-Long range weapon with 50% accuracy.
+Long range weapon with poor accuracy.
 
 
 6. Orbital bombs Mk2
@@ -248,6 +280,14 @@ Cost: 8 Metal: 4
 Orbital bombs: 75% hit chance
 
 Conventional bombs which do not cause diplomatic issues.
+
+
+7. Autocannon Mk1
+Cost: 5 Metal: 4
+Damage: 5 Range: 1
+Hit: 75%, 50% penetrates shields
+
+Short range weapon.
 
 
 
@@ -259,7 +299,7 @@ Energy: 3
 Damage: 6 Range: 2
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -269,7 +309,7 @@ Energy: 3
 Damage: 6 Range: 3
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk6
@@ -278,7 +318,7 @@ Energy: 3
 Damage: 6 Range: 3
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. ECM torpedo Mk4
@@ -294,7 +334,7 @@ Cost: 4 Metal: 8
 Damage: 6 Range: 4
 Hit: 50%, 50% penetrates shields
 
-Long range weapon with 50% accuracy.
+Long range weapon with poor accuracy.
 
 
 6. Orbital fusion bomb
@@ -307,6 +347,14 @@ Nuclear weapon which can cause diplomatic issues
 and increase planet's radiation.
 
 
+7. Autocannon Mk2
+Cost: 5 Metal: 4
+Damage: 6 Range: 1
+Hit: 75%, 50% penetrates shields
+
+Short range weapon.
+
+
 
 ### Combat - 7
 
@@ -316,7 +364,7 @@ Energy: 3
 Damage: 7 Range: 2
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -326,7 +374,7 @@ Energy: 3
 Damage: 7 Range: 3
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk7
@@ -335,7 +383,7 @@ Energy: 3
 Damage: 7 Range: 3
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. ECM torpedo Mk5
@@ -351,7 +399,7 @@ Cost: 4 Metal: 9
 Damage: 7 Range: 4
 Hit: 50%, 50% penetrates shields
 
-Long range weapon with 50% accuracy.
+Long range weapon with poor accuracy.
 
 
 6. Shock trooper module
@@ -373,6 +421,14 @@ Nuclear weapon which can cause diplomatic issues
 and increase planet's radiation.
 
 
+8. Autocannon Mk3
+Cost: 5 Metal: 4
+Damage: 7 Range: 1
+Hit: 75%, 50% penetrates shields
+
+Short range weapon.
+
+
 
 ### Combat - 8
 
@@ -382,7 +438,7 @@ Energy: 3
 Damage: 8 Range: 2
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -392,7 +448,7 @@ Energy: 3
 Damage: 8 Range: 3
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk8
@@ -401,7 +457,7 @@ Energy: 3
 Damage: 8 Range: 3
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. ECM torpedo Mk6
@@ -417,7 +473,7 @@ Cost: 4 Metal: 10
 Damage: 8 Range: 4
 Hit: 50%, 50% penetrates shields
 
-Long range weapon with 50% accuracy.
+Long range weapon with poor accuracy.
 
 
 6. Orbital smart bombs
@@ -425,6 +481,14 @@ Cost: 12 Metal: 4
 Orbital bombs: 90% hit chance
 
 Conventional bombs which do not cause diplomatic issues.
+
+
+7. Callisto multicannon Mk1
+Cost: 3 Metal: 4
+Damage: 8 Range: 1
+Hit: 90%, 50% penetrates shields
+
+Short range weapon.
 
 
 
@@ -436,7 +500,7 @@ Energy: 4
 Damage: 9 Range: 3
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -446,7 +510,7 @@ Energy: 4
 Damage: 9 Range: 4
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk9
@@ -455,7 +519,7 @@ Energy: 4
 Damage: 9 Range: 4
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. ECM torpedo Mk7
@@ -471,7 +535,7 @@ Cost: 4 Metal: 11
 Damage: 9 Range: 5
 Hit: 50%, 50% penetrates shields
 
-Long range weapon with 50% accuracy.
+Long range weapon with poor accuracy.
 
 
 6. Orbital neutron bomb
@@ -484,6 +548,14 @@ Nuclear weapon which can cause diplomatic issues
 and increase planet's radiation.
 
 
+7. Callisto multicannon Mk2
+Cost: 4 Metal: 4
+Damage: 9 Range: 1
+Hit: 90%, 50% penetrates shields
+
+Short range weapon.
+
+
 
 ### Combat - 10
 
@@ -493,7 +565,7 @@ Energy: 4
 Damage: 10 Range: 3
 Hit: 100%, 50% penetrates armor
 
-Short range weapon with good accuracy.
+Short range weapon with perfect accuracy.
 Beam weapon has 5% bigger critical chance.
 
 
@@ -503,7 +575,7 @@ Energy: 4
 Damage: 10 Range: 4
 Hit: 75%, 50% penetrates shields
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 3. Photon torpedo Mk10
@@ -512,7 +584,7 @@ Energy: 4
 Damage: 10 Range: 4
 Hit: 75%, 50% penetrates armor
 
-Medium range weapon with 75% accuracy.
+Medium range weapon.
 
 
 4. ECM torpedo Mk8
@@ -528,7 +600,15 @@ Cost: 5 Metal: 12
 Damage: 10 Range: 5
 Hit: 50%, 50% penetrates shields
 
-Long range weapon with 50% accuracy.
+Long range weapon with poor accuracy.
+
+
+6. Callisto multicannon Mk3
+Cost: 5 Metal: 4
+Damage: 10 Range: 1
+Hit: 90%, 50% penetrates shields
+
+Short range weapon.
 
 
 ## Combat rare technology
