@@ -85,7 +85,7 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Reign length: life time
 * Rulers have heirs
 * Possibility to internal power struggle
-* No effects on happiness nor war fatigue
+* No effects on happines nor war fatigue
 
 ### Hive-mind
 * Base fleet capacity: 4
@@ -93,14 +93,14 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader cost: 5
 * Reign length: life time
 * Possibility to internal power struggle
-* No effects on happiness nor war fatigue
+* No effects on happines nor war fatigue
 
 ### AI
 * Base fleet capacity: 3
 * Leader capacity: 6
 * Leader cost: 5
 * Reign length: 100 turns
-* No effects on happiness nor war fatigue
+* No effects on happines nor war fatigue
 
 ### Empire
 * Base fleet capacity: 4
@@ -239,7 +239,7 @@ is limit amount of fleet realm can have. This base value is coming from the gove
 * Leader capacity: 6
 * Leader cost: 5
 * Reign length: 100 turns
-* No effects on happiness nor war fatigue
+* No effects on happines nor war fatigue
 
 ### Syndicate
 * Base fleet capacity: 3
