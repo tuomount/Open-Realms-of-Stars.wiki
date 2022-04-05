@@ -315,3 +315,49 @@ Smaugirians are humanoids that are known for smuggling goods. Their cargo ships 
 * Rush: Credit
 * Start planet value: 100
 * Special: Weapon allowed in cargo ships.
+### Synthdroids
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/synthdroid_race.png)
+
+Artificial beings that eat only small amount of food. Each population must be built.
+* Max radiation: 5
+* Troop power: 10
+* Leader lifespan: 2000
+* Minimum leader population: 5
+* Production: 100%
+* Mining: 100%
+* Research: 100%
+* Food production: 100%
+* Growth: never
+* Food require: 50%
+* Culture: 50%
+* Diplomacy bonus: 0
+* War resistance: 60
+* Rush: None
+* Start planet value: 100
+* Special: Population needs to be built and no heirs
+### Alonians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/alonian_race.png)
+
+Alonian realm starts without homeplanet.
+However they get higher starting technology and have special ability
+where single colony ship produces one research point.
+Also starbase's laboratories produces more research points.
+* Max radiation: 6
+* Troop power: 11
+* Leader lifespan: 100
+* Minimum leader population: 4
+* Production: 100%
+* Mining: 100%
+* Research: 100%
+* Food production: 100%
+* Growth: 10 turns
+* Food require: 100%
+* Population limit: +1
+* Culture: 100%
+* Diplomacy bonus: 1
+* War resistance: 50
+* Rush: Credit
+* Start planet value: 100
+* Special: No starting planet, but starbase labs have higher research. One colony ship in realm produces one research point if not orbiting planet.
