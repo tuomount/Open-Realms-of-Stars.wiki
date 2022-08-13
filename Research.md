@@ -843,7 +843,10 @@ Shield generator: 1
 Regenerates shields once per turn.
 
 
-4.  Improves planet suitability.
+4. Desert colonization
+ Improves planet suitability.
+
+
 
 ### Defense - 5
 
@@ -909,7 +912,10 @@ leaders start at level 2.
 Cost: Prod.:30 Metal:20 Mainte.: 0.25
 Happiness: +1 Fleet capacity: +2 Battle: +25%
 
-4.  Improves planet suitability.
+4. Iron colonization
+ Improves planet suitability.
+
+
 
 ### Defense - 7
 
@@ -1219,7 +1225,10 @@ Slots:6 Hull:12
 Size:Small Fleet capacity: 0.0
 Starbase, Starbase components
 
-4.  Improves planet suitability.
+4. Advanced colonization
+ Improves planet suitability.
+
+
 
 ### Hulls - 4
 
@@ -1597,7 +1606,10 @@ Star base component gives bonus when
 star base is being deployed.
 
 
-5.  Improves planet suitability.
+5. Carbon colonization
+ Improves planet suitability.
+
+
 
 ### Improvements - 5
 
@@ -1702,7 +1714,10 @@ Star base component gives bonus when
 star base is being deployed.
 
 
-5.  Improves planet suitability.
+5. Aquatic colonization
+ Improves planet suitability.
+
+
 
 ### Improvements - 8
 
@@ -1786,7 +1801,10 @@ Prod.: +2 Cred.: +2
 
 ### Improvements - 4
 
-1.  Allows deadly virus espionage mission.
+1. Deadly virus
+ Allows deadly virus espionage mission.
+
+
 2. Orbital lift - one per planet
 Orbital lift that increases production
 and credits income.
@@ -1915,7 +1933,10 @@ Cost: 9 Metal: 6
 Energy source: 10
 
 
-4.  Improves planet suitability.
+4. Ice colonization
+ Improves planet suitability.
+
+
 
 ### Propulsion - 6
 
