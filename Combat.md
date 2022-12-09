@@ -22,6 +22,7 @@ defense methods.
 | Mass drive    |          50%   |          100% |        yes  |  Yes        |  75%     |Medium|      |
 | HE missile    |          50%   |          100% |        yes  |  No         |  50%     |Long  |      |
 | ECM missile   |           0%   | no effect     |        no   |  No         |  50%     |Very long| Causes shield damage |
+| Multicannon   |          50%   |          100% |        yes  |  No         |  60%-90% |Short | Accuracy improves on higher levels |
 | Plasma cannon |         100%   |          100% |        yes  |  Yes        |  75%     |Medium| Cannot be deflected |
 | Ion cannon    |         100%   | Deflects      |   1 damage  |  Yes        |  75%     |Medium| Causes shield damage |
 | Tractor beam  |    No effect   | no effect     |        no   |  Yes        | 100%     |Short | Pulls smaller ship to closer |
