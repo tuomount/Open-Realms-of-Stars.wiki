@@ -642,8 +642,8 @@ Energy: 1
 Shield damage: 3 Damage: 1 Range: 2
 Hit: 75%, Armor stops
 
-Medium range weapons against shields.
-If target has any armor ion cannot is deflected.
+Medium range weapon against shields.
+If target has any armor ion cannon is deflected.
 Only one damage to hull.
 
 
@@ -666,8 +666,8 @@ Energy: 1
 Shield damage: 5 Damage: 1 Range: 2
 Hit: 75%, Armor stops
 
-Medium range weapons against shields.
-If target has any armor ion cannot is deflected.
+Medium range weapon against shields.
+If target has any armor ion cannon is deflected.
 Only one damage to hull.
 
 
@@ -690,8 +690,8 @@ Energy: 2
 Shield damage: 7 Damage: 1 Range: 3
 Hit: 75%, Armor stops
 
-Medium range weapons against shields.
-If target has any armor ion cannot is deflected.
+Medium range weapon against shields.
+If target has any armor ion cannon is deflected.
 Only one damage to hull.
 
 
@@ -714,8 +714,8 @@ Energy: 2
 Shield damage: 9 Damage: 1 Range: 3
 Hit: 75%, Armor stops
 
-Medium range weapons against shields.
-If target has any armor ion cannot is deflected.
+Medium range weapon against shields.
+If target has any armor ion cannon is deflected.
 Only one damage to hull.
 
 
