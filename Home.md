@@ -19,6 +19,7 @@ graphics under CC-BY-SA.
  * [Planets](Planets)
  * [Combat](Combat)
  * [Research](Research)
+ * [Rare Technology](Rare-Technology)
  * [Random events](Random-Events)
 
 
