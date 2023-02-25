@@ -13,19 +13,23 @@ Armor against mass drives/rail guns and High Explosive missile.
 ECM missile damages only shields.
 
 Following table shows how effective different attacks are against
-defense methods.
+different defense methods, accuracy and range. Weapon types below
+multicannon cannot researched by normal means, these need to find.
 
-|Attack Type    | Shield protect | Armor protect | Hull damage | Need energy | Accuracy |Range |Other |
+| Weapon Type   | Shield protect | Armor protect | Hull damage | Need energy | Accuracy |Range |Other |
 |---------------|----------------|---------------|-------------|-------------|----------|------|------|
-| Beam weapon   |         100%   |          50%  |        yes  |  Yes        | 100%     |Short |      |
-| Photon torpedo|         100%   |          50%  |        yes  |  Yes        |  75%     |Medium|      |
-| Mass drive    |          50%   |          100% |        yes  |  Yes        |  75%     |Medium|      |
-| HE missile    |          50%   |          100% |        yes  |  No         |  50%     |Long  |      |
-| ECM missile   |           0%   | no effect     |        no   |  No         |  50%     |Very long| Causes shield damage |
-| Multicannon   |          50%   |          100% |        yes  |  No         |  60%-90% |Short | Accuracy improves on higher levels |
-| Plasma cannon |         100%   |          100% |        yes  |  Yes        |  75%     |Medium| Cannot be deflected |
+| Beam weapon   |         100%   |          50%  |        Yes  |  Yes        | 100%     |Short |      |
+| Photon torpedo|         100%   |          50%  |        Yes  |  Yes        |  75%     |Medium|      |
+| Mass drive    |          50%   |          100% |        Yes  |  Yes        |  75%     |Medium|      |
+| HE missile    |          50%   |          100% |        Yes  |  No         |  50%     |Long  |      |
+| ECM missile   |           0%   | no effect     |        No   |  No         |  50%     |Very long| Causes shield damage |
+| Multicannon   |          50%   |          100% |        Yes  |  No         |  60%-90% |Short | Accuracy improves on higher levels |
+| Plasma cannon |         100%   |          100% |        Yes  |  Yes        |  75%     |Medium| Cannot be deflected |
 | Ion cannon    |         100%   | Deflects      |   1 damage  |  Yes        |  75%     |Medium| Causes shield damage |
-| Tractor beam  |    No effect   | no effect     |        no   |  Yes        | 100%     |Short | Pulls smaller ship to closer |
+| Tractor beam  |    No effect   | no effect     |        No   |  Yes        | 100%     |Short | Pulls smaller ship to closer |
+| Gravity Ripper|         100%   |          100% |        Yes  |  Yes, a lot | 100%     |Short | High shield can deflect |
+| Massive Mouth |          33%   |          100% |        Yes  |  Yes        |  60%     |Short | Monsters only |
+| Tentacle      |          33%   |          100% |        Yes  |  Yes        |  75%     |Short | Monsters only |
 
 Accuracy is also affected by target computers on attacker's ship. Also target ship's size
 matters how easy it is to hit it. Target ship could also have jammers which make hitting more
