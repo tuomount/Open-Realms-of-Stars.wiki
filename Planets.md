@@ -9,14 +9,14 @@ planets needs to be built in game. Artificial planets do not have random events.
 Planet type affects mostly how planet look likes, but it has minor effect on random event.
 When colonizing new planet there is chance for random event. These events depend on planet types.
 
-|Planet type|Lush|Paradise|MRS*|Lab|Factory|Temple|Palace|Monolith|Lava|Arid|
-|-----------|----|--------|----|---|-------|------|------|--------|----|----|
-|Silicon    | 0% | 0%     |25% |25%|15%    |15%   |15%   |5%      | 0% | 0% |
-|Carbon     | 25%| 0%     |25% |11%|11%    |11%   |11%   |6%      | 0% | 0% |
-|Ice        | 0% | 0%     |20% |20%|20%    |20%   |15%   |5%      | 0% | 0% |
-|Iron       | 0% | 0%     |20% |15%|15%    | 0%   | 0%   |20%     |20% |10% |
-|Water      |16% |17%     | 0% |17%|16%    |13%   |16%   |5%      | 0% | 0% |
-|Desert     | 0% | 0%     |20% |20%| 0%    |20%   |15%   |5%      | 0% |20% |
+|Planet type|Lush|Paradise|MRS*|Gems|Artifact|Lab|Factory|Temple|Palace|Monolith|Lava|Arid|
+|-----------|----|--------|----|----|--------|---|-------|------|------|--------|----|----|
+|Silicon    | 0% | 0%     |20% |5%  |10%     |15%|15%    |15%   |15%   |5%      | 0% | 0% |
+|Carbon     | 25%| 0%     |10% |5%  |10%     |11%|11%    |11%   |11%   |6%      | 0% | 0% |
+|Ice        | 0% | 0%     |10% |5%  |10%     |10%|20%    |20%   |15%   |5%      | 0% | 0% |
+|Iron       | 0% | 0%     |20% |5%  |7%      |5% |13%    | 0%   | 0%   |20%     |20% |10% |
+|Water      |16% |17%     | 0% |9%  |7%      |13%|14%    |8%    |11%   |5%      | 0% | 0% |
+|Desert     | 0% | 0%     |10% |5%  |10%     |15%| 0%    |20%   |15%   |5%      | 0% |20% |
 
 * MRS is Metal Rich Surface +1 for mining
 * Lush mean Lush vegatation and planet produces 1 extra food
@@ -28,6 +28,8 @@ When colonizing new planet there is chance for random event. These events depend
 * Monolith is black monolith cause unhappiness to population but produces two culture.
 * Lava means molten lava and planet produces extra production and metal but causes one unhappiness.
 * Arid means that planet produces one food less.
+* Gems means precious gems on surface and planet produces extra credit.
+* Artifact means that planet has single ancient artifact to be found.
 
 
 
