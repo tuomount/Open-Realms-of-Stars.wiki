@@ -1055,6 +1055,13 @@ Slots:6 Hull:12
 Size:Medium Fleet capacity: 0.0
 Orbital, No engine, starbase components
 
+6. Probe Mk2
+Cost: 3 Metal: 2
+Slots:4 Hull:4
+Size:Small Fleet capacity: 0.0
+Probe, no weapons allowed. Faster
+regular and FTL speed.
+
 
 ### Hulls - 5
 
@@ -1135,6 +1142,13 @@ Cost: 16 Metal: 24
 Slots:12 Hull:48
 Size:Huge Fleet capacity: 0.0
 Orbital, No engine, starbase components
+
+6. Probe Mk3
+Cost: 4 Metal: 4
+Slots:5 Hull:5
+Size:Small Fleet capacity: 0.0
+Probe, no weapons allowed. Faster
+regular and FTL speed.
 
 
 ### Hulls - 7
