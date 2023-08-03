@@ -59,3 +59,4 @@ Perks make each leader unique. There can be good and bad perks. Each level up le
 40. Convict - Leader has been in jail
 41. Cruel - Child killer, -2 diplomacy and -1 happiness
 42. Master engineer - Reduces overload failure by 2.
+43. Archaeologist - Increase ancient artifact study by 2.
