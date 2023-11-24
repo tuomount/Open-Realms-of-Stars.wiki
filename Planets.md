@@ -1,6 +1,7 @@
 # Planets
 
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/ArtModification/screenshots/planet.png)
+![Screenshot-1690108934491-5736](https://github.com/tuomount/Open-Realms-of-Stars/assets/15839156/c1c2faf0-eb96-4813-87ee-0bec2180e95e)
+
 Current image about planet view
 
 Planets have different types: Silicon world, Water world, Ice world, Iron world, Carbon world and 
