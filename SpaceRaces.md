@@ -1,6 +1,7 @@
 # Space races
 
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/docs/images/spaceraces.png)
+![spaceraces](https://github.com/tuomount/Open-Realms-of-Stars/assets/15839156/2ea934aa-5092-4cbc-a7c8-e8348939ace4)
+
 
 ### Humans
 
