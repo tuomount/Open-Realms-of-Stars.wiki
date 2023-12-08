@@ -60,3 +60,8 @@ Perks make each leader unique. There can be good and bad perks. Each level up le
 41. Cruel - Child killer, -2 diplomacy and -1 happiness
 42. Master engineer - Reduces overload failure by 2.
 43. Archaeologist - Increase ancient artifact study by 2.
+44. Trekker - Gain more experience on away missions on unexplored planets.
+45. Negotiator - +1 espionage bonus against every realm.
+46. Cartographer - Gain more experience when finding new planets.
+47. War hero - Higher chance for critical hit in combat.
+
