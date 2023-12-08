@@ -1692,7 +1692,6 @@ Energy source: 9
 
 4. Combat thrusters
 Cost: 1 Metal: 2
-Energy: 1
 Initiative boost: +1
 Combat Speed boost: +1
 
@@ -1747,6 +1746,15 @@ Speed: 3 FTL: 3 Combat Speed: 3
 4. Antimatter source Mk1
 Cost: 10 Metal: 8
 Energy source: 12
+
+
+5. Combat thrusters Mk2
+Cost: 1 Metal: 2
+Energy source: 1
+Initiative boost: +2
+Combat Speed boost: +1
+
+Combat thrusters gives movement boost during combat.
 
 
 
