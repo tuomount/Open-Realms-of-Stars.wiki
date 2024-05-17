@@ -1,364 +1,350 @@
-# Space races
+# Space races![spaceraces](https://github.com/tuomount/Open-Realms-of-Stars/assets/15839156/2ea934aa-5092-4cbc-a7c8-e8348939ace4)
 
-![spaceraces](https://github.com/tuomount/Open-Realms-of-Stars/assets/15839156/2ea934aa-5092-4cbc-a7c8-e8348939ace4)
+### Mothoids
 
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mothoid_race.png)
+
+Mothoids are insect like creatures with exo-skeleton and pair of wings. They also have antenas for extra sensing. 
+* Max radiation: high radiation
+* Troop power: 9
+* Leader lifespan: 70
+* Minimum leader population: 5
+* Growth: 6 star years
+
+
+Racial attributes (trait points):
+* Fast population growth (+2) - Population grows 150% faster than normally
+* Fast culture (+1) - Fast culture speed from artist population.
+* Short life span (-1) - Short life span for leaders. Leaders live about 10 star years below average.
+* Weak war resilience (-2) - Population can sustain war 20 star years less without fatigue.
+* Natural charm (+1) - Naturally charming, others just tend to like individuals of the race, which makes diplomacy easier for the race.
+* Low gravity being (-1) - Race is use to work in low gravity conditions. Working in normal or high gravity is much more challenging.
+* Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
+* Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+* Communal (+1) - Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
+Total trait points: 4
+
+### Sporks
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/spork_race.png)
+
+Sporks are a humanoid species which have green and tough skin. They also have horns growing from their skull. 
+* Max radiation: low radiation
+* Troop power: 12
+* Leader lifespan: 70
+* Minimum leader population: 5
+* Growth: 10 star years
+
+
+Racial attributes (trait points):
+* Short life span (-1) - Short life span for leaders. Leaders live about 10 star years below average.
+* Excellent war resilience (+2) - Population can sustain war 20 extra star years longer without fatigue.
+* Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+* Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
+* Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+* Communal (+1) - Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
+Total trait points: 4
+
+### Teuthidaes
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/teuthidae_race.png)
+
+Teuthidae an octopus-like species with intelligence. They are not humanoid creatures like most of the other sentient creatures in galaxy. 
+* Max radiation: low radiation
+* Troop power: 8
+* Leader lifespan: 80
+* Minimum leader population: 5
+* Growth: 10 star years
+
+
+Racial attributes (trait points):
+* Stealthy (+2) - Natural aptitude towards stealthy movement and actions. Race's ships have 10% cloaking, sharing this trait with their constructors.
+* Fast research (+2) - Fast research speed from scientist population.
+* Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
+* Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+* Weak (-2) - Race is weaker than usual. This weakness is negatively impacting it's combat abilities, as well as mining work.
+* Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
+* Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+Total trait points: 4
+
+### Centaurs
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/centaur_race.png)
+
+Centaurs, reminiscent of the mythical beings from ancient Greek and Roman lore, bear a striking resemblance to their legendary counterparts. They possess the upper body of a humanoid, juxtaposed with a lower body reminiscent of an ant. Their formidable, resilient skin and towering stature further distinguish them. 
+* Max radiation: no radiation
+* Troop power: 13
+* Leader lifespan: 120
+* Minimum leader population: 5
+* Growth: 20 star years
+
+
+Racial attributes (trait points):
+* Slow population growth (-2) - Population grows 50% slower than normally
+* Very long life span (+2) - Very long life span for leaders. Leaders live about 20 star years longer than average.
+* Massive size (+3) - Massive size, that ships are more robust and leaders live a longer life.
+* Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
+* High gravity being (+1) - Race is use to work in high gravity conditions. Working in normal or low gravity is much lighter.
+* Radiation intolerant (-1) - Race does not handle radiation well, and is able tolerate only very small levels of radiation on planets.
+* Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
+* Solitary (-1) - Race is not able to tolerate dense population. Maximum population is 2 lower than normally.
+Total trait points: 4
 
 ### Humans
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/human_race.png)
 
-Humans are great diplomats but
-they are about average in everything else.
-* Max radiation: 4
+Humans are commonly regarded as possessing average physical and mental attributes.
+* Max radiation: low radiation
 * Troop power: 10
 * Leader lifespan: 80
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 100%
-* Research: 100%
-* Food production: 100%
-* Growth: 10 turns
-* Food require: 100%
-* Culture: 100%
-* Diplomacy bonus: 2
-* War resistance: 60
-* Rush: Credit
-* Start planet value: 100
-* Special: None
-### Mechions
+* Minimum leader population: 4
+* Growth: 10 star years
 
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mechion_race.png)
 
-Mechanical beings whom do not eat food.
-Each population must be built.
-* Max radiation: 8
-* Troop power: 12
-* Leader lifespan: 2000
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 150%
-* Research: 50%
-* Food production: 0%
-* Growth: never
-* Food require: 0%
-* Culture: 50%
-* Diplomacy bonus: -2
-* War resistance: 50
-* Rush: Population
-* Start planet value: 100
-* Special: Population needs to be built and no heirs
-### Sporks
+Racial attributes (trait points):
+* Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
+* Natural charm (+1) - Naturally charming, others just tend to like individuals of the race, which makes diplomacy easier for the race.
+* Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
+* Natural leaders (+1) - Race has more natural leaders, one less population is required for training a leader.
+Total trait points: 4
 
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/spork_race.png)
-
-Aggressive and warmongering species.
-* Max radiation: 5
-* Troop power: 12
-* Leader lifespan: 75
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 100%
-* Research: 100%
-* Food production: 100%
-* Growth: 10 turns
-* Food require: 100%
-* Culture: 100%
-* Diplomacy bonus: -3
-* War resistance: 50
-* Rush: Credit and population
-* Start planet value: 100
-* Special: Extra scout ship and higher combat tech at start
-### Greyans
-
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/greyan_race.png)
-
-Humanoid creatures with grey skin and big eyes.
-Greyan are excellent researchers.
-* Max radiation: 6
-* Troop power: 8
-* Leader lifespan: 110
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 100%
-* Research: 150%
-* Food production: 100%
-* Growth: 20 turns
-* Food require: 100%
-* Culture: 100%
-* Diplomacy bonus: 0
-* War resistance: 40
-* Rush: Credit
-* Start planet value: 125
-* Special: Electronics and propulsion techs are higher at start
-### Centaurs
-
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/centaur_race.png)
-
-Quadrupedal humanoid creatures which are big,
-about 5 meters tall. Due their enormous size their space
-ships are more rigid. 
-* Max radiation: 3
-* Troop power: 14
-* Leader lifespan: 120
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 100%
-* Research: 100%
-* Food production: 100%
-* Growth: 20 turns
-* Food require: 100%
-* Population limit: +2
-* Culture: 100%
-* Diplomacy bonus: -1
-* War resistance: 70
-* Rush: Credit
-* Start planet value: 125
-* Special: Stronger ships
-### Mothoids
-
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mothoid_race.png)
-
-Mothoids are sentient insects with capability to hivemind.
-They are fast breeding race. Their song is hypnotic so
-cultural bonus is granted. Mothoids exo-skeleton is weak
-and therefore get negative bonus on mining and troop power.
-* Max radiation: 6
-* Troop power: 9
-* Leader lifespan: 70
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 50%
-* Research: 100%
-* Food production: 100%
-* Growth: 6 turns
-* Food require: 100%
-* Culture: 150%
-* Diplomacy bonus: 0
-* War resistance: 30
-* Rush: Population
-* Start planet value: 100
-* Special: No defense tech but one Planetary improvement tech at start
-### Teuthidaes
-
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/teuthidae_race.png)
-
-Teuthidaes are octopus like creatures. They are scientific
-and military focused race. Their ships have built-in
-cloaking devices.
-* Max radiation: 4
-* Troop power: 10
-* Leader lifespan: 80
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 100%
-* Research: 150%
-* Food production: 100%
-* Growth: 10 turns
-* Food require: 100%
-* Culture: 100%
-* Diplomacy bonus: -2
-* War resistance: 60
-* Rush: Credit
-* Start planet value: 125
-* Special: Each ship has built-in cloaking device
-### Scaurians
-
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/scaurian_race.png)
-
-Scaurians are small but wide humanoid. They are merchantical
-race. They focus make better trades with other and gain more
-credits.
-* Max radiation: 5
-* Troop power: 10
-* Leader lifespan: 90
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 50%
-* Research: 100%
-* Food production: 100%
-* Growth: 20 turns
-* Food require: 100%
-* Culture: 100%
-* Diplomacy bonus: 1
-* War resistance: 40
-* Rush: Credit
-* Start planet value: 100
-* Special: Trade fleet gain 50% more credits and better trade buildings.
-### Homarians
-
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/homarian_race.png)
-
-Homarians are very strong creatures. They have humanoid
-form but they have very thick and hard exoskeleton.
-Due their strength they are good in physical tasks.
-* Max radiation: 3
-* Troop power: 11
-* Leader lifespan: 70
-* Minimum leader population: 5
-* Production: 150%
-* Mining: 150%
-* Research: 50%
-* Food production: 200%
-* Growth: 10 turns
-* Food require: 100%
-* Culture: 50%
-* Diplomacy bonus: 1
-* War resistance: 50
-* Rush: Population
-* Start planet value: 125
-* Special: Starts with 5 population
 ### Chiraloids
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/chiraloid_race.png)
 
-Chiraloids are creatures with four arms and two legs.
-They have hard exoskeleton. They also have special gland
-which uses radioactivity to create nutrient. This is called
-radiosynthesis.
-* Max radiation: 10
-* Troop power: 9
+Chiraloids are creatures that are distinguished by their four arms and two legs. They have a hard exoskeleton that provides them with protection and allows them to withstand harsh environments. 
+* Max radiation: very high radiation
+* Troop power: 8
 * Leader lifespan: 100
 * Minimum leader population: 5
-* Production: 50%
-* Mining: 100%
-* Research: 50%
-* Food production: 100%
-* Growth: 20 turns
-* Food require: 100%
-* Culture: 100%
-* Diplomacy bonus: -4
-* War resistance: 50
-* Rush: None
-* Start planet value: 100
-* Special: Radiosynthesis (+1 food per radiation per population)
-### Reborgians
+* Growth: 20 star years
 
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/reborgian_race.png)
 
-Reborgians are organism combined with bionic and robotic parts. So they are cyborgs. They can synthesize any living space race to their own race, so they are fearful conquerors. They need only very little food surviving, but their reproduction is very slow.
-* Max radiation: 5
-* Troop power: 13
-* Leader lifespan: 150
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 100%
-* Research: 100%
-* Food production: 100%
-* Growth: always 20 turns
-* Food require: 50%
-* Culture: 50%
-* Diplomacy bonus: -8
-* War resistance: 60
-* Rush: Population
-* Start planet value: 100
-* Special: Gain dead enemies as own population. Steal technology by conquering planets. No heirs available.
-### Lithorians
+Racial attributes (trait points):
+* Radiosynthesis (+3) - Required sustenance (food) for population is reduced by 1 per existing population up to planet's radiation points.
+* Slow population growth (-2) - Population grows 50% slower than normally
+* Very long life span (+2) - Very long life span for leaders. Leaders live about 20 star years longer than average.
+* Excellent war resilience (+2) - Population can sustain war 20 extra star years longer without fatigue.
+* Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+* Weak (-2) - Race is weaker than usual. This weakness is negatively impacting it's combat abilities, as well as mining work.
+* Impractical (-2) - Anatomy or cognitive abilities of the race negatively impact it's production capabilities.
+* Tolerate extreme radiation (+3) - Race is able to tolerate extremely high radiation on planets.
+* Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+Total trait points: 4
 
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/lithorian_race.png)
-
-Lithorians are creatures that eat metal instead of food. They have slow grow rate and they have -2 population limit. They have excellent ability to mine metal.
-* Max radiation: 7
-* Troop power: 12
-* Leader lifespan: 110
-* Minimum leader population: 5
-* Production: 100%
-* Mining: 200%
-* Research: 100%
-* Food production: 0%
-* Growth: 20 turns limited
-* Food require: 0%
-* Population limit: -2
-* Culture: 100%
-* Diplomacy bonus: -2
-* War resistance: 70
-* Rush: None
-* Start planet value: 125
-* Special: Population eats metal instead of food.
-### Alteirians
-
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/alteirian_race.png)
-
-Alteirian are creatures that live in zero gravity. Because of this they need special suites to move planet surface. Most of their time they live on planet's orbit. Their orbitals are more improved than other space race.
-* Max radiation: 7
-* Troop power: 6
-* Leader lifespan: 90
-* Minimum leader population: 4
-* Production: 50%
-* Mining: 50%
-* Research: 200%
-* Food production: 100%
-* Growth: 10 turns
-* Food require: 100%
-* Culture: 150%
-* Diplomacy bonus: -1
-* War resistance: 50
-* Rush: Credit
-* Start planet value: 100
-* Special: Lives only on orbitals. Orbitals are cheaper and colonized planets have space port.
 ### Smaugirians
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/smaugirian_race.png)
 
-Smaugirians are humanoids that are known for smuggling goods. Their cargo ships can contain single weapon or privateering modules.
-* Max radiation: 5
-* Troop power: 11
+Smaugirians are a humanoid race that resembles hare. They have quite large feet and very strong legs. They have two long ears and they can eat pretty much anything with those rodent like teeths. 
+* Max radiation: low radiation
+* Troop power: 8
 * Leader lifespan: 80
+* Minimum leader population: 4
+* Growth: 10 star years
+
+
+Racial attributes (trait points):
+* Excellent war resilience (+2) - Population can sustain war 20 extra star years longer without fatigue.
+* Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+* Weak (-2) - Race is weaker than usual. This weakness is negatively impacting it's combat abilities, as well as mining work.
+* Handy (+2) - Whether it is due to anatomy or cognitive abilities, race exhibits unnatural handiness, benefiting production.
+* Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
+* Solitary (-1) - Race is not able to tolerate dense population. Maximum population is 2 lower than normally.
+* Natural leaders (+1) - Race has more natural leaders, one less population is required for training a leader.
+* Quick learners (+2) - Leaders gain twice faster experience.
+Total trait points: 4
+
+### Scaurians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/scaurian_race.png)
+
+Scaurians are a race of small but wide humanoids. 
+* Max radiation: very high radiation
+* Troop power: 9
+* Leader lifespan: 90
 * Minimum leader population: 5
-* Production: 100%
-* Mining: 100%
-* Research: 100%
-* Food production: 100%
-* Growth: 10 turns
-* Food require: 100%
-* Culture: 100%
-* Diplomacy bonus: -2
-* War resistance: 70
-* Rush: Credit
-* Start planet value: 100
-* Special: Weapon allowed in cargo ships.
+* Growth: 20 star years
+
+
+Racial attributes (trait points):
+* Mercantile (+1) - Receives +1 additional credit from each credit-producing building and 50% more from trade routes.
+* Slow population growth (-2) - Population grows 50% slower than normally
+* Long life span (+1) - Long life span for leaders. Leaders live about 10 star years longer than average.
+* Poor war resilience (-1) - Population can sustain war 10 star years less without fatigue.
+* Natural charm (+1) - Naturally charming, others just tend to like individuals of the race, which makes diplomacy easier for the race.
+* Low gravity being (-1) - Race is use to work in low gravity conditions. Working in normal or high gravity is much more challenging.
+* Tolerate extreme radiation (+3) - Race is able to tolerate extremely high radiation on planets.
+* Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
+* Communal (+1) - Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
+Total trait points: 4
+
 ### Synthdroids
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/synthdroid_race.png)
 
-Artificial beings that eat only small amount of food. Each population must be built.
-* Max radiation: 5
+Synthdroids are a race of artificial beings that are designed to resemble human females. They are often portrayed as being sleek and elegant, with graceful movements and a polished appearance. 
+* Max radiation: low radiation
 * Troop power: 10
 * Leader lifespan: 2000
 * Minimum leader population: 5
-* Production: 100%
-* Mining: 100%
-* Research: 100%
-* Food production: 100%
 * Growth: never
-* Food require: 50%
-* Culture: 50%
-* Diplomacy bonus: 0
-* War resistance: 60
-* Rush: None
-* Start planet value: 100
-* Special: Population needs to be built and no heirs
-### Alonians
 
-![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/alonian_race.png)
 
-Alonian realm starts without homeplanet.
-However they get higher starting technology and have special ability
-where single colony ship produces one research point.
-Also starbase's laboratories produces more research points.
-* Max radiation: 6
-* Troop power: 11
-* Leader lifespan: 100
+Racial attributes (trait points):
+* Robotic (+3) - Race is robotic. It makes it immune to some biological effects and leaders cannot die from old age.
+* No heirs (-1) - Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
+* Constructed (+0) - Breeds by external process, where individuals are "constructed" in some way.
+* Mercantile (+1) - Receives +1 additional credit from each credit-producing building and 50% more from trade routes.
+* Eat less (+1) - Required sustenance (food) for population is 50% less than normal requirement.
+* Slow culture (-1) - Slow culture speed from artist population.
+* Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
+Total trait points: 4
+
+### Homarians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/homarian_race.png)
+
+Homarians are a race of humanoid crabs that are known for their immense strength and hard exoskeletons. This exoskeleton also gives them incredible strength, allowing them to easily perform physical tasks that would be difficult for other species. 
+* Max radiation: no radiation
+* Troop power: 13
+* Leader lifespan: 70
+* Minimum leader population: 5
+* Growth: 10 star years
+
+
+Racial attributes (trait points):
+* Slow culture (-1) - Slow culture speed from artist population.
+* Slow research (-2) - Slow research speed from scientist population.
+* Short life span (-1) - Short life span for leaders. Leaders live about 10 star years below average.
+* Fast food production (+2) - Farmers work 100% faster than regular farmers.
+* Natural charm (+1) - Naturally charming, others just tend to like individuals of the race, which makes diplomacy easier for the race.
+* Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
+* Handy (+2) - Whether it is due to anatomy or cognitive abilities, race exhibits unnatural handiness, benefiting production.
+* High gravity being (+1) - Race is use to work in high gravity conditions. Working in normal or low gravity is much lighter.
+* Radiation intolerant (-1) - Race does not handle radiation well, and is able tolerate only very small levels of radiation on planets.
+* Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
+Total trait points: 4
+
+### Lithorians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/lithorian_race.png)
+
+Lithorians are a race of crab like creatures. They have large and strong claws and very hard external shell. They have multiple legs which they use to move around. 
+* Max radiation: very high radiation
+* Troop power: 9
+* Leader lifespan: 110
+* Minimum leader population: 5
+* Growth: 20 star years
+
+
+Racial attributes (trait points):
+* Lithovoric (+0) - Eats minerals instead of food. This life-long bond with earth consquently results in talent for mining.
+* Slow population growth (-2) - Population grows 50% slower than normally
+* Very long life span (+2) - Very long life span for leaders. Leaders live about 20 star years longer than average.
+* Slow metabolism (+0) - Leaders live a longer life due slower metabolism but troops fight with less power.
+* Excellent war resilience (+2) - Population can sustain war 20 extra star years longer without fatigue.
+* Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+* Tolerate extreme radiation (+3) - Race is able to tolerate extremely high radiation on planets.
+* Tolerate volcanic temperature (+1) - Race is able to tolerate volcanic temperature and lava on planets, but cold temperature causes problems.
+* Solitary (-1) - Race is not able to tolerate dense population. Maximum population is 2 lower than normally.
+Total trait points: 4
+
+### Reborgians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/reborgian_race.png)
+
+Reborgians are a race of cyborgs that are created by combining organic organisms with bionic and robotic parts. This gives them enhanced physical abilities and allows them to operate in a wide variety of environments. 
+* Max radiation: high radiation
+* Troop power: 12
+* Leader lifespan: 150
+* Minimum leader population: 5
+* Growth: always 20 star years
+
+
+Racial attributes (trait points):
+* No heirs (-1) - Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
+* Eat less (+1) - Required sustenance (food) for population is 50% less than normal requirement.
+* Slow population growth (-2) - Population grows 50% slower than normally
+* Fixed maximum population growth (-2) - Population grows always with fixed speed.
+* Slow culture (-1) - Slow culture speed from artist population.
+* Cyborg life span (+3) - Cyborgs live exceptionally long life, since those can be repaired.. Leaders live about 70 star years longer than average.
+* Assimilation (+3) - Assimilates non-robotic population as own after conquering a planet, while potentially stealing technology in the process.
+* Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
+* Disgusting (-3) - Race's habits or appearance are so unnaceptable to other races that race's attempts to do diplomacy are practically futile.
+* Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
+* Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
+* Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+Total trait points: 4
+
+### Greyans
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/greyan_race.png)
+
+Greyans are typically tall and slender, with long, graceful limbs and delicate features. Their grey skin is smooth and sleek, and it is said to shimmer in the light. They have large, almond-shaped eyes that are capable of seeing in a wide range of light levels, and they are highly perceptive and intuitive. 
+* Max radiation: high radiation
+* Troop power: 8
+* Leader lifespan: 110
+* Minimum leader population: 5
+* Growth: 20 star years
+
+
+Racial attributes (trait points):
+* Slow population growth (-2) - Population grows 50% slower than normally
+* Fast research (+2) - Fast research speed from scientist population.
+* Very long life span (+2) - Very long life span for leaders. Leaders live about 20 star years longer than average.
+* Slow metabolism (+0) - Leaders live a longer life due slower metabolism but troops fight with less power.
+* Poor war resilience (-1) - Population can sustain war 10 star years less without fatigue.
+* Handy (+2) - Whether it is due to anatomy or cognitive abilities, race exhibits unnatural handiness, benefiting production.
+* Low gravity being (-1) - Race is use to work in low gravity conditions. Working in normal or high gravity is much more challenging.
+* Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
+Total trait points: 4
+
+### Alteirians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/alteirian_race.png)
+
+Alteirians are a race of creatures that look a bit like floating octopus. They are main just body, mouth and eyes. Below the body there are seven tentacles. 
+* Max radiation: high radiation
+* Troop power: 8
+* Leader lifespan: 90
 * Minimum leader population: 4
-* Production: 100%
-* Mining: 100%
-* Research: 100%
-* Food production: 100%
-* Growth: 10 turns
-* Food require: 100%
-* Population limit: +1
-* Culture: 100%
-* Diplomacy bonus: 1
-* War resistance: 50
-* Rush: Credit
-* Start planet value: 100
-* Special: No starting planet, but starbase labs have higher research. One colony ship in realm produces one research point if not orbiting planet.
+* Growth: 10 star years
+
+
+Racial attributes (trait points):
+* Fast culture (+1) - Fast culture speed from artist population.
+* Fast research (+3) - Very fast research speed from scientist population.
+* Long life span (+1) - Long life span for leaders. Leaders live about 10 star years longer than average.
+* Poor war resilience (-1) - Population can sustain war 10 star years less without fatigue.
+* Zero gravity being (-3) - Race is use to work in zero gravity conditions. Working in low, normal or high gravity is much more challenging. Race has focus living on orbitals.
+* Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
+* Natural leaders (+1) - Race has more natural leaders, one less population is required for training a leader.
+Total trait points: 4
+
+### Mechions
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mechion_race.png)
+
+Mechions are a race of humanoid robot that resemble industrial machines. Heavy and sturdy looking mechanical creatures. 
+* Max radiation: high radiation
+* Troop power: 12
+* Leader lifespan: 2000
+* Minimum leader population: 5
+* Growth: never
+
+
+Racial attributes (trait points):
+* Robotic (+3) - Race is robotic. It makes it immune to some biological effects and leaders cannot die from old age.
+* Powered (+1) - Consumes energy credits instead of food at a rate of 1 credit per 4 population.
+* No heirs (-1) - Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
+* Constructed (+0) - Breeds by external process, where individuals are "constructed" in some way.
+* Slow culture (-1) - Slow culture speed from artist population.
+* Slow research (-2) - Slow research speed from scientist population.
+* Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+* Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
+* Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
+* Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+Total trait points: 4
+
