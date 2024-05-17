@@ -794,7 +794,7 @@ leaders start at level 2.
 Cost: Prod.:30 Metal:20 Mainte.: 0.25
 Happiness: +1 Fleet capacity: +2 Battle: +25%
 
-4. Iron colonization
+4. Volcanic colonization
  Improves planet suitability.
 
 
@@ -1407,7 +1407,7 @@ Star base component gives bonus when
 star base is being deployed.
 
 
-5. Carbon colonization
+5. Swamp colonization
  Improves planet suitability.
 
 
