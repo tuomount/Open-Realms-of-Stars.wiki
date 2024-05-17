@@ -22,6 +22,7 @@ Racial attributes (trait points):
 * Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
 * Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
 * Communal (+1) - Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
+
 Total trait points: 4
 
 ### Sporks
@@ -43,6 +44,7 @@ Racial attributes (trait points):
 * Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
 * Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
 * Communal (+1) - Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
+
 Total trait points: 4
 
 ### Teuthidaes
@@ -65,6 +67,7 @@ Racial attributes (trait points):
 * Weak (-2) - Race is weaker than usual. This weakness is negatively impacting it's combat abilities, as well as mining work.
 * Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
 * Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+
 Total trait points: 4
 
 ### Centaurs
@@ -88,6 +91,7 @@ Racial attributes (trait points):
 * Radiation intolerant (-1) - Race does not handle radiation well, and is able tolerate only very small levels of radiation on planets.
 * Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
 * Solitary (-1) - Race is not able to tolerate dense population. Maximum population is 2 lower than normally.
+
 Total trait points: 4
 
 ### Humans
@@ -107,6 +111,7 @@ Racial attributes (trait points):
 * Natural charm (+1) - Naturally charming, others just tend to like individuals of the race, which makes diplomacy easier for the race.
 * Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
 * Natural leaders (+1) - Race has more natural leaders, one less population is required for training a leader.
+
 Total trait points: 4
 
 ### Chiraloids
@@ -131,6 +136,7 @@ Racial attributes (trait points):
 * Impractical (-2) - Anatomy or cognitive abilities of the race negatively impact it's production capabilities.
 * Tolerate extreme radiation (+3) - Race is able to tolerate extremely high radiation on planets.
 * Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+
 Total trait points: 4
 
 ### Smaugirians
@@ -154,6 +160,7 @@ Racial attributes (trait points):
 * Solitary (-1) - Race is not able to tolerate dense population. Maximum population is 2 lower than normally.
 * Natural leaders (+1) - Race has more natural leaders, one less population is required for training a leader.
 * Quick learners (+2) - Leaders gain twice faster experience.
+
 Total trait points: 4
 
 ### Scaurians
@@ -178,6 +185,7 @@ Racial attributes (trait points):
 * Tolerate extreme radiation (+3) - Race is able to tolerate extremely high radiation on planets.
 * Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
 * Communal (+1) - Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
+
 Total trait points: 4
 
 ### Synthdroids
@@ -200,6 +208,7 @@ Racial attributes (trait points):
 * Eat less (+1) - Required sustenance (food) for population is 50% less than normal requirement.
 * Slow culture (-1) - Slow culture speed from artist population.
 * Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
+
 Total trait points: 4
 
 ### Homarians
@@ -225,6 +234,7 @@ Racial attributes (trait points):
 * High gravity being (+1) - Race is use to work in high gravity conditions. Working in normal or low gravity is much lighter.
 * Radiation intolerant (-1) - Race does not handle radiation well, and is able tolerate only very small levels of radiation on planets.
 * Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
+
 Total trait points: 4
 
 ### Lithorians
@@ -249,6 +259,7 @@ Racial attributes (trait points):
 * Tolerate extreme radiation (+3) - Race is able to tolerate extremely high radiation on planets.
 * Tolerate volcanic temperature (+1) - Race is able to tolerate volcanic temperature and lava on planets, but cold temperature causes problems.
 * Solitary (-1) - Race is not able to tolerate dense population. Maximum population is 2 lower than normally.
+
 Total trait points: 4
 
 ### Reborgians
@@ -276,6 +287,7 @@ Racial attributes (trait points):
 * Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
 * Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
 * Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+
 Total trait points: 4
 
 ### Greyans
@@ -299,6 +311,7 @@ Racial attributes (trait points):
 * Handy (+2) - Whether it is due to anatomy or cognitive abilities, race exhibits unnatural handiness, benefiting production.
 * Low gravity being (-1) - Race is use to work in low gravity conditions. Working in normal or high gravity is much more challenging.
 * Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
+
 Total trait points: 4
 
 ### Alteirians
@@ -321,6 +334,7 @@ Racial attributes (trait points):
 * Zero gravity being (-3) - Race is use to work in zero gravity conditions. Working in low, normal or high gravity is much more challenging. Race has focus living on orbitals.
 * Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
 * Natural leaders (+1) - Race has more natural leaders, one less population is required for training a leader.
+
 Total trait points: 4
 
 ### Mechions
@@ -346,5 +360,6 @@ Racial attributes (trait points):
 * Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
 * Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
 * Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+
 Total trait points: 4
 
