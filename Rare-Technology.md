@@ -2,7 +2,6 @@ Rare technology is something that needs to be found during the game. These can b
 
 ## Rare Combat technology
 
-
 ### Combat - 2
 
 1. Plasma cannon Mk1
