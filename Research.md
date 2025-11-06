@@ -684,7 +684,7 @@ Armor protects ship's hull from impacts.
 3. Jammer Mk1
 Cost: 3 Metal: 1
 Energy: 1
-Jammer: -5%
+Jammer: -10%
 
 Makes ship to harder to hit.
 
@@ -756,7 +756,7 @@ Happiness: +1 Damage: 6
 4. Jammer Mk2
 Cost: 4 Metal: 1
 Energy: 1
-Jammer: -10%
+Jammer: -20%
 
 Makes ship to harder to hit.
 
@@ -820,7 +820,7 @@ Armor protects ship's hull from impacts.
 3. Jammer Mk3
 Cost: 4 Metal: 1
 Energy: 1
-Jammer: -15%
+Jammer: -30%
 
 Makes ship to harder to hit.
 
@@ -919,7 +919,7 @@ Armor protects ship's hull from impacts.
 3. Jammer Mk4
 Cost: 5 Metal: 1
 Energy: 1
-Jammer: -20%
+Jammer: -40%
 
 Makes ship to harder to hit.
 
@@ -959,8 +959,22 @@ ship
 4. Minor orbital
 Cost: 3 Metal: 3
 Slots:3 Hull:3
-Size:Small Fleet capacity: 0.0
+Size:Minor Fleet capacity: 0.0
 Orbital, No engine, starbase components
+
+5. Spore Module
+Cost: 5 Metal: 5
+Energy: 1
+Spore module to start new population on new planet.
+Spores will automatically kill previous population on planet.
+
+
+5. Spore
+Cost: 3 Metal: 3
+Slots:2 Hull:2
+Size:Small Fleet capacity: 0.0
+Freighter, no weapons allowed. Cargo
+ship
 
 
 ### Hulls - 2
@@ -1348,6 +1362,12 @@ production.
 Cost: Prod.:20 Metal:20
 Mine: +1 Prod.: +1
 
+7. Advanced reservoir
+Advanced reservoir for increase water
+amount.
+Cost: Prod.:8 Metal:20 Mainte.: 0.25
+
+
 
 ### Improvements - 3
 
@@ -1453,6 +1473,12 @@ Massive blast furnace produces metal
 and production.
 Cost: Prod.:20 Metal:30
 Mine: +2 Prod.: +1
+
+8. Underground reservoir - one per planet
+Large underground reservoir for
+increase water amount.
+Cost: Prod.:20 Metal:30 Mainte.: 0.25
+
 
 
 ### Improvements - 6
@@ -1577,6 +1603,12 @@ for heat source for furnance
 Cost: Prod.:200 Metal:100
 Mine: +4 Prod.: +2
 
+6. Crust reservoir - one per planet
+Massive reservoir built in planet's
+crust.
+Cost: Prod.:30 Metal:40 Mainte.: 0.33
+
+
 
 ### Improvements - 10
 
@@ -1628,6 +1660,12 @@ Speed: 2 FTL: 2 Combat Speed: 1
 5. Fission source Mk2
 Cost: 3 Metal: 4
 Energy source: 5
+
+
+6. Solar drive
+Cost: 3 Metal: 3
+Energy source: 1
+Speed: 1 FTL: 1 Combat Speed: 1
 
 
 
