@@ -2,6 +2,7 @@ Rare technology is something that needs to be found during the game. These can b
 
 ## Rare Combat technology
 
+
 ### Combat - 2
 
 1. Plasma cannon Mk1
@@ -76,10 +77,10 @@ deflected with armor or shields.
 Cost: 15 Metal: 15
 Energy: 5
 Damage: 6 Range: 1
-Hit: 200%, Shield stops
+Hit: 200%, Multi dimension shield stops
 
 Short range weapon against armor and hull.
-If target has any shield gravity ripper is deflected.
+Declines regular shield twice as fast.
 
 
 
@@ -113,10 +114,10 @@ deflected with armor or shields.
 Cost: 16 Metal: 15
 Energy: 5
 Damage: 8 Range: 1
-Hit: 200%, Shield stops
+Hit: 200%, Multi dimension shield stops
 
 Short range weapon against armor and hull.
-If target has any shield gravity ripper is deflected.
+Declines regular shield twice as fast.
 
 
 
@@ -150,10 +151,10 @@ deflected with armor or shields.
 Cost: 16 Metal: 16
 Energy: 5
 Damage: 10 Range: 1
-Hit: 200%, Shield stops
+Hit: 200%, Multi dimension shield stops
 
 Short range weapon against armor and hull.
-If target has any shield gravity ripper is deflected.
+Declines regular shield twice as fast.
 
 
 ## Rare Defense technology
@@ -183,8 +184,8 @@ Organic armor repairs itself during combat if it has energy.
 
 1. Distortion shield Mk1
 Cost: 7 Metal: 2
-Energy: 3
-Shield value: 3 Jammer: -5%
+Energy: 2
+Shield value: 3 Jammer: -10%
 
 Distortion shield works as a shield
 and jammer making hitting more difficult.
@@ -203,8 +204,8 @@ Armor protects ship's hull from impacts.
 
 2. Distortion shield Mk2
 Cost: 8 Metal: 3
-Energy: 3
-Shield value: 4 Jammer: -10%
+Energy: 2
+Shield value: 4 Jammer: -20%
 
 Distortion shield works as a shield
 and jammer making hitting more difficult.
@@ -225,11 +226,11 @@ Organic armor repairs itself during combat if it has energy.
 1. Multi-dimension shield
 Cost: 18 Metal: 5
 Energy: 5
-Shield value: 7 Jammer: -10%
+Shield value: 7 Jammer: -20%
 
 Multi-dimension shield works as a shield
 and jammer making hitting more difficult.
-Also protects against tractor beam and ascension portal.
+Also protects against tractor beam and gravity ripper.
 
 
 
@@ -237,8 +238,8 @@ Also protects against tractor beam and ascension portal.
 
 1. Distortion shield Mk3
 Cost: 9 Metal: 4
-Energy: 4
-Shield value: 5 Jammer: -15%
+Energy: 3
+Shield value: 5 Jammer: -30%
 
 Distortion shield works as a shield
 and jammer making hitting more difficult.
@@ -283,7 +284,8 @@ when overloaded in combat.
 Cost: 8 Metal: 9
 Energy: 1
 Repair module for fixing armor and hull damage
-when overloaded in combat.Armor value: 2
+when overloaded in combat.
+Armor value: 2
 
 
 
@@ -293,7 +295,8 @@ when overloaded in combat.Armor value: 2
 Cost: 8 Metal: 9
 Energy: 1
 Repair module for fixing armor and hull damage
-when overloaded in combat.Armor value: 4
+when overloaded in combat.
+Armor value: 4
 
 
 ## Rare Planetary Improvement technology
@@ -322,21 +325,11 @@ Cost: Prod.:30 Metal:30
 Prod.: +1 Cred.: +1
 
 
-### Improvements - 7
-
-1. Starbase ascension portal
-Cost: 40 Metal: 40
-Energy: 8
-
-Star base component gives bonus when
-star base is being deployed.
-
-
-
 ### Improvements - 9
 
-1. Planetary ascension portal
+1. Planetary ascension portal - one per planet
 Creates ascension portal near planet.
+Can be only built on ascension planet.
 Cost: Prod.:120 Metal:160
 Happiness: +2
 
@@ -376,42 +369,14 @@ Energy source: 17
 
 
 
-### Electronics - 4
+### Electronics - 7
 
-1. Ascension portal scanner Mk1
-Cost: 3 Metal: 2
-Energy: 1
-Range: 4 Cloak detection: 20 %
+1. Orbital ascension portal
+Cost: 40 Metal: 40
+Energy: 8
 
-Scanner range is how long scanner can see.
-Cloaked detection is on adjecents sectors and
-will drop by distance.
-
-
-
-### Electronics - 6
-
-1. Ascension portal scanner Mk2
-Cost: 3 Metal: 2
-Energy: 1
-Range: 5 Cloak detection: 40 %
-
-Scanner range is how long scanner can see.
-Cloaked detection is on adjecents sectors and
-will drop by distance.
-
-
-
-### Electronics - 8
-
-1. Ascension portal scanner Mk3
-Cost: 3 Metal: 2
-Energy: 1
-Range: 5 Cloak detection: 40 %
-
-Scanner range is how long scanner can see.
-Cloaked detection is on adjecents sectors and
-will drop by distance.
+Star base component gives bonus when
+star base is being deployed.
 
 
 
