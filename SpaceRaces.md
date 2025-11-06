@@ -70,6 +70,31 @@ Racial attributes (trait points):
 
 Total trait points: 4
 
+### Fernids
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/fernid_race.png)
+
+Fernids are tree like creatures. They have two branch functioning as hands and roots working as legs.
+* Max radiation: low radiation
+* Troop power: 13
+* Leader lifespan: 100
+* Minimum leader population: 5
+* Growth: 10 star years
+
+
+Racial attributes (trait points):
+* Photosynthesis (+2) - Requires water to survive, does not require food survive. Can built more water supplies.
+* Impractical (-2) - Anatomy or cognitive abilities of the race negatively impact it's production capabilities.
+* Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
+* Very long life span (+2) - Very long life span for leaders. Leaders live about 20 star years longer than average.
+* Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+* Slow learners (-2) - Leaders gain only half of experience.
+* Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
+* Tolerate hot temperature (+1) - Race is able to tolerate hot temperature on planets.
+* High gravity being (+1) - Race is use to work in high gravity conditions. Working in normal or low gravity is much lighter.
+
+Total trait points: 4
+
 ### Centaurs
 
 ![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/centaur_race.png)
@@ -127,7 +152,7 @@ Chiraloids are creatures that are distinguished by their four arms and two legs.
 
 
 Racial attributes (trait points):
-* Radiosynthesis (+3) - Required sustenance (food) for population is reduced by 1 per existing population up to planet's radiation points.
+* Radiosynthesis (+3) - Required sustenance (food) for population is covered by 1 per existing population up to planet's radiation level.
 * Slow population growth (-2) - Population grows 50% slower than normally
 * Very long life span (+2) - Very long life span for leaders. Leaders live about 20 star years longer than average.
 * Excellent war resilience (+2) - Population can sustain war 20 extra star years longer without fatigue.
@@ -203,11 +228,38 @@ Synthdroids are a race of artificial beings that are designed to resemble human 
 Racial attributes (trait points):
 * Robotic (+3) - Race is robotic. It makes it immune to some biological effects and leaders cannot die from old age.
 * No heirs (-1) - Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
-* Constructed (+0) - Breeds by external process, where individuals are "constructed" in some way.
+* Constructed (-2) - Breeds by external process, where individuals are "constructed" in some way.
 * Mercantile (+1) - Receives +1 additional credit from each credit-producing building and 50% more from trade routes.
-* Eat less (+1) - Required sustenance (food) for population is 50% less than normal requirement.
+* Eat less (+3) - Required sustenance (food) for population is 50% less than normal requirement.
 * Slow culture (-1) - Slow culture speed from artist population.
 * Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
+
+Total trait points: 4
+
+### Mycolians
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/mushroom.png)
+
+Mycolians are mushroom like creatures which have snail like eyes and two tenctacles. They have tall body with sliding capability on they lower part. On top of their body they have a cap like feature.
+* Max radiation: high radiation
+* Troop power: 10
+* Leader lifespan: 90
+* Minimum leader population: 5
+* Growth: 10 star years
+
+
+Racial attributes (trait points):
+* Slow learners (-2) - Leaders gain only half of experience.
+* Long life span (+1) - Long life span for leaders. Leaders live about 10 star years longer than average.
+* Photosynthesis (+2) - Requires water to survive, does not require food survive. Can built more water supplies.
+* Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+* Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
+* Intolerate cold temperature (-1) - Race is unable to tolerate cold temperature on planets.
+* Slow culture (-1) - Slow culture speed from artist population.
+* Communal (+1) - Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
+* No heirs (-1) - Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
+* Spore colonization (+2) - Race spreads only with uncrewed colonize ship which contains seeds to start new life at target planet.
+* Excellent war resilience (+2) - Population can sustain war 20 extra star years longer without fatigue.
 
 Total trait points: 4
 
@@ -276,11 +328,11 @@ Reborgians are a race of cyborgs that are created by combining organic organisms
 
 Racial attributes (trait points):
 * No heirs (-1) - Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
-* Eat less (+1) - Required sustenance (food) for population is 50% less than normal requirement.
+* Eat less (+3) - Required sustenance (food) for population is 50% less than normal requirement.
 * Slow population growth (-2) - Population grows 50% slower than normally
-* Fixed maximum population growth (-2) - Population grows always with fixed speed.
+* Fixed maximum population growth (-4) - Population grows always with fixed speed.
 * Slow culture (-1) - Slow culture speed from artist population.
-* Cyborg life span (+3) - Cyborgs live exceptionally long life, since those can be repaired.. Leaders live about 70 star years longer than average.
+* Cyborg life span (+3) - Cyborgs live exceptionally long life, since those can be repaired. Leaders live about 70 star years longer than average.
 * Assimilation (+3) - Assimilates non-robotic population as own after conquering a planet, while potentially stealing technology in the process.
 * Good war resilience (+1) - Population can sustain war 10 extra star years longer without fatigue.
 * Disgusting (-3) - Race's habits or appearance are so unnaceptable to other races that race's attempts to do diplomacy are practically futile.
@@ -328,7 +380,7 @@ Alteirians are a race of creatures that look a bit like floating octopus. They a
 
 Racial attributes (trait points):
 * Fast culture (+1) - Fast culture speed from artist population.
-* Fast research (+3) - Very fast research speed from scientist population.
+* Very fast research (+3) - Very fast research speed from scientist population.
 * Long life span (+1) - Long life span for leaders. Leaders live about 10 star years longer than average.
 * Poor war resilience (-1) - Population can sustain war 10 star years less without fatigue.
 * Zero gravity being (-3) - Race is use to work in zero gravity conditions. Working in low, normal or high gravity is much more challenging. Race has focus living on orbitals.
@@ -353,9 +405,8 @@ Racial attributes (trait points):
 * Robotic (+3) - Race is robotic. It makes it immune to some biological effects and leaders cannot die from old age.
 * Powered (+1) - Consumes energy credits instead of food at a rate of 1 credit per 4 population.
 * No heirs (-1) - Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
-* Constructed (+0) - Breeds by external process, where individuals are "constructed" in some way.
+* Constructed (-2) - Breeds by external process, where individuals are "constructed" in some way.
 * Slow culture (-1) - Slow culture speed from artist population.
-* Slow research (-2) - Slow research speed from scientist population.
 * Repulsive (-1) - Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
 * Strong (+2) - Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
 * Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
