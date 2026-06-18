@@ -1,385 +1,264 @@
-# Space Race Traits
-### Tolerate hot temperature (TOLERATE_HOT) - Cost: +1
- * Group: Temperature
- * Description: Race is able to tolerate hot temperature on planets.
+GovTraits loaded: 41
+# Government Traits
+### High leader hiring cost (HIGH_LEADER_HIRING_COST) - Cost: -1
+ * Group: Leaders
+ * Description: Leader hiring cost 12 credits
  * Conflicts with following:
-    * TOLERATE_LAVA
-    * INTOLERATE_HOT
+    * LOW_LEADER_HIRING_COST
+    * VERY_LOW_LEADER_HIRING_COST
 
-### Slow learners (SLOW_LEARNERS) - Cost: -2
- * Group: Community
- * Description: Leaders gain only half of experience.
+### Business oriented (BUSINESS_ORIENTED) - Cost: +2
+ * Group: Trading
+ * Description: Trading creates two extra credits
  * Conflicts with following:
-    * QUICK_LEARNERS
+    * MERCANTILE
 
-### Slow metabolism (SLOW_METABOLISM) - Cost: 0
- * Group: Metabolism
- * Description: Leaders live a longer life due slower metabolism but troops fight with less power.
+### Reign period short (REIGN_SHORT) - Cost: -1
+ * Group: Ruler
+ * Description: Ruler is in reign 20 star years.
  * Conflicts with following:
-    * CONSTRUCTED_POP
+    * REIGN_LONG
+    * REIGN_LIFE_TIME
 
-### Fast food production (FAST_FOOD_PROD) - Cost: +2
- * Group: Skills
- * Description: Farmers work 100% faster than regular farmers.
+### Diplomatic (DIPLOMATIC) - Cost: +2
+ * Group: Diplomacy
+ * Description: +2 diplomacy
  * Conflicts with following:
-    * ENERGY_POWERED
-    * LITHOVORIC
+    * POLITICAL
+    * RUDE
 
-### Fast population growth (FAST_GROWTH) - Cost: +2
- * Group: Reproduction
- * Description: Population grows 150% faster than normally
+### Very low leader hiring cost (VERY_LOW_LEADER_HIRING_COST) - Cost: +2
+ * Group: Leaders
+ * Description: Leader hiring cost 6 credits
  * Conflicts with following:
-    * SLOW_GROWTH
-    * CONSTRUCTED_POP
-    * FIXED_GROWTH
-    * LIMITED_GROWTH
+    * HIGH_LEADER_HIRING_COST
+    * LOW_LEADER_HIRING_COST
 
-### Tolerate extreme radiation (TOLERATE_EXTREME_RADIATION) - Cost: +3
- * Group: Radiation
- * Description: Race is able to tolerate extremely high radiation on planets.
+### Industrial (INDUSTRIAL) - Cost: +1
+ * Group: Production bonus
+ * Description: Extra production when planet has 4 or more population.
+
+### Ruler assasination possible (RULER_ASSASINATION) - Cost: -1
+ * Group: Ruler
+ * Description: Power hunger leaders can assinate ruler.
+
+### Political (POLITICAL) - Cost: +1
+ * Group: Diplomacy
+ * Description: +1 for diplomacy
  * Conflicts with following:
-    * TOLERATE_NO_RADIATION
-    * TOLERATE_HIGH_RADIATION
+    * DIPLOMATIC
+    * RUDE
 
-### Intolerate hot temperature (INTOLERATE_HOT) - Cost: -1
- * Group: Temperature
- * Description: Race is unable to tolerate hot temperature on planets.
+### Very high leader pool size (VERY_HIGH_LEADER_POOL_SIZE) - Cost: +2
+ * Group: Leaders
+ * Description: Optimal amount leaders is 12.
  * Conflicts with following:
-    * TOLERATE_LAVA
-    * TOLERATE_HOT
+    * HIGH_LEADER_POOL_SIZE
+    * LOW_LEADER_POOL_SIZE
 
-### Natural leaders (NATURAL_LEADERS) - Cost: +1
- * Group: Community
- * Description: Race has more natural leaders, one less population is required for training a leader.
-
-### Impractical (IMPRACTICAL) - Cost: -2
- * Group: Skills
- * Description: Anatomy or cognitive abilities of the race negatively impact it's production capabilities.
+### Low corruption (LOW_CORRUPTION) - Cost: +1
+ * Group: Leaders
+ * Description: Leaders get corruption less likely.
  * Conflicts with following:
-    * HANDY
+    * HIGH_CORRUPTION
+    * SINGLE_MIND
 
-### Tolerate cold temperature (TOLERATE_COLD) - Cost: +1
- * Group: Temperature
- * Description: Race is able to tolerate cold temperature on planets.
+### Technology focused (TECHNOLOGY_FOCUSED) - Cost: +2
+ * Group: Production bonus
+ * Description: Two extra research points when planet has 4 or more population.
  * Conflicts with following:
-    * TOLERATE_LAVA
-    * INTOLERATE_COLD
+    * RESEARCH_ORIENTED
 
-### Radiosynthesis (RADIOSYNTHESIS) - Cost: +3
- * Group: Metabolism
- * Description: Required sustenance (food) for population is covered by 1 per existing population up to planet's radiation level.
+### Low leader pool size (LOW_LEADER_POOL_SIZE) - Cost: -1
+ * Group: Leaders
+ * Description: Optimal amount leaders is 6.
  * Conflicts with following:
-    * PHOTOSYNTHESIS
-    * ENERGY_POWERED
-    * LITHOVORIC
-    * FAST_FOOD_PROD
+    * HIGH_LEADER_POOL_SIZE
+    * VERY_HIGH_LEADER_POOL_SIZE
 
-### Very long life span (VERY_LONG_LIFE_SPAN) - Cost: +2
- * Group: Life span
- * Description: Very long life span for leaders. Leaders live about 20 star years longer than average.
+### Low leader hiring cost (LOW_LEADER_HIRING_COST) - Cost: +1
+ * Group: Leaders
+ * Description: Leader hiring cost 8 credits
  * Conflicts with following:
-    * LONG_LIFE_SPAN
-    * SHORT_LIFE_SPAN
-    * CYBORG_LIFE_SPAN
-    * ROBOTIC
+    * HIGH_LEADER_HIRING_COST
+    * VERY_LOW_LEADER_HIRING_COST
 
-### Low gravity being (LOW_GRAVITY_BEING) - Cost: -1
- * Group: Gravity
- * Description: Race is use to work in low gravity conditions. Working in normal or high gravity is much more challenging.
+### Happy population (HAPPY) - Cost: +1
+ * Group: Happiness
+ * Description: Population are generally happy with government.
  * Conflicts with following:
-    * HIGH_GRAVITY_BEING
-    * ZERO_GRAVITY_BEING
+    * UNHAPPY
+    * EXTRA_HAPPY
+    * SINGLE_MIND
 
-### Fixed maximum population growth (FIXED_GROWTH) - Cost: -4
- * Group: Reproduction
- * Description: Population grows always with fixed speed.
+### High fleet capacity (HIGH_FLEET_CAPACITY) - Cost: +1
+ * Group: Fleet capacity
+ * Description: Fleet capacity 4
  * Conflicts with following:
-    * CONSTRUCTED_POP
-    * FAST_GROWTH
-    * LIMITED_GROWTH
+    * VERY_LOW_FLEET_CAPACITY
+    * LOW_FLEET_CAPACITY
 
-### Long life span (LONG_LIFE_SPAN) - Cost: +1
- * Group: Life span
- * Description: Long life span for leaders. Leaders live about 10 star years longer than average.
- * Conflicts with following:
-    * SHORT_LIFE_SPAN
-    * VERY_LONG_LIFE_SPAN
-    * CYBORG_LIFE_SPAN
-    * ROBOTIC
+### Increased chance for heir being born (CHANCE_FOR_HEIR_BORN) - Cost: +1
+ * Group: Ruler
+ * Description: There is extra chance for heir being born.
 
-### Eat less (EAT_LESS) - Cost: +3
- * Group: Metabolism
- * Description: Required sustenance (food) for population is 50% less than normal requirement.
+### War happy (WAR_HAPPY) - Cost: +2
+ * Group: Happiness
+ * Description: One extra happiness if realm is in war.
  * Conflicts with following:
-    * ENERGY_POWERED
-    * PHOTOSYNTHESIS
+    * SINGLE_MIND
 
-### Slow population growth (SLOW_GROWTH) - Cost: -2
- * Group: Reproduction
- * Description: Population grows 50% slower than normally
+### Tolerant for war (TOLERANT_FOR_WAR) - Cost: +1
+ * Group: Happiness
+ * Description: Single war does not cause unhappiness.
  * Conflicts with following:
-    * FAST_GROWTH
-    * CONSTRUCTED_POP
+    * WEAKNESS_FOR_WAR
+    * ENDURE_WAR
+    * SINGLE_MIND
 
-### Photosynthesis (PHOTOSYNTHESIS) - Cost: +2
- * Group: Metabolism
- * Description: Requires water to survive, does not require food survive. Can built more water supplies.
- * Conflicts with following:
-    * LITHOVORIC
-    * FAST_FOOD_PROD
-    * ENERGY_POWERED
-    * RADIOSYNTHESIS
-    * EAT_LESS
+### Xeno phobic (XENO_PHOBIC) - Cost: -1
+ * Group: Other
+ * Description: Deny hiring leaders from other realms. No other space race can be the ruler.
 
-### Cyborg life span (CYBORG_LIFE_SPAN) - Cost: +3
- * Group: Life span
- * Description: Cyborgs live exceptionally long life, since those can be repaired. Leaders live about 70 star years longer than average.
- * Conflicts with following:
-    * LONG_LIFE_SPAN
-    * SHORT_LIFE_SPAN
-    * VERY_LONG_LIFE_SPAN
-    * ROBOTIC
+### Agricultural oriented (AGRICULTURAL_ORIENTED) - Cost: +1
+ * Group: Production bonus
+ * Description: Extra food production when planet has 4 or more population.
 
-### Solitary (SOLITARY) - Cost: -1
- * Group: Community
- * Description: Race is not able to tolerate dense population. Maximum population is 2 lower than normally.
- * Conflicts with following:
-    * COMMUNAL
+### Credit rush (CREDIT_RUSH) - Cost: +1
+ * Group: Rushing
+ * Description: Rush projects with credit.
 
-### Repulsive (REPULSIVE) - Cost: -1
- * Group: Physical
- * Description: Be it because of it's bad looks or habits, others tend to dislike the race. Diplomacy suffers as a consequence.
+### Reign period long (REIGN_LONG) - Cost: 0
+ * Group: Ruler
+ * Description: Ruler is in reign 60 star years.
  * Conflicts with following:
-    * NATURAL_CHARM
-    * DISGUSTING
+    * REIGN_SHORT
+    * REIGN_LIFE_TIME
+
+### Rude (RUDE) - Cost: -1
+ * Group: Diplomacy
+ * Description: -1 for diplomacy
+ * Conflicts with following:
+    * DIPLOMATIC
+    * POLITICAL
+
+### Armed freighter (ARMED_FREIGHTERS) - Cost: +2
+ * Group: Other
+ * Description: Single weapon is allowed in freighter. Other realm still consideres them as unarmed.
+
+### Governor happiness (GOVERNOR_HAPPINESS) - Cost: +1
+ * Group: Happiness
+ * Description: Governor on planet automatically gives extra happiness.
+ * Conflicts with following:
+    * SINGLE_MIND
+
+### High leader pool size (HIGH_LEADER_POOL_SIZE) - Cost: +1
+ * Group: Leaders
+ * Description: Optimal amount leaders is 10.
+ * Conflicts with following:
+    * LOW_LEADER_POOL_SIZE
+    * VERY_HIGH_LEADER_POOL_SIZE
+
+### Population rush (POPULATION_RUSH) - Cost: +1
+ * Group: Rushing
+ * Description: Rush projects with population.
+
+### Unhappy population (UNHAPPY) - Cost: -1
+ * Group: Happiness
+ * Description: Population are generally unhappy with government.
+ * Conflicts with following:
+    * HAPPY
+    * EXTRA_HAPPY
+    * SINGLE_MIND
+
+### Tax oriented (TAX_ORIENTED) - Cost: +1
+ * Group: Production bonus
+ * Description: Extra credit when planet has 4 or more population.
+
+### High corruption (HIGH_CORRUPTION) - Cost: -1
+ * Group: Leaders
+ * Description: Leaders get corruption much more likely.
+ * Conflicts with following:
+    * LOW_CORRUPTION
+    * SINGLE_MIND
+
+### Very low fleet capacity (VERY_LOW_FLEET_CAPACITY) - Cost: -2
+ * Group: Fleet capacity
+ * Description: Fleet capacity 1
+ * Conflicts with following:
+    * LOW_FLEET_CAPACITY
+    * HIGH_FLEET_CAPACITY
 
 ### Mercantile (MERCANTILE) - Cost: +1
- * Group: Skills
- * Description: Receives +1 additional credit from each credit-producing building and 50% more from trade routes.
-
-### Weak war resilience (WEAK_WAR_RESILIENCE) - Cost: -2
- * Group: War resilience
- * Description: Population can sustain war 20 star years less without fatigue.
+ * Group: Trading
+ * Description: Trading creates extra credit
  * Conflicts with following:
-    * GOOD_WAR_RESILIENCE
-    * EXCELLENT_WAR_RESILIENCE
-    * POOR_WAR_RESILIENCE
+    * BUSINESS_ORIENTED
 
-### Robotic (ROBOTIC) - Cost: +3
- * Group: Special
- * Description: Race is robotic. It makes it immune to some biological effects and leaders cannot die from old age.
+### Extra happy population (EXTRA_HAPPY) - Cost: +2
+ * Group: Happiness
+ * Description: Population are generally really happy with government.
  * Conflicts with following:
-    * LONG_LIFE_SPAN
-    * SHORT_LIFE_SPAN
-    * VERY_LONG_LIFE_SPAN
-    * CYBORG_LIFE_SPAN
+    * HAPPY
+    * UNHAPPY
+    * SINGLE_MIND
 
-### Lithovoric (LITHOVORIC) - Cost: 0
- * Group: Metabolism
- * Description: Eats minerals instead of food. This life-long bond with earth consquently results in talent for mining.
+### Mining oriented (MINING_ORIENTED) - Cost: +1
+ * Group: Production bonus
+ * Description: Extra metal when planet has 4 or more population.
+
+### Single mind (SINGLE_MIND) - Cost: +3
+ * Group: Happiness
+ * Description: No effects from happiness.
  * Conflicts with following:
-    * ENERGY_POWERED
-    * FAST_FOOD_PROD
-    * PHOTOSYNTHESIS
-    * RADIOSYNTHESIS
+    * WAR_HAPPY
+    * GOVERNOR_HAPPINESS
+    * UNHAPPY
+    * HAPPY
+    * EXTRA_HAPPY
+    * WEAKNESS_FOR_WAR
+    * TOLERANT_FOR_WAR
+    * ENDURE_WAR
+    * HIGH_CORRUPTION
+    * LOW_CORRUPTION
 
-### Massive size (MASSIVE_SIZE) - Cost: +3
- * Group: Physical
- * Description: Massive size, that ships are more robust and leaders live a longer life.
-
-### Powered (ENERGY_POWERED) - Cost: +1
- * Group: Metabolism
- * Description: Consumes energy credits instead of food at a rate of 1 credit per 4 population.
+### Weakness for war (WEAKNESS_FOR_WAR) - Cost: -2
+ * Group: Happiness
+ * Description: War causes unhappiness much faster.
  * Conflicts with following:
-    * LITHOVORIC
-    * FAST_FOOD_PROD
-    * PHOTOSYNTHESIS
-    * RADIOSYNTHESIS
-    * EAT_LESS
+    * TOLERANT_FOR_WAR
+    * ENDURE_WAR
+    * SINGLE_MIND
 
-### Fast culture (FAST_CULTURE) - Cost: +1
- * Group: Skills
- * Description: Fast culture speed from artist population.
+### Reign period life time (REIGN_LIFE_TIME) - Cost: +1
+ * Group: Ruler
+ * Description: Ruler is in reign for a life.
  * Conflicts with following:
-    * SLOW_CULTURE
+    * REIGN_SHORT
+    * REIGN_LONG
 
-### Very fast research (VERY_FAST_RESEARCH) - Cost: +3
- * Group: Skills
- * Description: Very fast research speed from scientist population.
+### Low fleet capacity (LOW_FLEET_CAPACITY) - Cost: -1
+ * Group: Fleet capacity
+ * Description: Fleet capacity 2
  * Conflicts with following:
-    * SLOW_RESEARCH
-    * FAST_RESEARCH
+    * VERY_LOW_FLEET_CAPACITY
+    * HIGH_FLEET_CAPACITY
 
-### Quick learners (QUICK_LEARNERS) - Cost: +2
- * Group: Community
- * Description: Leaders gain twice faster experience.
+### Endure war (ENDURE_WAR) - Cost: +2
+ * Group: Happiness
+ * Description: Two wars does not cause unhappiness.
  * Conflicts with following:
-    * SLOW_LEARNERS
+    * WEAKNESS_FOR_WAR
+    * TOLERANT_FOR_WAR
+    * SINGLE_MIND
 
-### Disgusting (DISGUSTING) - Cost: -3
- * Group: Physical
- * Description: Race's habits or appearance are so unnaceptable to other races that race's attempts to do diplomacy are practically futile.
+### Culture oriented (CULTURE_ORIENTED) - Cost: +1
+ * Group: Production bonus
+ * Description: Extra culture point when planet has 4 or more population.
+
+### Research oriented (RESEARCH_ORIENTED) - Cost: +1
+ * Group: Production bonus
+ * Description: Extra research point when planet has 4 or more population.
  * Conflicts with following:
-    * NATURAL_CHARM
-    * REPULSIVE
-
-### Tolerate high radiation (TOLERATE_HIGH_RADIATION) - Cost: +2
- * Group: Radiation
- * Description: Race is able to tolerate high radiation on planets.
- * Conflicts with following:
-    * TOLERATE_NO_RADIATION
-    * TOLERATE_EXTREME_RADIATION
-
-### Constructed (CONSTRUCTED_POP) - Cost: -2
- * Group: Reproduction
- * Description: Breeds by external process, where individuals are "constructed" in some way.
- * Conflicts with following:
-    * SLOW_GROWTH
-    * FAST_GROWTH
-    * FIXED_GROWTH
-    * LIMITED_GROWTH
-    * SLOW_METABOLISM
-
-### Short life span (SHORT_LIFE_SPAN) - Cost: -1
- * Group: Life span
- * Description: Short life span for leaders. Leaders live about 10 star years below average.
- * Conflicts with following:
-    * LONG_LIFE_SPAN
-    * VERY_LONG_LIFE_SPAN
-    * CYBORG_LIFE_SPAN
-    * ROBOTIC
-
-### High gravity being (HIGH_GRAVITY_BEING) - Cost: +1
- * Group: Gravity
- * Description: Race is use to work in high gravity conditions. Working in normal or low gravity is much lighter.
- * Conflicts with following:
-    * LOW_GRAVITY_BEING
-    * ZERO_GRAVITY_BEING
-
-### Intolerate cold temperature (INTOLERATE_COLD) - Cost: -1
- * Group: Temperature
- * Description: Race is unable to tolerate cold temperature on planets.
- * Conflicts with following:
-    * TOLERATE_COLD
-
-### Slow culture (SLOW_CULTURE) - Cost: -1
- * Group: Skills
- * Description: Slow culture speed from artist population.
- * Conflicts with following:
-    * FAST_CULTURE
-
-### Assimilation (ASSIMILATION) - Cost: +3
- * Group: Special
- * Description: Assimilates non-robotic population as own after conquering a planet, while potentially stealing technology in the process.
-
-### Radiation intolerant (TOLERATE_NO_RADIATION) - Cost: -1
- * Group: Radiation
- * Description: Race does not handle radiation well, and is able tolerate only very small levels of radiation on planets.
- * Conflicts with following:
-    * TOLERATE_HIGH_RADIATION
-    * TOLERATE_EXTREME_RADIATION
-
-### Fast research (FAST_RESEARCH) - Cost: +2
- * Group: Skills
- * Description: Fast research speed from scientist population.
- * Conflicts with following:
-    * SLOW_RESEARCH
-    * VERY_FAST_RESEARCH
-
-### Weak (WEAK) - Cost: -2
- * Group: Physical
- * Description: Race is weaker than usual. This weakness is negatively impacting it's combat abilities, as well as mining work.
- * Conflicts with following:
-    * STRONG
-
-### Natural charm (NATURAL_CHARM) - Cost: +1
- * Group: Physical
- * Description: Naturally charming, others just tend to like individuals of the race, which makes diplomacy easier for the race.
- * Conflicts with following:
-    * REPULSIVE
-    * DISGUSTING
-
-### Stealthy (STEALTHY) - Cost: +2
- * Group: Skills
- * Description: Natural aptitude towards stealthy movement and actions. Race's ships have 10% cloaking, sharing this trait with their constructors.
-
-### Communal (COMMUNAL) - Cost: +1
- * Group: Community
- * Description: Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
- * Conflicts with following:
-    * SOLITARY
-
-### Good war resilience (GOOD_WAR_RESILIENCE) - Cost: +1
- * Group: War resilience
- * Description: Population can sustain war 10 extra star years longer without fatigue.
- * Conflicts with following:
-    * EXCELLENT_WAR_RESILIENCE
-    * POOR_WAR_RESILIENCE
-    * WEAK_WAR_RESILIENCE
-
-### Poor war resilience (POOR_WAR_RESILIENCE) - Cost: -1
- * Group: War resilience
- * Description: Population can sustain war 10 star years less without fatigue.
- * Conflicts with following:
-    * GOOD_WAR_RESILIENCE
-    * EXCELLENT_WAR_RESILIENCE
-    * WEAK_WAR_RESILIENCE
-
-### Limited maximum population growth (LIMITED_GROWTH) - Cost: -1
- * Group: Reproduction
- * Description: Population growth is limited.
- * Conflicts with following:
-    * CONSTRUCTED_POP
-    * FIXED_GROWTH
-    * FAST_GROWTH
-
-### Handy (HANDY) - Cost: +2
- * Group: Skills
- * Description: Whether it is due to anatomy or cognitive abilities, race exhibits unnatural handiness, benefiting production.
- * Conflicts with following:
-    * IMPRACTICAL
-
-### Tolerate volcanic temperature (TOLERATE_LAVA) - Cost: +1
- * Group: Temperature
- * Description: Race is able to tolerate volcanic temperature and lava on planets, but cold temperature causes problems.
- * Conflicts with following:
-    * TOLERATE_COLD
-    * TOLERATE_HOT
-    * INTOLERATE_HOT
-
-### Zero gravity being (ZERO_GRAVITY_BEING) - Cost: -3
- * Group: Gravity
- * Description: Race is use to work in zero gravity conditions. Working in low, normal or high gravity is much more challenging. Race has focus living on orbitals.
- * Conflicts with following:
-    * HIGH_GRAVITY_BEING
-    * LOW_GRAVITY_BEING
-
-### No heirs (NO_HEIRS) - Cost: -1
- * Group: Reproduction
- * Description: Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
-
-### Slow research (SLOW_RESEARCH) - Cost: -2
- * Group: Skills
- * Description: Slow research speed from scientist population.
- * Conflicts with following:
-    * FAST_RESEARCH
-    * VERY_FAST_RESEARCH
-
-### Spore colonization (SPORE_COLONIZATION) - Cost: +2
- * Group: Special
- * Description: Race spreads only with uncrewed colonize ship which contains seeds to start new life at target planet.
-
-### Excellent war resilience (EXCELLENT_WAR_RESILIENCE) - Cost: +2
- * Group: War resilience
- * Description: Population can sustain war 20 extra star years longer without fatigue.
- * Conflicts with following:
-    * GOOD_WAR_RESILIENCE
-    * POOR_WAR_RESILIENCE
-    * WEAK_WAR_RESILIENCE
-
-### Strong (STRONG) - Cost: +2
- * Group: Physical
- * Description: Unnaturally strong for it's size. Race's troops are more powerful and mining minerals is easier.
- * Conflicts with following:
-    * WEAK
+    * TECHNOLOGY_FOCUSED
 
