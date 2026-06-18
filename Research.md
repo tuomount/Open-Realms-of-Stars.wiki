@@ -591,6 +591,573 @@ Orbital bombs: 75% hit chance
 Conventional bombs which do not cause diplomatic issues.
 
 
+
+### Combat - 11
+
+1. Phasors Mk1
+Cost: 8 Metal: 4
+Energy: 3
+Damage: 11 Range: 2
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk1
+Cost: 6 Metal: 6
+Energy: 3
+Damage: 11 Range: 3
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk11
+Cost: 8 Metal: 6
+Energy: 3
+Damage: 11 Range: 3
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Callisto multicannon Mk1
+Cost: 5 Metal: 5
+Damage: 11 Range: 1
+Hit: 80%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk9
+Cost: 10 Metal: 4
+Shield damage: 11 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk9
+Cost: 4 Metal: 6
+Damage: 11 Range: 4
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+
+### Combat - 12
+
+1. Phasors Mk2
+Cost: 8 Metal: 4
+Energy: 3
+Damage: 12 Range: 2
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk2
+Cost: 6 Metal: 6
+Energy: 3
+Damage: 12 Range: 3
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk12
+Cost: 9 Metal: 6
+Energy: 3
+Damage: 12 Range: 3
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Callisto multicannon Mk2
+Cost: 5 Metal: 5
+Damage: 12 Range: 1
+Hit: 85%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk10
+Cost: 10 Metal: 4
+Shield damage: 12 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk10
+Cost: 4 Metal: 7
+Damage: 12 Range: 4
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+
+### Combat - 13
+
+1. Phasors Mk3
+Cost: 9 Metal: 4
+Energy: 3
+Damage: 13 Range: 2
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk3
+Cost: 7 Metal: 7
+Energy: 3
+Damage: 13 Range: 3
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk13
+Cost: 10 Metal: 6
+Energy: 3
+Damage: 13 Range: 3
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Callisto multicannon Mk3
+Cost: 6 Metal: 6
+Damage: 13 Range: 1
+Hit: 90%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk11
+Cost: 11 Metal: 5
+Shield damage: 13 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk11
+Cost: 4 Metal: 7
+Damage: 13 Range: 4
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+7. Orbital smart bombs
+Cost: 12 Metal: 4
+Orbital bombs: 90% hit chance
+
+Conventional bombs which do not cause diplomatic issues.
+
+
+
+### Combat - 14
+
+1. Phasors Mk4
+Cost: 10 Metal: 4
+Energy: 3
+Damage: 14 Range: 2
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk4
+Cost: 7 Metal: 7
+Energy: 3
+Damage: 14 Range: 3
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk14
+Cost: 10 Metal: 6
+Energy: 3
+Damage: 14 Range: 3
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Callisto multicannon Mk4
+Cost: 6 Metal: 6
+Damage: 14 Range: 1
+Hit: 90%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk12
+Cost: 11 Metal: 5
+Shield damage: 14 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk12
+Cost: 4 Metal: 8
+Damage: 14 Range: 4
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+
+### Combat - 15
+
+1. Phasors Mk5
+Cost: 11 Metal: 5
+Energy: 4
+Damage: 15 Range: 2
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk5
+Cost: 7 Metal: 7
+Energy: 4
+Damage: 15 Range: 3
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk15
+Cost: 11 Metal: 6
+Energy: 4
+Damage: 15 Range: 3
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Callisto multicannon Mk5
+Cost: 7 Metal: 7
+Damage: 15 Range: 1
+Hit: 90%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk13
+Cost: 12 Metal: 5
+Shield damage: 15 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk13
+Cost: 4 Metal: 8
+Damage: 15 Range: 4
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+7. Orbital neutron bomb
+Cost: 13 Metal: 13
+Orbital Nuke
+Kill ratio: 100%
+Buildings destroyed: 50%
+
+Nuclear weapon which can cause diplomatic issues
+and increase planet's radiation.
+
+
+
+### Combat - 16
+
+1. Antimatter beam Mk1
+Cost: 10 Metal: 4
+Energy: 4
+Damage: 16 Range: 3
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk6
+Cost: 8 Metal: 8
+Energy: 4
+Damage: 16 Range: 4
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk16
+Cost: 9 Metal: 5
+Energy: 4
+Damage: 16 Range: 4
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Artemis fragcannon Mk1
+Cost: 7 Metal: 7
+Damage: 16 Range: 1
+Hit: 95%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk14
+Cost: 12 Metal: 4
+Shield damage: 16 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk14
+Cost: 4 Metal: 8
+Damage: 16 Range: 5
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+
+### Combat - 17
+
+1. Antimatter beam Mk2
+Cost: 11 Metal: 4
+Energy: 4
+Damage: 17 Range: 3
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk7
+Cost: 8 Metal: 8
+Energy: 4
+Damage: 17 Range: 4
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk17
+Cost: 9 Metal: 5
+Energy: 4
+Damage: 17 Range: 4
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Artemis fragcannon Mk2
+Cost: 8 Metal: 8
+Damage: 17 Range: 1
+Hit: 100%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk15
+Cost: 13 Metal: 4
+Shield damage: 17 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk15
+Cost: 5 Metal: 9
+Damage: 17 Range: 5
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+
+### Combat - 18
+
+1. Antimatter beam Mk3
+Cost: 12 Metal: 4
+Energy: 4
+Damage: 18 Range: 3
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk8
+Cost: 9 Metal: 9
+Energy: 4
+Damage: 18 Range: 4
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk18
+Cost: 10 Metal: 5
+Energy: 4
+Damage: 18 Range: 4
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Artemis fragcannon Mk3
+Cost: 8 Metal: 8
+Damage: 18 Range: 1
+Hit: 105%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk16
+Cost: 13 Metal: 5
+Shield damage: 18 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk16
+Cost: 5 Metal: 9
+Damage: 18 Range: 5
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+
+### Combat - 19
+
+1. Antimatter beam Mk4
+Cost: 13 Metal: 4
+Energy: 5
+Damage: 19 Range: 3
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk9
+Cost: 9 Metal: 9
+Energy: 5
+Damage: 19 Range: 4
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk19
+Cost: 10 Metal: 5
+Energy: 5
+Damage: 19 Range: 4
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Artemis fragcannon Mk4
+Cost: 9 Metal: 9
+Damage: 19 Range: 1
+Hit: 105%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk17
+Cost: 14 Metal: 5
+Shield damage: 19 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk17
+Cost: 6 Metal: 10
+Damage: 19 Range: 5
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
+
+### Combat - 20
+
+1. Antimatter beam Mk5
+Cost: 14 Metal: 5
+Energy: 5
+Damage: 20 Range: 3
+Hit: 100%, 50% penetrates armor
+
+Short range weapon with perfect accuracy.
+Beam weapon has 5% bigger critical chance.
+
+
+2. Massdrive Mk10
+Cost: 10 Metal: 9
+Energy: 5
+Damage: 20 Range: 4
+Hit: 75%, 50% penetrates shields
+
+Medium range weapon.
+
+
+3. Photon torpedo Mk20
+Cost: 11 Metal: 5
+Energy: 5
+Damage: 20 Range: 4
+Hit: 75%, 50% penetrates armor
+
+Medium range weapon.
+
+
+4. Artemis fragcannon Mk5
+Cost: 10 Metal: 10
+Damage: 20 Range: 1
+Hit: 105%, 50% penetrates shields
+
+Short range weapon.
+
+
+5. ECM torpedo Mk18
+Cost: 14 Metal: 6
+Shield damage: 20 Range: 6
+Hit: 50%, damages only shields
+
+ECM torpedo only work against shields.
+
+
+6. HE missile Mk18
+Cost: 6 Metal: 10
+Damage: 20 Range: 5
+Hit: 50%, 50% penetrates shields
+
+Long range weapon with poor accuracy.
+
+
 ## Defense technology
 
 
@@ -904,6 +1471,310 @@ Fleet capacity bonus: 2
 
 Star base component gives bonus when
 star base is being deployed.
+
+
+
+### Defense - 11
+
+1. Shield Mk11
+Cost: 8 Metal: 2
+Energy: 3
+Shield value: 11
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk11
+Cost: 7 Metal: 16
+Armor value: 11
+
+Armor protects ship's hull from impacts.
+
+
+3. Jammer Mk3
+Cost: 5 Metal: 1
+Energy: 1
+Jammer: -30%
+
+Makes ship to harder to hit.
+
+
+4. Shadow armor Mk3
+Cost: 10 Metal: 14
+Energy: 1
+Armor value: 9 Cloaking: 50
+
+Shadow armor has both armor and cloaking.
+
+
+
+### Defense - 12
+
+1. Shield Mk12
+Cost: 9 Metal: 2
+Energy: 3
+Shield value: 12
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk12
+Cost: 7 Metal: 16
+Armor value: 12
+
+Armor protects ship's hull from impacts.
+
+
+3. Orbital elevator Mk3 - one per planet
+Orbital elevator that increases
+production and give happiness. Now
+with bigger elevator.
+Cost: Prod.:40 Metal:40
+Prod.: +2 Cred.: +1 Happiness: +1
+
+4. Planetary defense turret Mk4
+Biggest and meanest defense turret.
+Cost: Prod.:90 Metal:90
+Happiness: +1 Damage: 12
+
+5. Shadow shield Mk3
+Cost: 9 Metal: 3
+Energy: 4
+Shield value: 10 Cloaking: 50
+
+Shadow shield protects ships' hull from impacts and tries to
+ cloak fleet in starmap. Cloaked ship is also more difficult 
+to hit in combat. Shadow shield can be overload 
+to regenerate faster.
+
+
+
+### Defense - 13
+
+1. Shield Mk13
+Cost: 9 Metal: 3
+Energy: 3
+Shield value: 13
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk13
+Cost: 7 Metal: 17
+Armor value: 13
+
+Armor protects ship's hull from impacts.
+
+
+3. Shield generator Mk2
+Cost: 8 Metal: 2
+Energy: 1
+Shield generator: 2
+
+Regenerates shields once per turn.
+
+
+
+### Defense - 14
+
+1. Shield Mk14
+Cost: 9 Metal: 3
+Energy: 3
+Shield value: 14
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk14
+Cost: 8 Metal: 17
+Armor value: 14
+
+Armor protects ship's hull from impacts.
+
+
+3. Jammer Mk4
+Cost: 6 Metal: 1
+Energy: 1
+Jammer: -40%
+
+Makes ship to harder to hit.
+
+
+
+### Defense - 15
+
+1. Shield Mk15
+Cost: 10 Metal: 3
+Energy: 3
+Shield value: 15
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk15
+Cost: 8 Metal: 18
+Armor value: 15
+
+Armor protects ship's hull from impacts.
+
+
+3. Orbital shield - one per planet
+Orbital shield that blocks bombs.
+Cost: Prod.:100 Metal:180
+Happiness: +1
+
+
+### Defense - 16
+
+1. Shield Mk16
+Cost: 10 Metal: 3
+Energy: 4
+Shield value: 16
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk16
+Cost: 8 Metal: 18
+Armor value: 16
+
+Armor protects ship's hull from impacts.
+
+
+3. Jammer Mk5
+Cost: 6 Metal: 2
+Energy: 1
+Jammer: -50%
+
+Makes ship to harder to hit.
+
+
+4. Shadow shield Mk4
+Cost: 10 Metal: 3
+Energy: 4
+Shield value: 14 Cloaking: 90
+
+Shadow shield protects ships' hull from impacts and tries to
+ cloak fleet in starmap. Cloaked ship is also more difficult 
+to hit in combat. Shadow shield can be overload 
+to regenerate faster.
+
+
+
+### Defense - 17
+
+1. Shield Mk17
+Cost: 11 Metal: 3
+Energy: 4
+Shield value: 17
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk17
+Cost: 8 Metal: 19
+Armor value: 17
+
+Armor protects ship's hull from impacts.
+
+
+3. Shadow armor Mk4
+Cost: 11 Metal: 16
+Energy: 1
+Armor value: 14 Cloaking: 90
+
+Shadow armor has both armor and cloaking.
+
+
+
+### Defense - 18
+
+1. Shield Mk18
+Cost: 12 Metal: 4
+Energy: 4
+Shield value: 18
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk18
+Cost: 9 Metal: 20
+Armor value: 18
+
+Armor protects ship's hull from impacts.
+
+
+3. Jammer Mk6
+Cost: 7 Metal: 2
+Energy: 1
+Jammer: -60%
+
+Makes ship to harder to hit.
+
+
+
+### Defense - 19
+
+1. Shield Mk19
+Cost: 13 Metal: 4
+Energy: 4
+Shield value: 19
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk19
+Cost: 9 Metal: 21
+Armor value: 19
+
+Armor protects ship's hull from impacts.
+
+
+3. Shadow shield Mk5
+Cost: 11 Metal: 3
+Energy: 5
+Shield value: 17 Cloaking: 150
+
+Shadow shield protects ships' hull from impacts and tries to
+ cloak fleet in starmap. Cloaked ship is also more difficult 
+to hit in combat. Shadow shield can be overload 
+to regenerate faster.
+
+
+
+### Defense - 20
+
+1. Shield Mk20
+Cost: 14 Metal: 5
+Energy: 4
+Shield value: 20
+
+Shield protects ship's hull from impacts.
+Shield can be overload to regenerate faster.
+
+
+2. Armor plating Mk20
+Cost: 10 Metal: 22
+Armor value: 20
+
+Armor protects ship's hull from impacts.
+
+
+3. Shadow armor Mk5
+Cost: 11 Metal: 18
+Energy: 1
+Armor value: 14 Cloaking: 150
+
+Shadow armor has both armor and cloaking.
 
 
 ## Hull technology
@@ -1248,6 +2119,252 @@ have better combat speed from nuclear drives
 and carrier ship can have faster FTL drive.
 
 
+
+### Hulls - 11
+
+1. Privateer module
+Cost: 6 Metal: 4
+Energy: 1
+
+Privateer module allows stealing valueables
+from cargo ships.
+
+
+1. Galleon Mk1
+Cost: 12 Metal: 14
+Slots:8 Hull:16
+Size:Large Fleet capacity: 0.3
+Privateer, Weapons, cargo and
+privateering.
+
+2. Cruiser Mk3
+Cost: 8 Metal: 18
+Slots:8 Hull:24
+Size:Large Fleet capacity: 0.4
+Normal, All weapons allowed. No cargo.
+
+3. Large starbase Mk1
+Cost: 15 Metal: 15
+Slots:10 Hull:20
+Size:Large Fleet capacity: 0.0
+Starbase, Starbase components
+
+
+### Hulls - 12
+
+1. Battle cruiser Mk2
+Cost: 12 Metal: 14
+Slots:9 Hull:27
+Size:Large Fleet capacity: 0.5
+Normal, All weapons allowed. No cargo.
+
+2. Large orbital station
+Cost: 9 Metal: 13
+Slots:9 Hull:27
+Size:Large Fleet capacity: 0.0
+Orbital, No engine, starbase
+components
+
+3. Medium starbase Mk3
+Cost: 8 Metal: 14
+Slots:8 Hull:24
+Size:Medium Fleet capacity: 0.0
+Starbase, Starbase components
+
+
+### Hulls - 13
+
+1. Battleship Mk2
+Cost: 20 Metal: 22
+Slots:10 Hull:30
+Size:Huge Fleet capacity: 0.6
+Normal, All weapons allowed. No cargo.
+
+2. Massive freighter Mk1
+Cost: 14 Metal: 25
+Slots:12 Hull:12
+Size:Huge Fleet capacity: 0.0
+Freighter, no weapons allowed. Cargo
+ship
+
+3. Scout Mk4
+Cost: 10 Metal: 12
+Slots:4 Hull:16
+Size:Small Fleet capacity: 0.1
+Normal, All weapons allowed. No cargo.
+
+
+### Hulls - 14
+
+1. Corvette Mk3
+Cost: 5 Metal: 8
+Slots:5 Hull:15
+Size:Small Fleet capacity: 0.15
+Normal, All weapons allowed. No cargo.
+
+2. Destroyer Mk3
+Cost: 10 Metal: 12
+Slots:6 Hull:18
+Size:Medium Fleet capacity: 0.2
+Normal, All weapons allowed. No cargo.
+
+3. Fighter bay Mk4
+Cost: 3 Metal: 7
+Energy: 1
+Bay size: 4
+
+Fighter bays allows loading small and medium
+ships into ship. This allows smaller ship to
+have better combat speed from nuclear drives
+and carrier ship can have faster FTL drive.
+
+
+
+### Hulls - 15
+
+1. Large starbase Mk2
+Cost: 15 Metal: 18
+Slots:10 Hull:30
+Size:Large Fleet capacity: 0.0
+Starbase, Starbase components
+
+2. Privateer module
+Cost: 6 Metal: 4
+Energy: 1
+
+Privateer module allows stealing valueables
+from cargo ships.
+
+
+2. Privateer Mk3
+Cost: 8 Metal: 12
+Slots:6 Hull:18
+Size:Medium Fleet capacity: 0.15
+Privateer, Weapons, cargo and
+privateering.
+
+3. Cruiser Mk4
+Cost: 8 Metal: 20
+Slots:8 Hull:32
+Size:Large Fleet capacity: 0.4
+Normal, All weapons allowed. No cargo.
+
+4. Artificial planet
+Cost: 200 Metal: 300
+Slots:10 Hull:40
+Size:Huge Fleet capacity: 0.0
+Starbase, Starbase components
+
+
+### Hulls - 16
+
+1. Massive orbital Mk1
+Cost: 14 Metal: 18
+Slots:10 Hull:30
+Size:Huge Fleet capacity: 0.0
+Orbital, No engine, starbase
+components
+
+2. Massive freighter Mk2
+Cost: 16 Metal: 25
+Slots:12 Hull:24
+Size:Huge Fleet capacity: 0.0
+Freighter, no weapons allowed. Cargo
+ship
+
+3. Battle cruiser Mk3
+Cost: 12 Metal: 16
+Slots:9 Hull:36
+Size:Large Fleet capacity: 0.5
+Normal, All weapons allowed. No cargo.
+
+
+### Hulls - 17
+
+1. Privateer module
+Cost: 6 Metal: 4
+Energy: 1
+
+Privateer module allows stealing valueables
+from cargo ships.
+
+
+1. Galleon Mk2
+Cost: 12 Metal: 16
+Slots:8 Hull:24
+Size:Large Fleet capacity: 0.3
+Privateer, Weapons, cargo and
+privateering.
+
+2. Massive starbase Mk1
+Cost: 25 Metal: 25
+Slots:12 Hull:36
+Size:Huge Fleet capacity: 0.0
+Starbase, Starbase components
+
+3. Battleship Mk3
+Cost: 20 Metal: 24
+Slots:10 Hull:40
+Size:Huge Fleet capacity: 0.6
+Normal, All weapons allowed. No cargo.
+
+
+### Hulls - 18
+
+1. Capital ship
+Cost: 30 Metal: 30
+Slots:12 Hull:48
+Size:Huge Fleet capacity: 1.0
+Normal, All weapons allowed. No cargo.
+
+2. Massive orbital Mk2
+Cost: 14 Metal: 20
+Slots:10 Hull:40
+Size:Huge Fleet capacity: 0.0
+Orbital, No engine, starbase
+components
+
+
+### Hulls - 19
+
+1. Death moon
+Cost: 30 Metal: 30
+Slots:12 Hull:48
+Size:Huge Fleet capacity: 0.0
+Orbital, No engine, starbase
+components
+
+2. Massive starbase Mk2
+Cost: 25 Metal: 30
+Slots:12 Hull:48
+Size:Huge Fleet capacity: 0.0
+Starbase, Starbase components
+
+
+### Hulls - 20
+
+1. Massive freighter Mk3
+Cost: 18 Metal: 28
+Slots:12 Hull:36
+Size:Huge Fleet capacity: 0.0
+Freighter, no weapons allowed. Cargo
+ship
+
+2. Privateer module
+Cost: 6 Metal: 4
+Energy: 1
+
+Privateer module allows stealing valueables
+from cargo ships.
+
+
+2. Galleon Mk3
+Cost: 12 Metal: 18
+Slots:8 Hull:32
+Size:Large Fleet capacity: 0.3
+Privateer, Weapons, cargo and
+privateering.
+
 ## Planetary Improvement technology
 
 
@@ -1547,6 +2664,189 @@ Decrease planet radiation by one.
 Cost: Prod.:20 Metal:20 Mainte.: 1.0
 Happiness: +1
 
+
+### Improvements - 11
+
+1. Advanced laboratory
+Fully equiped research laboratory.
+Cost: Prod.:28 Metal:12 Mainte.: 0.33
+Resea.: +3
+
+2. Nanobot mining center - one per planet
+Mining done by millions of nanobots
+Cost: Prod.:40 Metal:36 Mainte.: 0.33
+Mine: +5
+
+3. Nanobot manufacturing center - one per planet
+Production lines full of nanobots.
+Cost: Prod.:50 Metal:30 Mainte.: 0.33
+Prod.: +5
+
+4. Swamp colonization
+ Improves planet suitability.
+
+
+5. Galactic academy - one per planet
+Increases military culture on planet.
+Recruited leaders start at level 2.
+Cost: Prod.:35 Metal:25 Mainte.: 0.33
+Cult.: +1 Happiness: +1 Battle: +25%
+
+
+### Improvements - 12
+
+1. Neural research center - one per planet
+Neural network in huge research center
+Cost: Prod.:48 Metal:24 Mainte.: 0.33
+Resea.: +5
+
+2. Super AI center - one per planet
+Super AI making science and improving
+production.
+Cost: Prod.:60 Metal:80 Mainte.: 1.0
+Prod.: +1 Resea.: +4
+
+3. Advanced farm
+Advanced automation farm.
+Cost: Prod.:25 Metal:12 Mainte.: 0.33
+Food: +3
+
+4. Advanced furnace - one per planet
+Advanced furnace produces metal and
+production.
+Cost: Prod.:30 Metal:30
+Mine: +2 Prod.: +1
+
+5. Advanced reservoir
+Advanced reservoir for increase water
+amount.
+Cost: Prod.:12 Metal:22 Mainte.: 0.33
+
+
+
+### Improvements - 13
+
+1. Advanced mine
+Advanced mine with automatic robotic
+miners.
+Cost: Prod.:20 Metal:12 Mainte.: 0.33
+Mine: +3
+
+2. Advanced factory
+Advanced factory with automatic
+production lines.
+Cost: Prod.:40 Metal:20 Mainte.: 0.33
+Prod.: +3
+
+3. Aquatic colonization
+ Improves planet suitability.
+
+
+
+### Improvements - 14
+
+1. Radiation shield - one per planet
+Decrease planet radiation by two.
+Cost: Prod.:40 Metal:40 Mainte.: 1.0
+Happiness: +1
+
+2. Replicator center - one per planet
+Replicated goods can sold with good
+profit.
+Cost: Prod.:40 Metal:40
+Prod.: +2 Cred.: +2
+
+3. Zero-G sports stadium
+Cost: 27 Metal: 27
+Energy: 2
+Culture bonus: 3
+
+Star base component gives bonus when
+star base is being deployed.
+
+
+
+### Improvements - 15
+
+1. Zero-G research facility
+Cost: 36 Metal: 12
+Energy: 2
+Research bonus: 3
+
+Star base component gives bonus when
+star base is being deployed.
+
+
+2. Ultimate laboratory
+High class science laboratory.
+Cost: Prod.:36 Metal:18 Mainte.: 0.33
+Resea.: +4
+
+
+### Improvements - 16
+
+1. Zero-G credit facility
+Cost: 36 Metal: 18
+Energy: 2
+Credit bonus: 3
+
+Star base component gives bonus when
+star base is being deployed.
+
+
+2. Advanced culture complex - one per planet
+All possible different culture types
+under single building.
+Cost: Prod.:25 Metal:10 Mainte.: 0.33
+Cult.: +4
+
+
+### Improvements - 17
+
+1. Ultimate farm
+Fully automated farm.
+Cost: Prod.:30 Metal:20 Mainte.: 0.33
+Food: +4
+
+2. Ultimate furnace - one per planet
+Ultimate furnace produces metal and
+production with extreme heat.
+Cost: Prod.:40 Metal:40
+Mine: +3 Prod.: +2
+
+3. Ultimate reservoir
+Advanced reservoir for increase water
+amount.
+Cost: Prod.:15 Metal:25 Mainte.: 0.33
+
+
+
+### Improvements - 18
+
+
+### Improvements - 19
+
+1. Ultimate mine
+Ultimate mine with shiny automatic
+robot miners.
+Cost: Prod.:20 Metal:12 Mainte.: 0.33
+Mine: +4
+
+2. Ultimate factory
+Ultimate factory with multiple
+automatic production lines.
+Cost: Prod.:50 Metal:30 Mainte.: 0.33
+Prod.: +4
+
+
+### Improvements - 20
+
+1. Utopic replicator center - one per planet
+Utopic replicator center produces
+goods which can sold with good profit.
+Cost: Prod.:60 Metal:60
+Prod.: +4 Cred.: +4
+
 ## Propulsion technology
 
 
@@ -1810,6 +3110,183 @@ Initiative boost: +3
 Combat Speed boost: +1
 
 Combat thrusters gives movement boost during combat.
+
+
+
+### Propulsion - 11
+
+1. Warp drive Mk9
+Cost: 7 Metal: 2
+Energy: 3
+Speed: 1 FTL: 12 Combat Speed: 1
+
+
+2. Hyper drive Mk9
+Cost: 9 Metal: 4
+Energy: 3
+Speed: 2 FTL: 9 Combat Speed: 1
+
+
+3. Impulse engine Mk5
+Cost: 7 Metal: 7
+Energy: 2
+Speed: 3 FTL: 7 Combat Speed: 2
+
+
+4. Antimatter source Mk1
+Cost: 10 Metal: 8
+Energy source: 12
+
+
+
+### Propulsion - 12
+
+1. Warp drive Mk10
+Cost: 8 Metal: 2
+Energy: 3
+Speed: 1 FTL: 13 Combat Speed: 1
+
+
+2. Hyper drive Mk10
+Cost: 10 Metal: 5
+Energy: 3
+Speed: 2 FTL: 10 Combat Speed: 1
+
+
+3. Combat thrusters Mk4
+Cost: 1 Metal: 2
+Energy source: 3
+Initiative boost: +4
+Combat Speed boost: +1
+
+Combat thrusters gives movement boost during combat.
+
+
+
+### Propulsion - 13
+
+1. Warp drive Mk11
+Cost: 10 Metal: 4
+Energy: 4
+Speed: 1 FTL: 14 Combat Speed: 1
+
+
+2. Hyper drive Mk11
+Cost: 11 Metal: 6
+Energy: 4
+Speed: 2 FTL: 11 Combat Speed: 1
+
+
+3. Antimatter source Mk2
+Cost: 12 Metal: 10
+Energy source: 13
+
+
+
+### Propulsion - 14
+
+1. Impulse engine Mk6
+Cost: 8 Metal: 8
+Energy: 3
+Speed: 3 FTL: 8 Combat Speed: 2
+
+
+2. Combat thrusters Mk4
+Cost: 1 Metal: 2
+Energy source: 3
+Initiative boost: +4
+Combat Speed boost: +1
+
+Combat thrusters gives movement boost during combat.
+
+
+
+### Propulsion - 15
+
+1. Impulse engine Mk7
+Cost: 6 Metal: 6
+Energy: 3
+Speed: 3 FTL: 8 Combat Speed: 3
+
+
+2. Zero-point source Mk1
+Cost: 20 Metal: 2
+Energy source: 15
+
+
+3. Material replicator - one per planet
+Massive material replicator.
+Cost: Prod.:200 Metal:40
+Material: +2
+
+
+### Propulsion - 16
+
+1. Warp drive Mk12
+Cost: 11 Metal: 4
+Energy: 4
+Speed: 1 FTL: 15 Combat Speed: 1
+
+
+2. Hyper drive Mk12
+Cost: 12 Metal: 7
+Energy: 4
+Speed: 2 FTL: 12 Combat Speed: 1
+
+
+3. Zero-point source Mk2
+Cost: 22 Metal: 4
+Energy source: 16
+
+
+
+### Propulsion - 17
+
+1. Impulse engine Mk8
+Cost: 9 Metal: 9
+Energy: 4
+Speed: 3 FTL: 9 Combat Speed: 3
+
+
+2. Dark matter source Mk1
+Cost: 15 Metal: 15
+Energy source: 18
+
+
+
+### Propulsion - 18
+
+1. Warp drive Mk12
+Cost: 11 Metal: 4
+Energy: 4
+Speed: 1 FTL: 15 Combat Speed: 1
+
+
+2. Hyper drive Mk12
+Cost: 12 Metal: 7
+Energy: 4
+Speed: 2 FTL: 12 Combat Speed: 1
+
+
+3. Dark matter source Mk2
+Cost: 17 Metal: 17
+Energy source: 19
+
+
+
+### Propulsion - 19
+
+1. Dark matter source Mk3
+Cost: 18 Metal: 18
+Energy source: 20
+
+
+
+### Propulsion - 20
+
+1. Dark matter source Mk4
+Cost: 20 Metal: 20
+Energy source: 21
 
 
 ## Electronics technology
@@ -2121,6 +3598,205 @@ Espionage bonus is used for getting espionage information
 from another realm if ship is on that realm's sector.
 Module is also required for doing espionage missions
 with leader.
+
+
+
+### Electronics - 11
+
+1. LR scanner Mk4
+Cost: 4 Metal: 4
+Energy: 2
+Range: 7 Cloak detection: 60 %
+
+Scanner range is how long scanner can see.
+Cloaked detection is on adjecents sectors and
+will drop by distance.
+
+
+
+### Electronics - 12
+
+1. Scanner Mk5
+Cost: 4 Metal: 4
+Energy: 1
+Range: 5 Cloak detection: 80 %
+
+Scanner range is how long scanner can see.
+Cloaked detection is on adjecents sectors and
+will drop by distance.
+
+
+2. Planetary scanner Mk6 - one per planet
+Planetary scanner to scan fleet around
+the planet. Best planetary scanner
+available.
+Cost: Prod.:45 Metal:45
+Scan range: 6 Cloaking det.: 120%
+
+3. Cloaking device Mk6
+Cost: 4 Metal: 4
+Energy: 3
+Cloaking: 120
+
+Cloaking device tries to hide fleet in star map.
+It will also make ship more difficult target in combat.
+If cloaking device is overloaded in combat
+ship cannot be targeted for one turn.
+
+
+
+### Electronics - 13
+
+1. Espionage module Mk6
+Cost: 7 Metal: 1
+Energy: 2
+Espionage: +6
+
+Espionage bonus is used for getting espionage information
+from another realm if ship is on that realm's sector.
+Module is also required for doing espionage missions
+with leader.
+
+
+2. Targeting computer Mk5
+Cost: 6 Metal: 6
+Energy: 4
+Targeting computer: +50% to hit
+Initiative boost: +5
+
+Targeting computer make ship react faster
+hit better. When target computer is overloaded
+critical hit chance is increased.
+
+
+
+### Electronics - 14
+
+1. Planetary scanner Mk7 - one per planet
+Planetary scanner to scan fleet around
+the planet. Best planetary scanner
+available.
+Cost: Prod.:48 Metal:48
+Scan range: 6 Cloaking det.: 140%
+
+2. Cloaking device Mk7
+Cost: 5 Metal: 5
+Energy: 3
+Cloaking: 140
+
+Cloaking device tries to hide fleet in star map.
+It will also make ship more difficult target in combat.
+If cloaking device is overloaded in combat
+ship cannot be targeted for one turn.
+
+
+
+### Electronics - 15
+
+1. Scanner Mk6
+Cost: 2 Metal: 2
+Energy: 1
+Range: 5 Cloak detection: 100 %
+
+Scanner range is how long scanner can see.
+Cloaked detection is on adjecents sectors and
+will drop by distance.
+
+
+2. Deep space scanner - one per planet
+Deep space scanner to reveal all the
+planets. This scanner can be used also
+massive broadcastings.
+Cost: Prod.:150 Metal:150
+Resea.: +2 Broadcasting
+
+
+### Electronics - 16
+
+1. Planetary scanner Mk8 - one per planet
+Planetary scanner to scan fleet around
+the planet. Best planetary scanner
+available.
+Cost: Prod.:52 Metal:52
+Scan range: 7 Cloaking det.: 160%
+
+2. Cloaking device Mk8
+Cost: 5 Metal: 5
+Energy: 3
+Cloaking: 160
+
+Cloaking device tries to hide fleet in star map.
+It will also make ship more difficult target in combat.
+If cloaking device is overloaded in combat
+ship cannot be targeted for one turn.
+
+
+
+### Electronics - 17
+
+1. LR scanner Mk5
+Cost: 5 Metal: 5
+Energy: 2
+Range: 8 Cloak detection: 80 %
+
+Scanner range is how long scanner can see.
+Cloaked detection is on adjecents sectors and
+will drop by distance.
+
+
+
+### Electronics - 18
+
+1. Planetary scanner Mk9 - one per planet
+Planetary scanner to scan fleet around
+the planet. Best planetary scanner
+available.
+Cost: Prod.:54 Metal:54
+Scan range: 7 Cloaking det.: 180%
+
+2. Cloaking device Mk9
+Cost: 5 Metal: 5
+Energy: 3
+Cloaking: 180
+
+Cloaking device tries to hide fleet in star map.
+It will also make ship more difficult target in combat.
+If cloaking device is overloaded in combat
+ship cannot be targeted for one turn.
+
+
+
+### Electronics - 19
+
+1. Scanner Mk7
+Cost: 3 Metal: 3
+Energy: 1
+Range: 6 Cloak detection: 120 %
+
+Scanner range is how long scanner can see.
+Cloaked detection is on adjecents sectors and
+will drop by distance.
+
+
+
+### Electronics - 20
+
+1. Planetary scanner Mk10 - one per planet
+Planetary scanner to scan fleet around
+the planet. Best planetary scanner
+available.
+Cost: Prod.:60 Metal:60
+Scan range: 7 Cloaking det.: 200%
+
+2. Cloaking device Mk10
+Cost: 6 Metal: 6
+Energy: 3
+Cloaking: 200
+
+Cloaking device tries to hide fleet in star map.
+It will also make ship more difficult target in combat.
+If cloaking device is overloaded in combat
+ship cannot be targeted for one turn.
 
 
 
