@@ -1,4 +1,35 @@
-# Space races![spaceraces](https://github.com/tuomount/Open-Realms-of-Stars/assets/15839156/2ea934aa-5092-4cbc-a7c8-e8348939ace4)
+# Space races
+![spaceraces](https://github.com/tuomount/Open-Realms-of-Stars/assets/15839156/2ea934aa-5092-4cbc-a7c8-e8348939ace4)
+
+### Parlameks
+
+![](https://github.com/tuomount/Open-Realms-of-Stars/blob/master/src/main/resources/resources/images/parlamek_race.png)
+
+   Parlameks are a race of small humanoids with a great merchantical tendency. Small and fragile, but pragmatic and diplomatic mechanical beings.
+* Max radiation: high radiation
+* Troop power: 8
+* Leader lifespan: 2000
+* Minimum leader population: 4
+* Growth: never
+
+
+Racial attributes (trait points):
+* Slow learners (-2) - Leaders gain only half of experience.
+* Natural leaders (+1) - Race has more natural leaders, one less population is required for training a leader.
+* Tolerate cold temperature (+1) - Race is able to tolerate cold temperature on planets.
+* Mercantile (+1) - Receives +1 additional credit from each credit-producing building and 50% more from trade routes.
+* Weak war resilience (-2) - Population can sustain war 20 star years less without fatigue.
+* Robotic (+3) - Race is robotic. It makes it immune to some biological effects and leaders cannot die from old age.
+* Powered (+1) - Consumes energy credits instead of food at a rate of 1 credit per 4 population.
+* Tolerate high radiation (+2) - Race is able to tolerate high radiation on planets.
+* Constructed (-2) - Breeds by external process, where individuals are "constructed" in some way.
+* Weak (-2) - Race is weaker than usual. This weakness is negatively impacting it's combat abilities, as well as mining work.
+* Natural charm (+1) - Naturally charming, others just tend to like individuals of the race, which makes diplomacy easier for the race.
+* Communal (+1) - Race is able to tolerate more dense population. Allows growing 2 extra population to planet.
+* Handy (+2) - Whether it is due to anatomy or cognitive abilities, race exhibits unnatural handiness, benefiting production.
+* No heirs (-1) - Race has unusual birth process, to which it is not possible to apply concept of parental heritage.
+
+Total trait points: 4
 
 ### Mothoids
 
